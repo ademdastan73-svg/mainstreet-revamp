@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stokes Clocks — clock, watch &amp; bell restoration, MacCurtain Street, Cork</title>
+<meta name="description" content="Three generations of the Stokes family repairing clocks, watches, barometers and bells on MacCurtain Street, Cork, and keeping public clocks running all over Ireland. Free estimates, every repair guaranteed.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cinzel:wght@500;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--walnut:#21140d;--walnut-2:#2e1c12;--oak:#4a2e1d;--brass:#c9a04a;--brass-2:#e7c878;--enamel:#f4ecdc;--paper:#faf6ee;--ox:#7d2f1b;--ink:#20160f;--mute:#6f5f52}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.6 "Work Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.cinzel{font-family:Cinzel,serif;letter-spacing:.14em;text-transform:uppercase}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:600;line-height:1.02}
+h2{font-size:clamp(2.3rem,5vw,4rem)}
+h2 em,h1 em{font-style:italic;color:var(--brass-2)}
+.kick{font:700 .74rem/1 Cinzel,serif;letter-spacing:.22em;text-transform:uppercase;color:var(--ox);display:flex;align-items:center;gap:.7rem}
+.kick:before{content:"";width:28px;height:1px;background:currentColor}
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.4rem;border-radius:999px;font-weight:600;text-decoration:none;font-size:.98rem;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-brass{background:var(--brass);color:var(--walnut)}
+.btn-brass:hover{background:var(--brass-2)}
+.btn-line{border:1px solid rgba(244,236,220,.45);color:var(--enamel)}
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s}
+.top.solid{background:rgba(33,20,13,.94);backdrop-filter:blur(8px);box-shadow:0 1px 0 rgba(201,160,74,.25)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;color:var(--enamel)}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.logo svg{width:38px;height:38px}
+.logo b{font:700 1.05rem/1 Cinzel,serif;letter-spacing:.2em;display:block}
+.logo small{font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
+.nav{display:flex;gap:1.8rem;font-size:.92rem}
+.nav a{text-decoration:none;opacity:.85}
+.nav a:hover{opacity:1;color:var(--brass-2)}
+.top .btn{padding:.6rem 1.1rem;font-size:.9rem}
+/* hero */
+.hero{position:relative;min-height:max(100svh,720px);background:radial-gradient(120% 90% at 70% 40%,#3b2516 0%,var(--walnut) 60%,#140b06 100%);color:var(--enamel);overflow:hidden;display:flex;align-items:center}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(92deg,rgba(255,255,255,.018) 0 2px,transparent 2px 9px);pointer-events:none}
+.gears{position:absolute;inset:0;pointer-events:none;opacity:.16}
+.gears svg{position:absolute}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1.05fr;gap:2rem;align-items:center;padding:7rem 0 4rem}
+.hero .kick{color:var(--brass)}
+.hero h1{font-size:clamp(3rem,6.6vw,5.9rem);margin:1.2rem 0 1.4rem}
+.hero h1 .w{display:inline-block}
+.hero p.lead{font-size:1.14rem;max-width:33ch;color:rgba(244,236,220,.82)}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.promise{margin-top:2.2rem;display:flex;gap:1.6rem;font-size:.86rem;color:rgba(244,236,220,.7)}
+.promise b{display:block;font:600 1.5rem/1 "Cormorant Garamond",serif;color:var(--brass-2)}
+.stage{position:relative;aspect-ratio:1;width:100%;max-width:600px;justify-self:center}
+.face{position:absolute;inset:14%;filter:drop-shadow(0 30px 50px rgba(0,0,0,.6))}
+.face svg{width:100%;height:100%;overflow:visible}
+.pendulum{position:absolute;left:50%;top:83%;width:4px;height:120px;margin-left:-2px;transform-origin:50% 0;background:linear-gradient(var(--brass),#8a6a2a);z-index:-1}
+.pendulum:after{content:"";position:absolute;left:50%;bottom:-26px;width:48px;height:48px;margin-left:-24px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--brass-2),var(--brass) 45%,#6d5220)}
+.porthole{position:absolute;width:30%;aspect-ratio:1;border-radius:50%;padding:7px;background:conic-gradient(from 200deg,#8a6a2a,var(--brass-2),#a77f34,var(--brass-2),#8a6a2a);box-shadow:0 18px 40px rgba(0,0,0,.55);z-index:3}
+.porthole img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid #2a1a10}
+.porthole span{position:absolute;left:50%;bottom:-12px;transform:translateX(-50%);white-space:nowrap;background:var(--enamel);color:var(--walnut);font:700 .62rem/1 Cinzel,serif;letter-spacing:.14em;text-transform:uppercase;padding:.42rem .6rem;border-radius:3px}
+.ph1{left:-6%;top:2%}.ph2{right:-4%;top:-2%;width:27%}.ph3{right:-9%;top:56%;width:28%}.ph4{left:-10%;top:58%;width:26%}.ph5{left:36%;top:-9%;width:22%}
+.tick-note{position:absolute;right:0;bottom:-1.5rem;font-size:.78rem;color:rgba(244,236,220,.55);font-style:italic}
+/* story */
+.story{padding:8rem 0 6rem;background:var(--paper)}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.story h2{margin:1rem 0 1.4rem;color:var(--ink)}
+.story h2 em{color:var(--ox)}
+.story p{color:var(--mute);margin-bottom:1rem;max-width:52ch}
+.gens{margin-top:2.4rem;border-left:1px solid #d9c9a8;padding-left:1.8rem;display:grid;gap:1.8rem}
+.gen{position:relative}
+.gen:before{content:attr(data-n);position:absolute;left:-2.75rem;top:-.1rem;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--paper);border:1px solid var(--brass);display:grid;place-items:center;font:700 .7rem/1 Cinzel,serif;color:var(--ox)}
+.gen h3{font-size:1.6rem}
+.gen p{margin:.2rem 0 0;font-size:.97rem}
+.story-photos{position:relative;height:640px}
+.sp{position:absolute;box-shadow:0 30px 60px -25px rgba(40,20,10,.55);border:8px solid #fff}
+.sp img{width:100%;height:100%;object-fit:cover}
+.sp1{left:0;top:0;width:62%;height:52%}
+.sp2{right:0;top:22%;width:48%;height:58%}
+.sp3{left:10%;bottom:0;width:46%;height:36%}
+.quote{position:absolute;right:-1rem;bottom:2%;max-width:270px;background:var(--walnut);color:var(--enamel);padding:1.3rem 1.4rem;font:500 italic 1.35rem/1.25 "Cormorant Garamond",serif;z-index:2}
+.quote small{display:block;margin-top:.7rem;font:400 .74rem/1.3 "Work Sans",sans-serif;font-style:normal;color:var(--brass-2);letter-spacing:.04em}
+/* famous */
+.famous{background:var(--walnut-2);color:var(--enamel);padding:7rem 0;position:relative;overflow:hidden}
+.famous .kick{color:var(--brass)}
+.famous h2{margin:1rem 0 3rem;max-width:18ch}
+.dial-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(201,160,74,.25);border:1px solid rgba(201,160,74,.25)}
+.dl{background:var(--walnut-2);padding:2rem 1.8rem 2.2rem;position:relative;min-height:230px;transition:background .3s}
+.dl:hover{background:#3a2416}
+.dl .num{font:700 .8rem/1 Cinzel,serif;color:var(--brass);letter-spacing:.2em}
+.dl h3{font-size:1.9rem;margin:.9rem 0 .5rem}
+.dl p{font-size:.94rem;color:rgba(244,236,220,.72)}
+.dl .mini{position:absolute;right:1.4rem;top:1.4rem;width:46px;height:46px}
+.src{margin-top:1.4rem;font-size:.8rem;color:rgba(244,236,220,.5)}
+/* map */
+.mapsec{padding:7rem 0;background:linear-gradient(#efe5d2,var(--paper))}
+.map-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:3.5rem;align-items:center}
+.map-box{position:relative}
+.map-box svg{width:100%;height:auto;overflow:visible}
+.isle{fill:#e3d4b6;stroke:#a88a55;stroke-width:1.2}
+.pin circle.dot{fill:var(--ox);stroke:#fff;stroke-width:1.5}
+.pin circle.ring{fill:none;stroke:var(--ox);stroke-width:1;opacity:0}
+.pin text{font:600 9.5px "Work Sans",sans-serif;fill:var(--ink);opacity:0;transition:opacity .2s;paint-order:stroke;stroke:#f7f0e2;stroke-width:3px}
+.pin.on text,.pin:hover text{opacity:1}
+.pin.on circle.dot{fill:var(--brass);r:6}
+.map-copy h2{margin:1rem 0 1.2rem}
+.map-copy h2 em{color:var(--ox)}
+.map-copy p{color:var(--mute);max-width:46ch}
+.places{margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.45rem}
+.places button{font:500 .84rem "Work Sans",sans-serif;border:1px solid #cdb88f;background:transparent;border-radius:999px;padding:.38rem .8rem;cursor:pointer;color:var(--ink);transition:all .2s}
+.places button:hover,.places button.on{background:var(--walnut);color:var(--enamel);border-color:var(--walnut)}
+.count{margin-top:1.6rem;font:600 3.6rem/1 "Cormorant Garamond",serif;color:var(--ox)}
+.count small{font:500 .9rem "Work Sans",sans-serif;color:var(--mute);margin-left:.4rem}
+/* services */
+.svc{padding:7rem 0;background:var(--paper)}
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3rem}
+.svc-head h2 em{color:var(--ox)}
+.svc-head p{max-width:40ch;color:var(--mute)}
+.bench{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.side{background:#fff;border:1px solid #eadfc9;border-radius:6px;overflow:hidden}
+.side-img{height:250px;position:relative;overflow:hidden}
+.side-img img{width:100%;height:120%;object-fit:cover}
+.side-img .cinzel{position:absolute;left:1.2rem;bottom:1rem;background:var(--walnut);color:var(--brass-2);font-size:.7rem;padding:.45rem .7rem}
+.side ul{list-style:none;padding:1.2rem 1.6rem 1.8rem}
+.side li{display:grid;grid-template-columns:2.2rem 1fr;gap:.6rem;padding:1rem 0;border-bottom:1px dashed #e5d8bd}
+.side li:last-child{border:0}
+.side li i{font:700 .8rem/1.9 Cinzel,serif;color:var(--ox);font-style:normal}
+.side li b{font:600 1.35rem/1.1 "Cormorant Garamond",serif;display:block;margin-bottom:.25rem}
+.side li span{font-size:.93rem;color:var(--mute)}
+/* bell */
+.bell{background:var(--ox);color:var(--enamel);padding:6rem 0;overflow:hidden}
+.bell-grid{display:grid;grid-template-columns:auto 1fr auto;gap:3rem;align-items:center}
+.bell-photos{display:flex;gap:1rem}
+.bell-photos img{width:200px;height:260px;object-fit:cover;border-radius:120px 120px 6px 6px;border:5px solid rgba(244,236,220,.9)}
+.bell h2{font-size:clamp(2rem,4vw,3.2rem)}
+.bell p{color:rgba(244,236,220,.82);margin-top:1rem;max-width:44ch}
+.ring{width:150px;height:150px;border-radius:50%;border:1px solid rgba(244,236,220,.5);background:transparent;color:var(--enamel);cursor:pointer;display:grid;place-items:center;font:700 .74rem/1.3 Cinzel,serif;letter-spacing:.16em;transition:background .2s}
+.ring:hover{background:rgba(0,0,0,.15)}
+.ring svg{width:54px;height:54px;margin:0 auto .3rem;transform-origin:50% 10%}
+/* wall */
+.wall{padding:7rem 0;background:var(--walnut);color:var(--enamel)}
+.wall .kick{color:var(--brass)}
+.wall h2{margin:1rem 0 3rem}
+.frames{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.fr{position:relative}
+.fr .pic{aspect-ratio:1;border-radius:50%;padding:6px;background:conic-gradient(from 120deg,#7a5c26,var(--brass-2),#9b7531,var(--brass-2),#7a5c26)}
+.fr img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.fr figcaption{text-align:center;margin-top:.8rem;font:600 1.15rem/1.2 "Cormorant Garamond",serif}
+.fr figcaption small{display:block;font:500 .72rem "Work Sans",sans-serif;color:rgba(244,236,220,.55);letter-spacing:.08em;text-transform:uppercase;margin-top:.2rem}
+.fr:nth-child(4n+2){margin-top:3rem}.fr:nth-child(4n+4){margin-top:1.5rem}
+/* estimate */
+.est{padding:7rem 0;background:var(--paper)}
+.est-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.est h2 em{color:var(--ox)}
+.est p{color:var(--mute);margin-top:1rem;max-width:44ch}
+.ticket{background:#fff;border:1px solid #e3d5b8;border-radius:6px;padding:2rem;box-shadow:0 30px 60px -35px rgba(60,30,10,.4);position:relative}
+.ticket:before{content:"REPAIR TICKET";position:absolute;top:-.7rem;left:1.6rem;background:var(--ox);color:var(--enamel);font:700 .66rem/1 Cinzel,serif;letter-spacing:.2em;padding:.45rem .7rem}
+.ticket label{display:block;font-size:.8rem;font-weight:600;color:var(--mute);margin:1rem 0 .4rem;text-transform:uppercase;letter-spacing:.06em}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chips button{font:500 .9rem "Work Sans",sans-serif;padding:.5rem .9rem;border-radius:999px;border:1px solid #d6c39b;background:#fff;cursor:pointer}
+.chips button.on{background:var(--walnut);color:var(--enamel);border-color:var(--walnut)}
+.ticket textarea{width:100%;min-height:90px;border:1px solid #d6c39b;border-radius:6px;padding:.8rem;font:inherit;font-size:.95rem;resize:vertical}
+.ticket .btn{margin-top:1.3rem;width:100%;justify-content:center;background:var(--walnut);color:var(--enamel)}
+.ticket .fine{font-size:.8rem;color:var(--mute);margin-top:.8rem;text-align:center}
+/* visit */
+.visit{background:var(--walnut-2);color:var(--enamel);padding:5rem 0 3rem}
+.visit-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:3rem}
+.visit h3{font-size:2.2rem;margin-bottom:1rem}
+.visit p,.visit a{color:rgba(244,236,220,.8);text-decoration:none;font-size:.98rem;line-height:1.9}
+.visit a:hover{color:var(--brass-2)}
+.visit .cinzel{font-size:.72rem;color:var(--brass);margin-bottom:.8rem}
+.fine-foot{margin-top:4rem;padding-top:1.4rem;border-top:1px solid rgba(201,160,74,.2);font-size:.78rem;color:rgba(244,236,220,.45);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:960px){
+  .nav{display:none}
+  .hero-grid,.story-grid,.map-grid,.est-grid,.bench{grid-template-columns:1fr}
+  .stage{max-width:430px;margin-top:1rem}
+  .story-photos{height:480px}
+  .dial-list{grid-template-columns:1fr 1fr}
+  .bell-grid{grid-template-columns:1fr;text-align:left}
+  .bell-photos img{width:46%;height:200px}
+  .frames{grid-template-columns:repeat(2,1fr)}
+  .svc-head{flex-direction:column;align-items:start}
+  .visit-grid{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .top .btn{display:none}
+  .hero-grid{padding-top:6rem}
+  .porthole span{font-size:.5rem}
+  .ph5{display:none}
+  .ph1{left:-1%}.ph3{right:-1%}.ph4{left:-2%}.ph2{right:0}
+  .dial-list{grid-template-columns:1fr}
+  .quote{position:relative;right:auto;bottom:auto;margin-top:1rem}
+  .story-photos{height:auto;display:grid;gap:1rem}
+  .sp{position:relative;inset:auto;width:100%!important;height:230px!important}
+  .sp3{display:none}
+  .promise{gap:1rem;flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#c9a04a" stroke-width="2"/><circle cx="20" cy="20" r="14" fill="#f4ecdc"/><path d="M20 20V10M20 20l6 4" stroke="#21140d" stroke-width="2.2" stroke-linecap="round"/><circle cx="20" cy="20" r="1.8" fill="#7d2f1b"/></svg>
+      <span><b>STOKES</b><small>Clocks · Cork</small></span>
+    </a>
+    <nav class="nav"><a href="#story">The family</a><a href="#famous">Famous clocks</a><a href="#map">Across Ireland</a><a href="#services">Repairs</a><a href="#visit">Visit</a></nav>
+    <a class="btn btn-brass" href="tel:+353214551195">021 455 1195</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="gears" aria-hidden="true">
+    <svg class="g1" style="left:-120px;bottom:-140px;width:420px" viewBox="-50 -50 100 100"><path fill="#c9a04a"/></svg>
+    <svg class="g2" style="right:6%;top:-90px;width:260px" viewBox="-50 -50 100 100"><path fill="#c9a04a"/></svg>
+    <svg class="g3" style="left:38%;bottom:-60px;width:180px" viewBox="-50 -50 100 100"><path fill="#c9a04a"/></svg>
+  </div>
+  <div class="wrap hero-grid">
+    <div>
+      <p class="kick">48B MacCurtain Street · Cork · since the 1960s</p>
+      <h1><span class="w">Three</span> <span class="w">generations</span> <span class="w">keeping</span> <span class="w"><em>Ireland</em></span> <span class="w">on</span> <span class="w">time.</span></h1>
+      <p class="lead">The Stokes family mends the clock on your mantel, the watch in your drawer and the clocks on town halls, banks and church towers from Letterkenny to Kinsale.</p>
+      <div class="hero-cta">
+        <a class="btn btn-brass" href="#estimate">Get a free estimate</a>
+        <a class="btn btn-line" href="#famous">See the clocks we keep</a>
+      </div>
+      <div class="promise"><div><b>Free</b>estimate on every repair</div><div><b>Guaranteed</b>every repaired piece</div><div><b>1600s</b>to today's clocks</div></div>
+    </div>
+    <div class="stage" aria-label="A clock face showing the time in Cork right now">
+      <div class="porthole ph1"><img src="img/irish-times.jpg" alt="The Irish Times bracket clock"><span>The Irish Times</span></div>
+      <div class="porthole ph2"><img src="img/irish-examiner.jpg" alt="Two-sided iron clock above the Irish Examiner sign"><span>Irish Examiner</span></div>
+      <div class="porthole ph3"><img src="img/ballina-station.jpg" alt="Gold and black clock at Ballina train station"><span>Ballina Station</span></div>
+      <div class="porthole ph4"><img src="img/crumlin-gate-bar.jpg" alt="The Gate Bar arch clock in Crumlin"><span>Crumlin</span></div>
+      <div class="porthole ph5"><img src="img/walsh-navan.jpg" alt="Walsh &amp; Sons bracket clock in Navan"><span>Navan</span></div>
+      <div class="face">
+        <div class="pendulum"></div>
+        <svg viewBox="-110 -110 220 220">
+          <defs>
+            <radialGradient id="en" cx="40%" cy="35%"><stop offset="0" stop-color="#fffaf0"/><stop offset=".75" stop-color="#f1e6cf"/><stop offset="1" stop-color="#d9c7a1"/></radialGradient>
+            <linearGradient id="br" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0d488"/><stop offset=".5" stop-color="#9c7530"/><stop offset="1" stop-color="#e7c878"/></linearGradient>
+          </defs>
+          <circle r="108" fill="url(#br)"/>
+          <circle r="99" fill="#2a1a10"/>
+          <circle r="96" fill="url(#en)"/>
+          <g id="ticks"></g>
+          <g id="nums" font-family="Cinzel,serif" font-weight="700" font-size="15" fill="#21140d" text-anchor="middle"></g>
+          <text y="-36" text-anchor="middle" font-family="Cinzel,serif" font-size="9" letter-spacing="2.5" fill="#7d2f1b">STOKES</text>
+          <text y="44" text-anchor="middle" font-family="Cormorant Garamond,serif" font-style="italic" font-size="10" fill="#6f5f52">Cork</text>
+          <g id="hh"><path d="M-3.5 10 L-2 -40 Q0 -50 2 -40 L3.5 10Z" fill="#21140d"/><circle cy="-34" r="5" fill="none" stroke="#21140d" stroke-width="2.2"/></g>
+          <g id="mh"><path d="M-2.5 12 L-1.2 -70 L0 -78 L1.2 -70 L2.5 12Z" fill="#21140d"/></g>
+          <g id="sh"><path d="M-.8 18 L-.5 -82 L.5 -82 L.8 18Z" fill="#7d2f1b"/><circle cy="12" r="4" fill="#7d2f1b"/></g>
+          <circle r="5" fill="#c9a04a" stroke="#21140d" stroke-width="1"/>
+        </svg>
+      </div>
+      <p class="tick-note">This dial is showing the time in Cork, right now.</p>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap story-grid">
+    <div>
+      <p class="kick">The family</p>
+      <h2>A love of clocks, <em>handed down</em> like one.</h2>
+      <p>Clock making and restoration has been in the Stokes family for generations. The shop and workshop are still where they started, on MacCurtain Street in Cork, and the work now reaches every county in Ireland.</p>
+      <div class="gens">
+        <div class="gen" data-n="I"><h3>Knollys Stokes</h3><p>A well-known collector of clocks and veteran cars, and a hands-on restorer of his own clock and watch collection.</p></div>
+        <div class="gen" data-n="II"><h3>Christopher Stokes</h3><p>Turned the family passion into a business, opening the shop and workshops on MacCurtain Street.</p></div>
+        <div class="gen" data-n="III"><h3>Philip Stokes</h3><p>Trained in clock and watchmaking at the Irish Swiss Institute of Horology in Dublin, and runs the shop today. Always happy to share what he knows with anyone who asks.</p></div>
+      </div>
+    </div>
+    <div class="story-photos">
+      <figure class="sp sp1"><img src="img/shop-clocks.jpg" alt="Clocks waiting on the workshop bench in Cork"></figure>
+      <figure class="sp sp2"><img src="img/bracket-clock.jpg" alt="An antique bracket clock restored by Stokes"></figure>
+      <figure class="sp sp3"><img src="img/hex-dial.jpg" alt="A hexagonal clock dial signed Stokes Cork"></figure>
+      <blockquote class="quote">“It's the type of game you couldn't do unless you loved it.”<small>Philip Stokes, The Irish Times, 2014</small></blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="famous" id="famous">
+  <div class="wrap">
+    <p class="kick">Famous clocks</p>
+    <h2>Clocks you've <em>set your watch by</em>.</h2>
+    <div class="dial-list">
+      <article class="dl"><svg class="mini" viewBox="-25 -25 50 50"><circle r="23" fill="none" stroke="#c9a04a" stroke-width="1.5"/><circle r="19" fill="#f4ecdc"/><g transform="rotate(130.0)"><line y2="-10" stroke="#21140d" stroke-width="2.4" stroke-linecap="round"/></g><g class="mh2" transform="rotate(120)"><line y2="-15" stroke="#21140d" stroke-width="1.5" stroke-linecap="round"/></g><circle r="2" fill="#7d2f1b"/></svg><p class="num">I</p><h3>Shandon, St Anne's</h3><p><b style="color:#e7c878">Cork.</b> The four-faced clock on the tower over Cork, older than Big Ben. Philip worked on its restoration in 2014.</p></article><article class="dl"><svg class="mini" viewBox="-25 -25 50 50"><circle r="23" fill="none" stroke="#c9a04a" stroke-width="1.5"/><circle r="19" fill="#f4ecdc"/><g transform="rotate(305.0)"><line y2="-10" stroke="#21140d" stroke-width="2.4" stroke-linecap="round"/></g><g class="mh2" transform="rotate(60)"><line y2="-15" stroke="#21140d" stroke-width="1.5" stroke-linecap="round"/></g><circle r="2" fill="#7d2f1b"/></svg><p class="num">II</p><h3>Clerys &amp; Eason's</h3><p><b style="color:#e7c878">O'Connell Street, Dublin.</b> Under the Clerys clock is Dublin's most famous place to meet. The Irish Times reported the family made both clocks.</p></article><article class="dl"><svg class="mini" viewBox="-25 -25 50 50"><circle r="23" fill="none" stroke="#c9a04a" stroke-width="1.5"/><circle r="19" fill="#f4ecdc"/><g transform="rotate(82.5)"><line y2="-10" stroke="#21140d" stroke-width="2.4" stroke-linecap="round"/></g><g class="mh2" transform="rotate(270)"><line y2="-15" stroke="#21140d" stroke-width="1.5" stroke-linecap="round"/></g><circle r="2" fill="#7d2f1b"/></svg><p class="num">III</p><h3>The Tait Clock</h3><p><b style="color:#e7c878">Limerick.</b> The four-dial clock and bells in the centre of Limerick, restored by the Stokes workshop.</p></article><article class="dl"><svg class="mini" viewBox="-25 -25 50 50"><circle r="23" fill="none" stroke="#c9a04a" stroke-width="1.5"/><circle r="19" fill="#f4ecdc"/><g transform="rotate(212.5)"><line y2="-10" stroke="#21140d" stroke-width="2.4" stroke-linecap="round"/></g><g class="mh2" transform="rotate(30)"><line y2="-15" stroke="#21140d" stroke-width="1.5" stroke-linecap="round"/></g><circle r="2" fill="#7d2f1b"/></svg><p class="num">IV</p><h3>Kilkenny City Hall</h3><p><b style="color:#e7c878">Kilkenny.</b> Remade by the family in the 1980s after a fire destroyed the original, four dials and a bell system.</p></article><article class="dl"><svg class="mini" viewBox="-25 -25 50 50"><circle r="23" fill="none" stroke="#c9a04a" stroke-width="1.5"/><circle r="19" fill="#f4ecdc"/><g transform="rotate(357.5)"><line y2="-10" stroke="#21140d" stroke-width="2.4" stroke-linecap="round"/></g><g class="mh2" transform="rotate(330)"><line y2="-15" stroke="#21140d" stroke-width="1.5" stroke-linecap="round"/></g><circle r="2" fill="#7d2f1b"/></svg><p class="num">V</p><h3>NUI Galway</h3><p><b style="color:#e7c878">Galway.</b> The university's clock, restored by the same Cork family.</p></article><article class="dl"><svg class="mini" viewBox="-25 -25 50 50"><circle r="23" fill="none" stroke="#c9a04a" stroke-width="1.5"/><circle r="19" fill="#f4ecdc"/><g transform="rotate(165.0)"><line y2="-10" stroke="#21140d" stroke-width="2.4" stroke-linecap="round"/></g><g class="mh2" transform="rotate(180)"><line y2="-15" stroke="#21140d" stroke-width="1.5" stroke-linecap="round"/></g><circle r="2" fill="#7d2f1b"/></svg><p class="num">VI</p><h3>The Irish Times</h3><p><b style="color:#e7c878">Dublin.</b> The bracket clock outside the newspaper, restored in the workshop.</p></article>
+    </div>
+    <p class="src">Source: The Irish Times, 27 September 2014, and the Stokes Clocks project list.</p>
+  </div>
+</section>
+
+<section class="mapsec" id="map">
+  <div class="wrap map-grid">
+    <div class="map-box">
+      <svg viewBox="-10 -10 350 440" role="img" aria-label="Map of Ireland with towns where Stokes Clocks has worked">
+        <path class="isle" d="M273.2 141.1 L268.1 140.5 L264.5 142.3 L262.2 143.9 L259.9 143.6 L253.5 144.3 L247.4 144.1 L246.6 141.5 L247.6 133.7 L246.3 131.5 L240.5 130.4 L238.3 128.6 L235.0 123.1 L234.4 120.6 L233.9 117.1 L230.4 112.6 L226.1 109.3 L223.6 109.2 L218.6 114.5 L214.5 119.8 L215.9 122.5 L217.3 126.0 L215.1 128.6 L208.3 134.4 L207.2 136.7 L205.4 137.9 L202.2 136.3 L194.1 136.6 L190.4 135.6 L186.1 131.3 L175.6 128.5 L173.8 121.6 L171.8 120.3 L159.9 108.6 L158.3 104.6 L159.9 102.3 L164.3 98.8 L179.2 92.9 L181.6 90.5 L182.1 88.4 L177.7 86.0 L173.7 83.4 L172.4 81.7 L172.3 80.2 L174.5 78.2 L179.0 78.1 L182.6 79.0 L185.4 77.2 L190.4 75.4 L193.7 73.2 L196.6 67.5 L199.7 62.3 L200.0 59.5 L202.6 49.7 L204.1 47.2 L213.5 40.8 L215.9 44.3 L220.6 45.2 L224.7 41.9 L229.7 31.7 L233.2 31.1 L237.0 31.9 L244.5 30.7 L257.9 25.9 L263.8 25.8 L272.2 28.3 L278.5 28.3 L284.1 35.5 L287.0 47.0 L294.0 58.4 L303.1 68.3 L303.4 74.3 L300.2 77.5 L293.4 81.6 L293.4 85.9 L297.9 83.7 L301.8 82.7 L311.1 83.7 L314.3 88.0 L316.6 94.6 L317.8 100.0 L317.0 105.8 L314.5 104.0 L311.9 98.7 L309.1 96.3 L305.8 95.0 L307.3 102.2 L306.7 111.8 L308.1 112.7 L312.6 112.9 L309.6 122.7 L303.6 125.4 L296.6 126.4 L294.9 129.9 L293.6 134.4 L289.9 141.1 L285.1 144.9 L279.1 144.1 L273.2 141.1Z M50.8 158.7 L50.5 161.5 L46.1 157.9 L44.0 154.0 L31.9 152.2 L36.9 148.3 L39.4 149.5 L47.9 149.6 L50.3 151.3 L50.8 158.7Z M213.5 40.8 L204.1 47.2 L202.6 49.7 L200.0 59.5 L199.7 62.3 L196.6 67.5 L193.7 73.2 L190.4 75.4 L185.4 77.2 L182.6 79.0 L179.0 78.1 L174.5 78.2 L172.3 80.2 L172.4 81.7 L173.7 83.4 L177.7 86.0 L182.1 88.4 L181.6 90.5 L179.2 92.9 L164.3 98.8 L159.9 102.3 L158.3 104.6 L159.9 108.6 L171.8 120.3 L173.8 121.6 L175.6 128.5 L186.1 131.3 L190.4 135.6 L194.1 136.6 L202.2 136.3 L205.4 137.9 L207.2 136.7 L208.3 134.4 L215.1 128.6 L217.3 126.0 L215.9 122.5 L214.5 119.8 L218.6 114.5 L223.6 109.2 L226.1 109.3 L230.4 112.6 L233.9 117.1 L234.4 120.6 L235.0 123.1 L238.3 128.6 L240.5 130.4 L246.3 131.5 L247.6 133.7 L246.6 141.5 L247.4 144.1 L253.5 144.3 L259.9 143.6 L262.2 143.9 L264.5 142.3 L268.1 140.5 L273.2 141.1 L275.7 144.6 L276.8 148.3 L272.4 149.6 L267.8 148.9 L265.6 151.3 L265.5 155.9 L267.0 161.8 L270.1 166.0 L272.5 175.4 L274.6 185.9 L277.7 192.2 L278.4 200.1 L277.9 204.0 L278.5 210.9 L277.1 213.4 L278.2 219.9 L281.9 233.4 L283.5 240.9 L284.6 257.3 L281.9 263.4 L278.4 269.3 L276.1 276.2 L274.3 283.7 L273.2 295.7 L265.6 309.8 L262.3 313.3 L258.6 315.5 L266.8 325.3 L260.1 329.7 L252.7 331.1 L244.6 328.6 L239.5 329.0 L234.9 332.1 L233.1 334.1 L231.7 333.1 L228.6 325.0 L226.4 333.4 L221.7 336.1 L213.7 335.5 L200.3 337.7 L195.1 340.1 L193.0 343.8 L191.4 348.1 L189.3 350.7 L186.9 352.0 L176.6 355.2 L174.6 356.5 L169.8 363.4 L163.5 367.4 L158.3 368.6 L153.7 364.6 L151.8 362.2 L149.6 360.9 L142.5 361.1 L144.8 362.4 L146.2 365.2 L146.9 370.7 L146.1 376.1 L142.6 378.8 L138.5 379.3 L131.9 384.9 L123.2 386.4 L118.4 391.5 L89.6 400.2 L88.0 400.3 L84.0 398.1 L79.7 397.1 L75.4 397.8 L63.4 402.6 L57.5 401.7 L65.0 389.6 L75.0 383.6 L76.0 381.9 L72.7 381.1 L53.7 385.3 L47.1 388.9 L40.5 389.9 L43.6 384.4 L52.1 376.9 L56.7 373.4 L59.5 372.0 L62.6 367.6 L71.6 362.6 L42.7 372.9 L35.1 371.6 L33.3 368.8 L27.4 370.1 L25.1 363.1 L33.9 352.5 L39.0 348.0 L45.1 345.5 L50.9 342.0 L53.1 337.7 L50.3 336.3 L32.8 337.4 L24.4 336.5 L24.9 333.1 L26.4 329.3 L35.1 322.8 L39.8 321.8 L44.0 322.4 L48.1 324.1 L51.4 326.2 L61.3 325.0 L57.2 320.9 L56.4 312.5 L53.3 309.6 L57.3 305.7 L61.9 303.4 L69.6 295.3 L72.4 294.1 L87.6 292.1 L104.0 287.9 L120.2 282.0 L111.9 278.8 L107.9 274.5 L101.5 283.2 L96.9 286.5 L83.8 288.3 L79.7 287.3 L73.9 284.6 L72.1 285.6 L70.4 287.7 L61.7 292.0 L52.7 293.0 L63.2 285.2 L76.6 271.9 L79.6 267.7 L83.8 260.4 L82.5 257.1 L79.8 255.3 L89.5 240.2 L92.9 237.5 L99.1 237.1 L103.7 234.7 L105.7 234.7 L107.5 233.8 L111.5 229.3 L105.3 226.4 L99.0 225.0 L79.3 226.5 L76.7 226.2 L74.2 224.8 L72.6 222.8 L71.4 217.7 L70.0 216.6 L65.5 216.6 L61.2 218.1 L58.1 218.0 L55.1 215.7 L59.9 210.5 L53.7 209.3 L47.5 210.3 L42.3 208.7 L42.1 205.4 L44.5 202.2 L41.4 199.1 L40.7 195.1 L44.0 193.2 L47.6 193.9 L55.0 191.0 L64.4 189.6 L56.3 186.7 L53.1 184.2 L52.9 180.5 L53.6 177.3 L62.9 171.9 L72.8 169.5 L72.1 165.9 L72.8 162.0 L62.8 160.9 L52.8 163.6 L53.9 156.2 L56.3 149.6 L56.7 145.2 L56.3 140.5 L51.6 142.5 L51.1 135.8 L49.1 131.3 L42.2 134.4 L42.4 128.4 L44.3 124.2 L47.9 122.4 L51.5 123.2 L58.2 123.1 L64.6 120.0 L73.8 119.1 L88.5 120.1 L98.6 129.0 L101.2 127.4 L105.3 121.8 L107.2 121.2 L122.4 123.7 L131.9 126.9 L134.4 125.9 L133.1 119.6 L129.8 115.3 L133.9 109.6 L138.9 105.8 L142.2 103.9 L149.9 101.5 L153.2 99.3 L155.4 92.0 L159.0 85.9 L139.7 89.1 L121.4 81.9 L124.3 76.8 L128.2 73.9 L134.8 71.7 L135.5 69.1 L138.9 66.8 L144.4 61.1 L142.4 53.5 L143.5 48.0 L147.5 44.4 L148.8 39.2 L150.6 35.4 L158.7 34.0 L166.6 30.5 L169.4 30.8 L178.7 30.0 L181.8 31.4 L181.1 25.2 L186.8 24.4 L189.0 25.6 L190.0 30.0 L192.6 32.9 L193.4 37.8 L191.6 41.6 L188.7 44.5 L191.4 47.5 L187.3 52.9 L191.7 50.6 L198.0 45.3 L197.7 41.0 L196.6 35.5 L194.9 30.6 L195.7 25.2 L199.2 21.8 L208.6 20.1 L204.7 14.0 L208.2 13.4 L211.9 14.7 L217.3 19.5 L223.0 23.2 L228.9 26.2 L223.2 32.2 L216.3 36.3 L213.5 40.8Z"/>
+        <g id="pins"><g class="pin" data-name="Cork"><circle class="ring" cx="138.9" cy="360.0" r="4"/><circle class="dot" cx="138.9" cy="360.0" r="4.5"/><text x="147.9" y="363.5" text-anchor="start">Cork</text></g><g class="pin" data-name="Dublin"><circle class="ring" cx="270.7" cy="215.0" r="4"/><circle class="dot" cx="270.7" cy="215.0" r="4.5"/><text x="261.7" y="218.5" text-anchor="end">Dublin</text></g><g class="pin" data-name="Waterford"><circle class="ring" cx="220.0" cy="324.0" r="4"/><circle class="dot" cx="220.0" cy="324.0" r="4.5"/><text x="229.0" y="327.5" text-anchor="start">Waterford</text></g><g class="pin" data-name="Killarney"><circle class="ring" cx="76.9" cy="344.0" r="4"/><circle class="dot" cx="76.9" cy="344.0" r="4.5"/><text x="85.9" y="347.5" text-anchor="start">Killarney</text></g><g class="pin" data-name="Clarecastle"><circle class="ring" cx="109.7" cy="269.0" r="4"/><circle class="dot" cx="109.7" cy="269.0" r="4.5"/><text x="118.7" y="272.5" text-anchor="start">Clarecastle</text></g><g class="pin" data-name="Limerick"><circle class="ring" cx="129.4" cy="284.0" r="4"/><circle class="dot" cx="129.4" cy="284.0" r="4.5"/><text x="138.4" y="287.5" text-anchor="start">Limerick</text></g><g class="pin" data-name="Tipperary"><circle class="ring" cx="157.4" cy="303.0" r="4"/><circle class="dot" cx="157.4" cy="303.0" r="4.5"/><text x="166.4" y="306.5" text-anchor="start">Tipperary</text></g><g class="pin" data-name="Foxford"><circle class="ring" cx="100.8" cy="152.0" r="4"/><circle class="dot" cx="100.8" cy="152.0" r="4.5"/><text x="109.8" y="155.5" text-anchor="start">Foxford</text></g><g class="pin" data-name="Galway"><circle class="ring" cx="104.3" cy="223.0" r="4"/><circle class="dot" cx="104.3" cy="223.0" r="4.5"/><text x="113.3" y="226.5" text-anchor="start">Galway</text></g><g class="pin" data-name="Sligo"><circle class="ring" cx="138.9" cy="123.0" r="4"/><circle class="dot" cx="138.9" cy="123.0" r="4.5"/><text x="147.9" y="126.5" text-anchor="start">Sligo</text></g><g class="pin" data-name="Kinsale"><circle class="ring" cx="135.9" cy="380.0" r="4"/><circle class="dot" cx="135.9" cy="380.0" r="4.5"/><text x="144.9" y="383.5" text-anchor="start">Kinsale</text></g><g class="pin" data-name="Carrick-on-Shannon"><circle class="ring" cx="161.6" cy="155.0" r="4"/><circle class="dot" cx="161.6" cy="155.0" r="4.5"/><text x="170.6" y="158.5" text-anchor="start">Carrick-on-Shannon</text></g><g class="pin" data-name="Kilkenny"><circle class="ring" cx="211.7" cy="285.0" r="4"/><circle class="dot" cx="211.7" cy="285.0" r="4.5"/><text x="220.7" y="288.5" text-anchor="start">Kilkenny</text></g><g class="pin" data-name="Trim"><circle class="ring" cx="239.1" cy="195.0" r="4"/><circle class="dot" cx="239.1" cy="195.0" r="4.5"/><text x="230.1" y="198.5" text-anchor="end">Trim</text></g><g class="pin" data-name="Mullingar"><circle class="ring" cx="206.3" cy="197.0" r="4"/><circle class="dot" cx="206.3" cy="197.0" r="4.5"/><text x="215.3" y="200.5" text-anchor="start">Mullingar</text></g><g class="pin" data-name="Enniscorthy"><circle class="ring" cx="252.2" cy="300.0" r="4"/><circle class="dot" cx="252.2" cy="300.0" r="4.5"/><text x="243.2" y="303.5" text-anchor="end">Enniscorthy</text></g><g class="pin" data-name="Kildare"><circle class="ring" cx="231.9" cy="234.0" r="4"/><circle class="dot" cx="231.9" cy="234.0" r="4.5"/><text x="222.9" y="237.5" text-anchor="end">Kildare</text></g><g class="pin" data-name="Tullamore"><circle class="ring" cx="197.4" cy="223.0" r="4"/><circle class="dot" cx="197.4" cy="223.0" r="4.5"/><text x="206.4" y="226.5" text-anchor="start">Tullamore</text></g><g class="pin" data-name="Bailieborough"><circle class="ring" cx="228.4" cy="159.0" r="4"/><circle class="dot" cx="228.4" cy="159.0" r="4.5"/><text x="219.4" y="162.5" text-anchor="end">Bailieborough</text></g><g class="pin" data-name="Dundalk"><circle class="ring" cx="262.3" cy="150.0" r="4"/><circle class="dot" cx="262.3" cy="150.0" r="4.5"/><text x="253.3" y="153.5" text-anchor="end">Dundalk</text></g><g class="pin" data-name="Monaghan"><circle class="ring" cx="228.4" cy="125.0" r="4"/><circle class="dot" cx="228.4" cy="125.0" r="4.5"/><text x="219.4" y="128.5" text-anchor="end">Monaghan</text></g><g class="pin" data-name="Limavady"><circle class="ring" cx="230.7" cy="45.0" r="4"/><circle class="dot" cx="230.7" cy="45.0" r="4.5"/><text x="221.7" y="48.5" text-anchor="end">Limavady</text></g><g class="pin" data-name="Newry"><circle class="ring" cx="265.9" cy="132.0" r="4"/><circle class="dot" cx="265.9" cy="132.0" r="4.5"/><text x="256.9" y="135.5" text-anchor="end">Newry</text></g><g class="pin" data-name="Letterkenny"><circle class="ring" cx="183.0" cy="55.0" r="4"/><circle class="dot" cx="183.0" cy="55.0" r="4.5"/><text x="192.0" y="58.5" text-anchor="start">Letterkenny</text></g></g>
+      </svg>
+    </div>
+    <div class="map-copy">
+      <p class="kick">Across Ireland</p>
+      <h2>From Letterkenny <em>to Kinsale</em>.</h2>
+      <p>Town halls, cathedrals, banks, shopfronts and golf clubs. Government clocks and big church bell systems from Donegal to Waterford, Galway to Dublin. Tap a town to find it on the map.</p>
+      <div class="places" id="places"></div>
+      <div class="count"><span id="cnt">0</span><small>towns on this map, and counting</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <div class="svc-head">
+      <div><p class="kick">Repairs &amp; restoration</p><h2>Bring it in, <em>or we'll come up the tower.</em></h2></div>
+      <p>Free estimate on all repair work, and every repaired piece is fully guaranteed. They've worked on clocks made in the 1600s, and on ones made this year.</p>
+    </div>
+    <div class="bench">
+      <article class="side">
+        <div class="side-img"><img src="img/white-dial.jpg" alt="A hand-painted clock dial signed Stokes Cork"><span class="cinzel">At the workshop</span></div>
+        <ul>
+          <li><i>I</i><div><b>Clocks</b><span>Longcase, mantel, bracket and wall clocks. Pendulum, weight and spring driven, mechanical or quartz. Re-pivoting, bushing, new wheels cut, dials repainted by hand, cases restored.</span></div></li>
+          <li><i>II</i><div><b>Watches</b><span>Wrist, pocket and antique watches of every make, Rolex and Omega included. Cases and dials restored, watch chains supplied.</span></div></li>
+          <li><i>III</i><div><b>Barometers</b><span>Mercury banjo and stick, aneroid, ship barometers and barographs. Dials resilvered, new bevelled glasses cut, mercury replaced.</span></div></li>
+        </ul>
+      </article>
+      <article class="side">
+        <div class="side-img"><img src="img/stable-turret2.jpg" alt="A timber turret clock built by Stokes Clocks"><span class="cinzel">On site, anywhere in Ireland</span></div>
+        <ul>
+          <li><i>IV</i><div><b>Turret clocks</b><span>The complete package: tower, clocks, roof and weather vane. One to four dials, 600 to 1200 mm, in any RAL colour, matched to your slates or tiles.</span></div></li>
+          <li><i>V</i><div><b>Bells</b><span>Church and public bells removed, restored and rehung. New clappers, yokes and bearings, electronic chiming for the hours, Mass and special days, with night silencing.</span></div></li>
+          <li><i>VI</i><div><b>Dials &amp; hands</b><span>New clock dials and hands made in the workshop, gold leafing and copper work for shopfront and public clocks.</span></div></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="bell">
+  <div class="wrap bell-grid">
+    <div class="bell-photos"><img src="img/bell-cork.jpg" alt="A church bell restored in Cork"><img src="img/bells-row.jpg" alt="A row of bronze bells in a belfry"></div>
+    <div>
+      <p class="kick" style="color:var(--brass-2)">Church &amp; public bells</p>
+      <h2>Some of our work you hear before you see.</h2>
+      <p>From the yoke to the clapper, a restored bell should ring for another hundred years. Press the button to hear one strike.</p>
+    </div>
+    <button class="ring" id="ring" aria-label="Play a bell strike"><span><svg viewBox="0 0 60 60"><path d="M30 6c-2 0-3 1.4-3 3v1.6C18 12.4 14 20 14 30v9l-5 7h42l-5-7v-9c0-10-4-17.6-13-19.4V9c0-1.6-1-3-3-3z" fill="currentColor"/><circle cx="30" cy="51" r="4.5" fill="currentColor"/></svg>Ring it</span></button>
+  </div>
+</section>
+
+<section class="wall">
+  <div class="wrap">
+    <p class="kick">From the project book</p>
+    <h2>A wall of <em>clocks we've kept</em>.</h2>
+    <div class="frames">
+      <figure class="fr"><div class="pic"><img src="img/dublin-castle.jpg" alt="Dublin Castle" loading="lazy"></div><figcaption>Dublin Castle<small>Dublin</small></figcaption></figure><figure class="fr"><div class="pic"><img src="img/irish-times.jpg" alt="The Irish Times" loading="lazy"></div><figcaption>The Irish Times<small>Dublin</small></figcaption></figure><figure class="fr"><div class="pic"><img src="img/chester-beatty.jpg" alt="Chester Beatty" loading="lazy"></div><figcaption>Chester Beatty<small>Dublin</small></figcaption></figure><figure class="fr"><div class="pic"><img src="img/walsh-navan.jpg" alt="Walsh &amp; Sons" loading="lazy"></div><figcaption>Walsh &amp; Sons<small>Navan</small></figcaption></figure><figure class="fr"><div class="pic"><img src="img/egans.jpg" alt="Egan's" loading="lazy"></div><figcaption>Egan's<small>Shopfront clock</small></figcaption></figure><figure class="fr"><div class="pic"><img src="img/credit-union.jpg" alt="Credit Union House" loading="lazy"></div><figcaption>Credit Union House<small>Bracket clock</small></figcaption></figure><figure class="fr"><div class="pic"><img src="img/bronze-dial.jpg" alt="Bronze dial on stone" loading="lazy"></div><figcaption>Bronze dial on stone<small>Made in the workshop</small></figcaption></figure><figure class="fr"><div class="pic"><img src="img/copper-dome.jpg" alt="Copper-domed turret" loading="lazy"></div><figcaption>Copper-domed turret<small>Turret clock</small></figcaption></figure><figure class="fr"><div class="pic"><img src="img/green-dial.jpg" alt="Green enamel dial" loading="lazy"></div><figcaption>Green enamel dial<small>Signed Stokes Cork</small></figcaption></figure><figure class="fr"><div class="pic"><img src="img/blue-moon-dial.jpg" alt="Moon-phase dial" loading="lazy"></div><figcaption>Moon-phase dial<small>Wall clock</small></figcaption></figure><figure class="fr"><div class="pic"><img src="img/turret-fields.jpg" alt="Rooftop turret" loading="lazy"></div><figcaption>Rooftop turret<small>Turret clock</small></figcaption></figure><figure class="fr"><div class="pic"><img src="img/gilded-bracket.jpg" alt="Gilded bracket clock" loading="lazy"></div><figcaption>Gilded bracket clock<small>Shopfront clock</small></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="est" id="estimate">
+  <div class="wrap est-grid">
+    <div>
+      <p class="kick">Free estimate</p>
+      <h2>Tell us about <em>your clock.</em></h2>
+      <p>Pick what it is, say what it's doing (or not doing), and your email app will open with a note ready for Philip. A photo helps: add one before you send.</p>
+      <p>Prefer to talk? Ring the shop on <a href="tel:+353214551195"><b>021 455 1195</b></a> or call in to 48B MacCurtain Street.</p>
+    </div>
+    <div class="ticket">
+      <label>What needs fixing?</label>
+      <div class="chips" id="what"><button class="on">Clock</button><button>Watch</button><button>Barometer</button><button>Bell</button><button>Outdoor / turret clock</button></div>
+      <label>What's it doing?</label>
+      <div class="chips" id="issue"><button class="on">Stopped</button><button>Losing time</button><button>Won't strike</button><button>Damaged case or dial</button><button>Just needs a service</button></div>
+      <label for="note">Anything else (age, maker, where it is)</label>
+      <textarea id="note" placeholder="e.g. My grandmother's mantel clock, about 100 years old, stopped last winter."></textarea>
+      <a class="btn" id="send" href="mailto:info@stokesclocks.ie">Write the email</a>
+      <p class="fine">Free estimate on all repair work · every repair fully guaranteed</p>
+    </div>
+  </div>
+</section>
+
+<footer class="visit" id="visit">
+  <div class="wrap">
+    <div class="visit-grid">
+      <div><h3>Stokes Clocks</h3><p>Clocks and watches bought, sold and repaired. A family business with three generations of experience, in Cork city centre.</p></div>
+      <div><p class="cinzel">The shop</p><p>48B MacCurtain Street<br>Cork, Ireland<br><a href="https://www.google.com/maps/search/?api=1&query=Stokes+Clocks+48B+MacCurtain+Street+Cork">Get directions →</a></p></div>
+      <div><p class="cinzel">Get in touch</p><p><a href="tel:+353214551195">+353 (0)21 455 1195</a><br><a href="mailto:info@stokesclocks.ie">info@stokesclocks.ie</a><br><a href="https://www.facebook.com/StokesClocks/">Facebook</a></p></div>
+    </div>
+    <div class="fine-foot"><span>© Stokes Clocks, Cork</span><span>Preview redesign by MainStreet Revamp</span></div>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* header */
+  var top=document.getElementById('top');
+  addEventListener('scroll',function(){top.classList.toggle('solid',scrollY>40)},{passive:true});
+  /* smooth scroll */
+  if(window.Lenis&&!reduce){var l=new Lenis({lerp:.1});window.__lenis=l;function raf(t){l.raf(t);requestAnimationFrame(raf)}requestAnimationFrame(raf);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var h=a.getAttribute('href');if(h.length>1){var t=document.querySelector(h);if(t){e.preventDefault();l.scrollTo(t,{offset:-70})}}})});
+    if(window.ScrollTrigger){l.on('scroll',ScrollTrigger.update)}}
+
+  /* dial: ticks + numerals */
+  var NS='http://www.w3.org/2000/svg',tk=document.getElementById('ticks'),nm=document.getElementById('nums');
+  var R=['XII','I','II','III','IIII','V','VI','VII','VIII','IX','X','XI'];
+  for(var i=0;i<60;i++){var a=i*6*Math.PI/180,big=i%5===0,r1=big?84:88,r2=92;var ln=document.createElementNS(NS,'line');
+    ln.setAttribute('x1',Math.sin(a)*r1);ln.setAttribute('y1',-Math.cos(a)*r1);ln.setAttribute('x2',Math.sin(a)*r2);ln.setAttribute('y2',-Math.cos(a)*r2);
+    ln.setAttribute('stroke','#21140d');ln.setAttribute('stroke-width',big?2.4:.8);tk.appendChild(ln)}
+  R.forEach(function(t,i){var a=i*30*Math.PI/180,x=Math.sin(a)*71,y=-Math.cos(a)*71;var tx=document.createElementNS(NS,'text');
+    tx.setAttribute('x',x);tx.setAttribute('y',y+5);tx.setAttribute('transform','rotate('+(i*30)+' '+x+' '+y+')');tx.textContent=t;nm.appendChild(tx)});
+  /* live Cork time */
+  var hh=document.getElementById('hh'),mh=document.getElementById('mh'),sh=document.getElementById('sh');
+  var fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Dublin',hour:'numeric',minute:'numeric',second:'numeric',hour12:false});
+  function now(){var p=fmt.formatToParts(new Date()),o={};p.forEach(function(x){o[x.type]=+x.value});var ms=new Date().getMilliseconds();return{h:o.hour%12,m:o.minute,s:o.second+ms/1000}}
+  var spin=0;
+  function draw(){var t=now();var sA=t.s*6;var mA=(t.m+t.s/60)*6;var hA=(t.h+t.m/60)*30;
+    hh.setAttribute('transform','rotate('+(hA-spin*1)+')');mh.setAttribute('transform','rotate('+(mA-spin*12)+')');sh.setAttribute('transform','rotate('+sA+')');requestAnimationFrame(draw)}
+  requestAnimationFrame(draw);
+
+  /* gear shapes */
+  function gear(teeth,ro,ri,hole){var d='',n=teeth*4;for(var i=0;i<n;i++){var a=i/n*Math.PI*2,r=(i%4<2)?ro:ri;d+=(i?'L':'M')+(Math.cos(a)*r).toFixed(2)+' '+(Math.sin(a)*r).toFixed(2)}
+    d+='Z M'+hole+' 0 A'+hole+' '+hole+' 0 1 0 -'+hole+' 0 A'+hole+' '+hole+' 0 1 0 '+hole+' 0Z';return d}
+  [['g1',24,48,42,12],['g2',16,48,40,14],['g3',12,48,38,16]].forEach(function(g){var p=document.querySelector('.'+g[0]+' path');p.setAttribute('d',gear(g[1],g[2],g[3],g[4]));p.setAttribute('fill-rule','evenodd')});
+
+  if(!window.gsap||reduce){document.getElementById('cnt').textContent=document.querySelectorAll('.pin').length;return}
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.to('.g1 path',{rotation:360,transformOrigin:'50% 50%',duration:60,repeat:-1,ease:'none'});
+  gsap.to('.g2 path',{rotation:-360,transformOrigin:'50% 50%',duration:40,repeat:-1,ease:'none'});
+  gsap.to('.g3 path',{rotation:360,transformOrigin:'50% 50%',duration:30,repeat:-1,ease:'none'});
+
+  /* hero entrance: hands whirl to the right time, words drop, portholes fly in and swing */
+  var st={v:3};
+  var tl=gsap.timeline({delay:.15});
+  tl.from('.face',{scale:.6,opacity:0,rotation:-40,duration:1.3,ease:'back.out(1.6)'})
+    .from(st,{v:0,duration:0},0);
+  var whirl={v:2};spin=720;
+  tl.to(whirl,{v:0,duration:2.2,ease:'power3.out',onUpdate:function(){spin=whirl.v*360}},.2);
+  tl.from('.hero h1 .w',{y:60,opacity:0,rotationX:-80,transformOrigin:'50% 0',duration:.8,stagger:.08,ease:'back.out(2)'},.3)
+    .from('.hero .kick,.hero p.lead,.hero-cta>*,.promise>div',{y:20,opacity:0,duration:.6,stagger:.08,ease:'power2.out'},.9)
+    .from('.porthole',{x:function(i,el){return el.classList.contains('ph1')||el.classList.contains('ph4')?-700:700},y:function(i){return i%2?-200:200},rotation:function(i){return i%2?200:-200},opacity:0,duration:1.2,stagger:.14,ease:'back.out(1.2)'},.7);
+  tl.add(function(){
+    gsap.utils.toArray('.porthole').forEach(function(p,i){gsap.to(p,{rotation:(i%2?4:-4),y:'+='+(6+i*2),duration:2.2+i*.3,yoyo:true,repeat:-1,ease:'sine.inOut',transformOrigin:'50% -40%'})});
+  });
+  gsap.fromTo('.pendulum',{rotation:-14},{rotation:14,duration:1,yoyo:true,repeat:-1,ease:'sine.inOut'});
+  gsap.to('.stage',{yPercent:-12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+
+  /* story */
+  gsap.from('.gen',{x:-40,opacity:0,duration:.7,stagger:.18,ease:'power2.out',scrollTrigger:{trigger:'.gens',start:'top 80%'}});
+  gsap.from('.sp1',{x:-160,rotation:-8,opacity:0,duration:1,ease:'back.out(1.3)',scrollTrigger:{trigger:'.story-photos',start:'top 80%'}});
+  gsap.from('.sp2',{x:180,rotation:9,opacity:0,duration:1,delay:.15,ease:'back.out(1.3)',scrollTrigger:{trigger:'.story-photos',start:'top 80%'}});
+  gsap.from('.sp3',{y:140,rotation:-5,opacity:0,duration:1,delay:.3,ease:'back.out(1.3)',scrollTrigger:{trigger:'.story-photos',start:'top 80%'}});
+  gsap.from('.quote',{scale:.8,opacity:0,duration:.7,delay:.6,ease:'back.out(2)',scrollTrigger:{trigger:'.story-photos',start:'top 75%'}});
+
+  /* famous dials: little clocks spin to their hour */
+  gsap.utils.toArray('.dl').forEach(function(d,i){
+    gsap.from(d,{y:50,opacity:0,duration:.7,delay:(i%3)*.12,ease:'power2.out',scrollTrigger:{trigger:d,start:'top 88%'}});
+    var hand=d.querySelector('.mh2');if(hand)gsap.from(hand,{rotation:-720,transformOrigin:'0 0',duration:1.6,ease:'power3.out',scrollTrigger:{trigger:d,start:'top 88%'}});
+  });
+
+  /* map pins drop in */
+  var pins=gsap.utils.toArray('.pin'),cnt={v:0};
+  var mtl=gsap.timeline({scrollTrigger:{trigger:'.map-box',start:'top 70%'}});
+  mtl.from('.isle',{opacity:0,scale:.9,transformOrigin:'50% 50%',duration:.8,ease:'power2.out'})
+     .from(pins.map(function(p){return p.querySelector('.dot')}),{attr:{r:0},y:-30,opacity:0,duration:.5,stagger:.06,ease:'bounce.out'},'-=.2')
+     .to(cnt,{v:pins.length,duration:pins.length*.06,ease:'none',onUpdate:function(){document.getElementById('cnt').textContent=Math.round(cnt.v)}},'<');
+  pins.forEach(function(p,i){gsap.fromTo(p.querySelector('.ring'),{attr:{r:4},opacity:.7},{attr:{r:16},opacity:0,duration:2.4,repeat:-1,delay:i*.17,ease:'power1.out'})});
+
+  /* services, bell, wall */
+  gsap.utils.toArray('.side').forEach(function(s,i){gsap.from(s,{x:i?120:-120,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:s,start:'top 85%'}});
+    gsap.fromTo(s.querySelector('.side-img img'),{yPercent:-8},{yPercent:0,ease:'none',scrollTrigger:{trigger:s,start:'top bottom',end:'bottom top',scrub:true}})});
+  gsap.from('.bell-photos img',{y:-120,rotation:function(i){return i?12:-12},opacity:0,duration:1,stagger:.15,ease:'bounce.out',scrollTrigger:{trigger:'.bell',start:'top 75%'}});
+  gsap.utils.toArray('.fr').forEach(function(f,i){gsap.from(f,{x:(i%2?1:-1)*(200+i*20),rotation:(i%2?1:-1)*120,opacity:0,duration:1,ease:'back.out(1.2)',scrollTrigger:{trigger:f,start:'top 92%'}})});
+  gsap.from('.ticket',{y:80,rotation:3,opacity:0,duration:.9,ease:'back.out(1.4)',scrollTrigger:{trigger:'.ticket',start:'top 85%'}});
+})();
+
+/* map place buttons */
+(function(){
+  var box=document.getElementById('places');
+  document.querySelectorAll('.pin').forEach(function(p){var b=document.createElement('button');b.textContent=p.dataset.name;box.appendChild(b);
+    function on(){document.querySelectorAll('.pin.on,.places button.on').forEach(function(x){x.classList.remove('on')});p.classList.add('on');b.classList.add('on')}
+    b.addEventListener('click',on);p.addEventListener('click',on);p.style.cursor='pointer'});
+})();
+
+/* bell: synthesised strike */
+(function(){
+  var btn=document.getElementById('ring'),ctx;
+  btn.addEventListener('click',function(){
+    ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();var t=ctx.currentTime;
+    [[1,.5,4.5],[2.0,.22,3],[2.4,.18,2.4],[3.0,.12,2],[4.2,.08,1.4],[5.4,.05,1]].forEach(function(p){
+      var o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=196*p[0];
+      g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(p[1],t+.006);g.gain.exponentialRampToValueAtTime(.0001,t+p[2]);
+      o.connect(g);g.connect(ctx.destination);o.start(t);o.stop(t+p[2]+.1)});
+    if(window.gsap){gsap.fromTo('.ring svg',{rotation:-25},{rotation:0,duration:1.6,ease:'elastic.out(1.2,.2)'})}
+  });
+})();
+
+/* estimate ticket → mailto */
+(function(){
+  function pick(id){var g=document.getElementById(id);g.addEventListener('click',function(e){if(e.target.tagName!=='BUTTON')return;g.querySelectorAll('button').forEach(function(b){b.classList.remove('on')});e.target.classList.add('on');upd()})}
+  pick('what');pick('issue');
+  var note=document.getElementById('note'),send=document.getElementById('send');
+  function upd(){var w=document.querySelector('#what .on').textContent,i=document.querySelector('#issue .on').textContent;
+    var body='Hello Philip,\n\nI have a '+w.toLowerCase()+' that I would like an estimate for.\nWhat it is doing: '+i.toLowerCase()+'.\n\n'+(note.value?note.value+'\n\n':'')+'Thank you,\n';
+    send.href='mailto:info@stokesclocks.ie?subject='+encodeURIComponent('Free estimate: '+w)+'&body='+encodeURIComponent(body)}
+  note.addEventListener('input',upd);upd();
+})();
+</script>
+</body>
+</html>
