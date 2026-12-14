@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luvaria Ulisses — luvas feitas à mão no Chiado desde 1925</title>
+<meta name="description" content="A última casa em Portugal com venda exclusiva de luvas. Rua do Carmo 87-A, Chiado, Lisboa, desde 1925. Luvas de pele feitas na nossa oficina e provadas à medida.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Cinzel:wght@500;700&family=Karla:wght@400;600;800&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--bord:#7a1424;--bord-d:#4d0c17;--wine:#2a0a10;--gold:#d4ad62;--gold-l:#f0d79c;--marble:#efe8dc;--cream:#f8f3ea;--ink:#2a1a1c;--mute:#7a6a68}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.65 Karla,system-ui,sans-serif;color:var(--ink);background:var(--cream)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+h1,h2,h3{font-family:"Bodoni Moda",serif;font-weight:600;line-height:1.05}
+h2{font-size:clamp(2.2rem,4.6vw,3.8rem)}
+h2 em{font-weight:400;color:var(--bord)}
+.kick{font:700 .74rem/1 Cinzel;letter-spacing:.3em;text-transform:uppercase;color:var(--bord)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.95rem 1.5rem;border-radius:2px;font-weight:800;text-decoration:none;letter-spacing:.04em;transition:background .25s,color .25s}
+.btn-gold{background:var(--gold);color:var(--wine)}
+.btn-gold:hover{background:var(--gold-l)}
+.btn-line{border:1px solid rgba(240,215,156,.5);color:var(--gold-l)}
+.btn-line:hover{background:rgba(240,215,156,.1)}
+.top{position:fixed;inset:0 0 auto;z-index:60;transition:background .3s}
+.top.solid{background:rgba(42,10,16,.92);backdrop-filter:blur(8px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;color:var(--gold-l)}
+.logo{font:700 1.15rem/1 Cinzel;letter-spacing:.14em;text-decoration:none;display:flex;flex-direction:column;gap:.25rem}
+.logo small{font:400 .62rem Karla;letter-spacing:.3em;opacity:.7}
+.nav{display:flex;gap:1.7rem;font-size:.9rem;font-weight:600}
+.nav a{text-decoration:none;opacity:.85}.nav a:hover{opacity:1;color:#fff}
+/* hero */
+.hero{position:relative;min-height:max(100svh,820px);background:radial-gradient(ellipse at 70% 45%,#5a1220 0%,var(--wine) 60%,#16050a 100%);color:var(--marble);overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 2px,transparent 2px 90px)}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr 1fr;gap:2rem;align-items:center;min-height:max(100svh,820px);padding:6rem 0 3rem}
+.hero .kick{color:var(--gold)}
+.hero h1{font-size:clamp(3rem,6.6vw,6.2rem);margin:1rem 0 1.2rem;color:#fff}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:inline-block}
+.hero h1 em{font-weight:400;color:var(--gold-l)}
+.lead{font-size:1.12rem;max-width:42ch;color:rgba(239,232,220,.8)}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+.since{display:flex;gap:2rem;margin-top:2.4rem}
+.since div b{display:block;font:600 2.2rem/1 "Bodoni Moda";color:var(--gold-l)}
+.since div span{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(239,232,220,.6)}
+.fit{position:relative;height:620px}
+.fit svg{width:100%;height:100%;overflow:visible}
+.colname{position:absolute;left:50%;bottom:4%;transform:translateX(-50%);text-align:center;color:var(--gold-l)}
+.colname b{display:block;font:400 2.2rem/1 "Pinyon Script"}
+.colname span{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;opacity:.7}
+.talc{position:absolute;width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.85);filter:blur(1.5px);pointer-events:none}
+/* story */
+.story{padding:7rem 0;background:var(--cream)}
+.story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:start;margin-top:2.6rem}
+.facade{position:relative;border:10px solid #fff;box-shadow:0 30px 60px -30px rgba(42,10,16,.5);transform:rotate(-2deg)}
+.facade img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.facade .tag{position:absolute;right:-1.4rem;bottom:2rem;background:var(--bord);color:var(--gold-l);font:700 .8rem Cinzel;letter-spacing:.2em;padding:.7rem 1rem;transform:rotate(4deg)}
+.timeline{position:relative;padding-left:2rem;border-left:1px solid #d9c6a8}
+.ev{position:relative;padding:0 0 2.2rem}
+.ev:before{content:"";position:absolute;left:-2.45rem;top:.5rem;width:14px;height:14px;border-radius:50%;background:var(--cream);border:2px solid var(--bord)}
+.ev b{font:600 1.9rem/1 "Bodoni Moda";color:var(--bord)}
+.ev h3{font-size:1.25rem;margin:.3rem 0 .4rem}
+.ev p{color:var(--mute)}
+.quote{margin-top:1rem;padding:1.6rem 1.8rem;background:#fff;border-left:4px solid var(--gold);font:italic 400 1.3rem/1.45 "Bodoni Moda";color:var(--ink)}
+/* ritual */
+.ritual{padding:7rem 0;background:var(--wine);color:var(--marble);position:relative;overflow:hidden}
+.ritual h2{color:#fff}.ritual h2 em{color:var(--gold-l)}
+.ritual .kick{color:var(--gold)}
+.ritual p.intro{max-width:54ch;color:rgba(239,232,220,.75);margin-top:1rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:3rem}
+.step{border:1px solid rgba(212,173,98,.3);padding:1.6rem 1.4rem;background:rgba(255,255,255,.03);position:relative}
+.step svg{width:84px;height:84px;margin-bottom:1rem}
+.step i{position:absolute;top:1rem;right:1.2rem;font:400 2.6rem/1 "Pinyon Script";color:var(--gold)}
+.step h3{font-size:1.3rem;color:#fff;margin-bottom:.4rem}
+.step p{font-size:.92rem;color:rgba(239,232,220,.72)}
+/* drawers */
+.drawers{padding:7rem 0;background:var(--marble)}
+.dr-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}
+.dr-head p{max-width:42ch;color:var(--mute)}
+.cab{display:grid;grid-template-columns:1.25fr .75fr;gap:2.4rem;margin-top:2.6rem;align-items:center}
+.cabinet{background:linear-gradient(180deg,#8a5a34,#6b4224);padding:18px;border-radius:6px;box-shadow:0 40px 70px -35px rgba(42,10,16,.6),inset 0 0 0 3px #a87348}
+.cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.dw{position:relative;height:74px;background:linear-gradient(180deg,#a8794e,#8d613a);border-radius:3px;border:1px solid #6b4224;cursor:pointer;box-shadow:inset 0 2px 0 rgba(255,255,255,.15),inset 0 -3px 0 rgba(0,0,0,.15);transition:transform .35s cubic-bezier(.3,1.4,.5,1),box-shadow .3s}
+.dw:hover{transform:translateY(-2px)}
+.dw.on{transform:translateY(8px) scale(1.04);box-shadow:0 14px 22px -10px rgba(0,0,0,.6),inset 0 2px 0 rgba(255,255,255,.2)}
+.dw .lbl{position:absolute;top:8px;left:50%;transform:translateX(-50%);background:var(--cream);padding:2px 8px;font:700 .68rem Karla;letter-spacing:.06em;color:var(--ink);border:1px solid #c9b38f;white-space:nowrap}
+.dw .knob{position:absolute;bottom:12px;left:50%;width:22px;height:8px;margin-left:-11px;border-radius:5px;background:linear-gradient(180deg,var(--gold-l),#9b7a3a)}
+.dw .sw{position:absolute;bottom:10px;right:10px;width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.3)}
+.card{background:#fff;padding:2rem;border-top:5px solid var(--bord);box-shadow:0 30px 50px -30px rgba(42,10,16,.35);text-align:center}
+.card svg{width:150px;height:200px;margin:0 auto;display:block;overflow:visible}
+.card h3{font-size:1.6rem;margin-top:.6rem}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:.35rem 1rem;text-align:left;margin-top:1rem;font-size:.92rem}
+.card dt{font-weight:800;color:var(--bord)}
+.card dd{color:var(--mute)}
+.card small{display:block;margin-top:1rem;font-size:.78rem;color:var(--mute)}
+/* size */
+.size{padding:7rem 0;background:var(--cream)}
+.size-box{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;margin-top:2.4rem;background:#fff;padding:2.6rem;border:1px solid #eadfcd}
+.tape{position:relative;height:70px;margin-top:1.6rem;background:repeating-linear-gradient(90deg,#e8c661 0 1px,#f5dc86 1px 10px);border-radius:3px;box-shadow:inset 0 0 0 1px #c9a43c;overflow:hidden}
+.tape:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 49px,rgba(42,10,16,.55) 49px 50px)}
+.tape i{position:absolute;top:0;bottom:0;left:0;width:0;background:rgba(122,20,36,.22);border-right:3px solid var(--bord)}
+.range{width:100%;margin-top:1.2rem;accent-color:var(--bord)}
+.cm{font:600 1.1rem "Bodoni Moda";margin-top:.6rem}
+.result{text-align:center}
+.result b{display:block;font:600 7rem/1 "Bodoni Moda";color:var(--bord)}
+.result span{font:400 1.8rem "Pinyon Script";color:var(--ink)}
+.result p{color:var(--mute);font-size:.9rem;margin-top:1rem;max-width:34ch;margin-inline:auto}
+/* photos */
+.photos{padding:7rem 0;background:var(--wine);color:#fff}
+.photos h2{color:#fff}.photos h2 em{color:var(--gold-l)}.photos .kick{color:var(--gold)}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:12px;margin-top:2.6rem}
+.mosaic figure{position:relative;overflow:hidden;border-radius:2px}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.mosaic figure:hover img{transform:scale(1.06)}
+.mosaic figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.4rem .9rem .7rem;background:linear-gradient(transparent,rgba(20,4,8,.85));font-size:.8rem;color:var(--gold-l)}
+.m1{grid-column:span 2;grid-row:span 3}.m2{grid-column:span 2;grid-row:span 2}.m3{grid-column:span 2;grid-row:span 2}.m4{grid-column:span 2;grid-row:span 2}.m5{grid-column:span 2;grid-row:span 2}.m6{grid-column:span 2;grid-row:span 1}.m7{grid-column:span 2;grid-row:span 1}
+/* visit */
+.visit{position:relative;padding:8rem 0 6rem;color:#fff;overflow:hidden}
+.visit .bg{position:absolute;inset:0}
+.visit .bg img{position:absolute;top:-10%;width:100%;height:120%;object-fit:cover}
+.visit .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,10,16,.92) 0%,rgba(42,10,16,.6) 55%,rgba(42,10,16,.2) 100%)}
+.visit .wrap{position:relative;z-index:2}
+.vcard{max-width:520px;border:1px solid rgba(212,173,98,.45);padding:2.4rem;background:rgba(42,10,16,.55);backdrop-filter:blur(8px)}
+.visit h2{color:#fff}.visit h2 em{color:var(--gold-l)}.visit .kick{color:var(--gold)}
+.open{display:inline-flex;align-items:center;gap:.6rem;margin:1.2rem 0;font-weight:800}
+.open i{width:12px;height:12px;border-radius:50%;background:#888}
+.open.yes i{background:#7fdc6a;box-shadow:0 0 0 5px rgba(127,220,106,.25)}
+.vcard address{font-style:normal;line-height:1.9;color:rgba(255,255,255,.88)}
+.vcard a{color:var(--gold-l)}
+.note{font-size:.85rem;opacity:.7;margin-top:.8rem}
+.foot{background:#16050a;color:rgba(239,232,220,.6);padding:3rem 0 2rem;font-size:.86rem}
+.foot .wrap{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.foot b{display:block;font:700 1.1rem Cinzel;letter-spacing:.14em;color:var(--gold-l)}
+.credits{width:100%;font-size:.72rem;opacity:.6;margin-top:1rem}
+@media (max-width:960px){
+  .nav{display:none}
+  .hero-in,.story-grid,.cab,.size-box{grid-template-columns:1fr}
+  .fit{height:440px}
+  .steps{grid-template-columns:1fr 1fr}
+  .mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}
+  .m1,.m2,.m3,.m4,.m5,.m6,.m7{grid-column:span 1;grid-row:span 1}.m1{grid-row:span 2}
+  .facade{max-width:420px}
+}
+@media (max-width:600px){
+  .hero-in{padding-top:5.5rem;gap:0}
+  .fit{height:330px;order:-1;margin-bottom:-.5rem}
+  .hero h1{font-size:2.9rem}
+  .since{gap:1.4rem}.since div b{font-size:1.8rem}
+  .steps{grid-template-columns:1fr}
+  .cgrid{gap:7px}.dw{height:62px}.dw .lbl{font-size:.58rem;padding:1px 5px}
+  .size-box{padding:1.6rem}
+  .result b{font-size:5rem}
+  .facade .tag{right:.6rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#">LUVARIA ULISSES<small>CHIADO · DESDE 1925</small></a>
+    <nav class="nav"><a href="#historia">História</a><a href="#prova">A prova</a><a href="#gavetas">As gavetas</a><a href="#medida">A sua medida</a><a href="#visita">Visite-nos</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="kick">Rua do Carmo, 87-A · Lisboa</p>
+      <h1><span class="ln"><span>Luvas feitas</span></span><span class="ln"><span>à mão, <em>provadas</em></span></span><span class="ln"><span><em>à medida.</em></span></span></h1>
+      <p class="lead">A última casa em Portugal com venda exclusiva de luvas. Desde 1925 no Chiado, com as luvas feitas na nossa própria oficina e uma loja que permanece intacta desde a fundação.</p>
+      <div class="cta"><a class="btn btn-gold" href="#visita">Visite a loja</a><a class="btn btn-line" href="#prova">Como é a prova</a></div>
+      <div class="since"><div><b>1925</b><span>fundação</span></div><div><b>87-A</b><span>Rua do Carmo</span></div><div><b id="yrs">0</b><span>anos no Chiado</span></div></div>
+    </div>
+    <div class="fit" id="fit">
+      <svg viewBox="0 0 400 560" aria-hidden="true">
+        <defs>
+          <radialGradient id="spot" cx=".5" cy=".4" r=".55"><stop offset="0" stop-color="#f0d79c" stop-opacity=".28"/><stop offset="1" stop-color="#f0d79c" stop-opacity="0"/></radialGradient>
+          <linearGradient id="lthr" x1="0" x2="1"><stop offset="0" id="l1" stop-color="#7a1424"/><stop offset=".55" id="l2" stop-color="#a3283a"/><stop offset="1" id="l3" stop-color="#5a0e1a"/></linearGradient>
+          <linearGradient id="skin" x1="0" x2="1"><stop offset="0" stop-color="#c99a7c"/><stop offset="1" stop-color="#b3836a"/></linearGradient>
+          <linearGradient id="cush" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#8f2234"/><stop offset="1" stop-color="#4d0c17"/></linearGradient>
+          <clipPath id="handClip"><rect x="0" y="0" width="400" height="460"/></clipPath>
+        </defs>
+        <ellipse cx="200" cy="230" rx="210" ry="240" fill="url(#spot)"/>
+        <!-- forearm + hand -->
+        <g id="hand">
+          <rect x="158" y="300" width="84" height="170" rx="30" fill="url(#skin)"/>
+          <g fill="url(#skin)">
+            <rect x="142" y="170" width="116" height="150" rx="40"/>
+            <rect x="146" y="78" width="25" height="120" rx="12.5"/>
+            <rect x="174" y="58" width="26" height="130" rx="13"/>
+            <rect x="203" y="68" width="25" height="125" rx="12.5"/>
+            <rect x="231" y="98" width="22" height="100" rx="11"/>
+            <rect x="122" y="178" width="24" height="98" rx="12" transform="rotate(-32 134 276)"/>
+          </g>
+        </g>
+        <!-- glove -->
+        <g id="glove">
+          <g fill="url(#lthr)" stroke="rgba(0,0,0,.25)" stroke-width="1.5">
+            <rect x="138" y="166" width="124" height="160" rx="42"/>
+            <rect x="142" y="73" width="31" height="128" rx="15.5"/>
+            <rect x="171" y="52" width="32" height="138" rx="16"/>
+            <rect x="200" y="62" width="31" height="133" rx="15.5"/>
+            <rect x="228" y="92" width="28" height="108" rx="14"/>
+            <rect x="118" y="172" width="31" height="108" rx="15.5" transform="rotate(-32 134 276)"/>
+            <path d="M144,300 L256,300 L262,372 Q200,384 138,372Z"/>
+          </g>
+          <g stroke="rgba(255,240,210,.55)" stroke-width="1.6" stroke-dasharray="4 4" fill="none">
+            <path d="M172,300 L178,214"/><path d="M200,300 L201,206"/><path d="M228,300 L223,214"/>
+            <path d="M141,330 Q200,338 259,330"/>
+          </g>
+          <path d="M150,96 L152,180" stroke="rgba(255,255,255,.3)" stroke-width="5" stroke-linecap="round"/>
+          <path d="M178,72 L180,170" stroke="rgba(255,255,255,.22)" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="252" cy="352" r="5" fill="#d4ad62"/>
+        </g>
+        <!-- abridor (wooden tongs) -->
+        <g id="abridor" opacity="0">
+          <path d="M300,40 L196,150" stroke="#9b6a3c" stroke-width="9" stroke-linecap="round"/>
+          <path d="M312,52 L206,160" stroke="#7c5230" stroke-width="9" stroke-linecap="round"/>
+          <circle cx="306" cy="46" r="10" fill="#6b4224"/>
+        </g>
+        <!-- cushion -->
+        <ellipse cx="200" cy="482" rx="150" ry="34" fill="url(#cush)"/>
+        <ellipse cx="200" cy="470" rx="140" ry="22" fill="#a3283a" opacity=".55"/>
+        <g stroke="rgba(212,173,98,.6)" stroke-width="1.5" fill="none" stroke-dasharray="3 5"><ellipse cx="200" cy="474" rx="126" ry="18"/></g>
+      </svg>
+      <div class="colname"><b id="cName">bordeaux</b><span id="cMat">pele de cordeiro</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="historia">
+  <div class="wrap">
+    <p class="kick">História</p>
+    <h2>Uma loja pequena, <em>uma referência para a cidade.</em></h2>
+    <div class="story-grid">
+      <div class="facade"><img src="img/fachada-2011.jpg" alt="Fachada neoclássica da Luvaria Ulisses na Rua do Carmo" loading="lazy"><span class="tag">N.º 87-A</span></div>
+      <div>
+        <div class="timeline">
+          <div class="ev"><b>1919</b><h3>Um vereador com uma ideia</h3><p>Joaquim Rodrigues Simões integra o executivo camarário de Lisboa até 1923 e pede autorização ao Governo para construir lojas na parte ainda desaproveitada da Muralha do Carmo.</p></div>
+          <div class="ev"><b>1925</b><h3>Nasce a Ulisses</h3><p>Reserva para si o n.º 87-A: uma loja de dimensões reduzidas que fosse uma referência para a cidade, tal como o Ulisses mitológico. Com uma oficina só para a manufactura das suas luvas.</p></div>
+          <div class="ev"><b>1975</b><h3>Chega Carlos Carvalho</h3><p>Começa a trabalhar na loja e, com os anos, torna-se o seu dono. Ainda hoje sabe o tamanho de uma mão só de olhar.</p></div>
+          <div class="ev"><b>Hoje</b><h3>A última casa de luvas</h3><p>A única loja em Portugal com venda exclusiva de luvas, com a decoração de inspiração império intacta desde a fundação e os mesmos processos de fabrico.</p></div>
+        </div>
+        <p class="quote">“Idealizada para servir a sociedade mais exigente da época, demarcou-se desde então com um produto de alta qualidade, com um design próprio e inovador.”</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ritual" id="prova">
+  <div class="wrap">
+    <p class="kick">A prova</p>
+    <h2>Aqui não se escolhe uma luva. <em>Prova-se.</em></h2>
+    <p class="intro">Cada visita é um pequeno ritual, igual há gerações. Não há provadores nem pressa: só um balcão, uma almofada e muita experiência.</p>
+    <div class="steps">
+      <div class="step"><i>i</i><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="none" stroke="#d4ad62" stroke-width="1.5"/><path d="M14,42 Q42,18 70,42 Q42,66 14,42Z" fill="none" stroke="#f0d79c" stroke-width="2.5"/><circle cx="42" cy="42" r="9" fill="#f0d79c"/></svg><h3>Um olhar à mão</h3><p>O tamanho é avaliado a olho: anos de experiência dizem logo se é um sete ou um sete e meio.</p></div>
+      <div class="step"><i>ii</i><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="none" stroke="#d4ad62" stroke-width="1.5"/><ellipse cx="42" cy="58" rx="26" ry="8" fill="#a3283a"/><rect x="36" y="18" width="12" height="40" rx="6" fill="#f0d79c"/></svg><h3>O cotovelo na almofada</h3><p>O braço apoia-se numa almofada redonda de pele, com a mão bem direita, pronta para a prova.</p></div>
+      <div class="step"><i>iii</i><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="none" stroke="#d4ad62" stroke-width="1.5"/><g fill="#f0d79c"><circle cx="30" cy="34" r="3"/><circle cx="44" cy="26" r="2.5"/><circle cx="52" cy="38" r="3.5"/><circle cx="38" cy="46" r="2"/><circle cx="56" cy="52" r="2.5"/><circle cx="28" cy="54" r="3"/></g></svg><h3>Um pouco de talco</h3><p>Um toque de talco dentro da luva, para que deslize sem esforço pela mão.</p></div>
+      <div class="step"><i>iv</i><svg viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="none" stroke="#d4ad62" stroke-width="1.5"/><path d="M60,18 L30,60" stroke="#f0d79c" stroke-width="5" stroke-linecap="round"/><path d="M66,24 L36,66" stroke="#d4ad62" stroke-width="5" stroke-linecap="round"/></svg><h3>O abridor</h3><p>Uma pinça de madeira, o abridor, alarga cada dedo da luva antes de a vestir.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="drawers" id="gavetas">
+  <div class="wrap">
+    <div class="dr-head">
+      <div><p class="kick">As gavetas</p><h2>Por tamanho, cor <em>e material.</em></h2></div>
+      <p>Atrás do balcão, as luvas guardam-se em gavetas. Em pele, renda, crochet ou desportivas, forradas a pelo, cachemira ou seda. Abra uma gaveta.</p>
+    </div>
+    <div class="cab">
+      <div class="cabinet"><div class="cgrid" id="cgrid"></div></div>
+      <div class="card" id="card">
+        <svg viewBox="80 40 240 360"><g id="cardGlove"></g></svg>
+        <h3 id="cdTitle">Clássica</h3>
+        <dl><dt>Tamanho</dt><dd id="cdSize">7½</dd><dt>Cor</dt><dd id="cdCol">bordeaux</dd><dt>Forro</dt><dd id="cdLin">cachemira</dd></dl>
+        <small>Exemplo ilustrativo. Para cores e modelos disponíveis, visite a loja ou escreva-nos.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="size" id="medida">
+  <div class="wrap">
+    <p class="kick">A sua medida</p>
+    <h2>Que tamanho <em>é a sua mão?</em></h2>
+    <div class="size-box">
+      <div>
+        <p style="color:var(--mute)">Meça com uma fita a volta da mão, logo abaixo dos nós dos dedos, sem o polegar. Arraste para a sua medida.</p>
+        <div class="tape"><i id="tapeFill"></i></div>
+        <input class="range" id="rng" type="range" min="15" max="27" step="0.5" value="19" aria-label="Volta da mão em centímetros">
+        <div class="cm"><span id="cmv">19</span> cm</div>
+      </div>
+      <div class="result"><b id="sz">7½</b><span>o seu tamanho provável</span><p>É só uma orientação. Na loja, a prova final é feita à mão, como sempre.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="photos">
+  <div class="wrap">
+    <p class="kick">A loja</p>
+    <h2>Pequena por fora, <em>inesquecível por dentro.</em></h2>
+    <div class="mosaic">
+      <figure class="m1"><img src="img/noite.jpg" alt="A Luvaria Ulisses iluminada à noite" loading="lazy"><figcaption>À noite, na Rua do Carmo</figcaption></figure>
+      <figure class="m2"><img src="img/porta-aberta.jpg" alt="Portas abertas da loja com montras de luvas" loading="lazy"><figcaption>As portas de 1925</figcaption></figure>
+      <figure class="m3"><img src="img/montra-porta.jpg" alt="Montra com luvas de várias cores" loading="lazy"><figcaption>Luvas em todas as cores</figcaption></figure>
+      <figure class="m4"><img src="img/interior.jpg" alt="Interior da loja com móveis de inspiração império" loading="lazy"><figcaption>Móveis de inspiração império</figcaption></figure>
+      <figure class="m5"><img src="img/letreiro-mao.jpg" alt="Letreiro da loja com uma mão dourada" loading="lazy"><figcaption>A mão dourada sobre o balcão</figcaption></figure>
+      <figure class="m6"><img src="img/fachada-dia.jpg" alt="Fachada neoclássica de dia" loading="lazy"></figure>
+      <figure class="m7"><img src="img/montra-luvas.jpg" alt="Montra lateral com luvas" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visita">
+  <div class="bg"><img src="img/rua-do-carmo.jpg" alt="Rua do Carmo, no Chiado"></div>
+  <div class="wrap">
+    <div class="vcard">
+      <p class="kick">Visite-nos</p>
+      <h2>Entre e <em>prove.</em></h2>
+      <div class="open" id="open"><i></i><span id="openTxt">…</span></div>
+      <address>Rua do Carmo, 87-A<br>1200-093 Lisboa · Chiado<br>Segunda a sábado, 10:00 – 19:00<br>Tel. <a href="tel:+351213420295">+351 213 420 295</a><br><a href="mailto:info@luvariaulisses.com">info@luvariaulisses.com</a></address>
+      <p class="note">As luvas vendem-se apenas na loja, onde podem ser provadas.</p>
+      <div class="cta"><a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&query=Luvaria+Ulisses+Rua+do+Carmo+87A+Lisboa">Como chegar</a><a class="btn btn-line" href="mailto:info@luvariaulisses.com">Escreva-nos</a></div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div><b>LUVARIA ULISSES</b>Luvas feitas à mão no Chiado desde 1925</div>
+    <div>Rua do Carmo, 87-A, 1200-093 Lisboa<br>+351 213 420 295 · info@luvariaulisses.com</div>
+    <p class="credits">Fotos via Wikimedia Commons: Matt Kieffer (CC BY-SA 2.0), TeWeBs (CC BY-SA 4.0), Gerd Eichmann (CC BY-SA 4.0), Jorge Franganillo (CC BY 2.0). Restantes fotos: Luvaria Ulisses. · Proposta de novo website por MainStreet Revamp</p>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var top=document.getElementById('top');
+  addEventListener('scroll',function(){top.classList.toggle('solid',scrollY>40)},{passive:true});
+  if(window.Lenis&&!reduce){var l=new Lenis({lerp:.1});window.__lenis=l;(function raf(t){l.raf(t);requestAnimationFrame(raf)})(0);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var h=a.getAttribute('href');if(h.length>1){var t=document.querySelector(h);if(t){e.preventDefault();l.scrollTo(t,{offset:-70})}}})});
+    if(window.ScrollTrigger)l.on('scroll',ScrollTrigger.update)}
+
+  /* leather colours (illustrative) */
+  var COL=[['bordeaux','#7a1424','#a3283a','#5a0e1a','pele de cordeiro'],['preto','#1c1618','#3a2f32','#0e0a0b','pele com forro de cachemira'],['camel','#a8743f','#c9935a','#7e5228','pele de cordeiro'],['verde garrafa','#1f4a35','#2f6b4e','#12301f','pele com forro de seda'],['azul-marinho','#1c2a4f','#2d4275','#111a33','pele de cordeiro'],['cinza pérola','#9a9590','#bdb8b2','#77726d','pele com forro de seda'],['vermelho','#b0202c','#d23a44','#7d121b','pele de cordeiro']];
+  function paint(c){document.getElementById('l1').setAttribute('stop-color',c[1]);document.getElementById('l2').setAttribute('stop-color',c[2]);document.getElementById('l3').setAttribute('stop-color',c[3]);document.getElementById('cName').textContent=c[0];document.getElementById('cMat').textContent=c[4]}
+
+  /* drawers */
+  var SZ=['6½','7','7½','8'],LIN=['seda','cachemira','sem forro','pelo'],TT=['Clássica','Curta','Com botão','Desportiva'];
+  var cg=document.getElementById('cgrid'),drawers=[];
+  for(var r=0;r<4;r++)for(var c=0;c<4;c++){(function(r,c){var col=COL[(r*2+c)%COL.length];var d=document.createElement('button');d.className='dw';d.setAttribute('aria-label','Gaveta tamanho '+SZ[c]+', '+col[0]);
+    d.title=col[0];d.innerHTML='<span class="lbl">N.º '+SZ[c]+'</span><span class="knob"></span><span class="sw" style="background:'+col[1]+'"></span>';
+    d.onclick=function(){openDrawer(d,col,SZ[c],LIN[r],TT[(r+c)%4])};cg.appendChild(d);drawers.push(d)})(r,c)}
+  var gl=document.getElementById('glove').cloneNode(true);gl.removeAttribute('id');
+  gl.querySelectorAll('[fill="url(#lthr)"]').forEach(function(e){e.setAttribute('fill','url(#lthr2)')});
+  var defs='<defs><linearGradient id="lthr2" x1="0" x2="1"><stop offset="0" id="m1" stop-color="#7a1424"/><stop offset=".55" id="m2" stop-color="#a3283a"/><stop offset="1" id="m3" stop-color="#5a0e1a"/></linearGradient></defs>';
+  document.getElementById('cardGlove').innerHTML=defs+gl.outerHTML;
+  function openDrawer(d,col,s,lin,tt){drawers.forEach(function(x){x.classList.toggle('on',x===d)});
+    ['m1','m2','m3'].forEach(function(id,i){document.getElementById(id).setAttribute('stop-color',col[i+1])});
+    document.getElementById('cdTitle').textContent=tt;document.getElementById('cdSize').textContent=s;document.getElementById('cdCol').textContent=col[0];document.getElementById('cdLin').textContent=lin;
+    if(window.gsap&&!reduce)gsap.fromTo('#card svg',{y:-40,rotation:-8,opacity:0},{y:0,rotation:0,opacity:1,duration:.7,ease:'back.out(1.8)'})}
+  openDrawer(drawers[2],COL[2],SZ[2],LIN[0],TT[2]);
+
+  /* size */
+  var rng=document.getElementById('rng');
+  function frac(v){var w=Math.floor(v),f=v-w;return w+(f>=.75?'¾':f>=.5?'½':f>=.25?'¼':'')}
+  function size(){var cm=+rng.value;var inch=cm/2.54;var s=Math.round(inch*2)/2;
+    document.getElementById('cmv').textContent=String(cm).replace('.',',');document.getElementById('sz').textContent=frac(s);
+    document.getElementById('tapeFill').style.width=((cm-15)/12*100)+'%'}
+  rng.addEventListener('input',size);size();
+
+  /* open now (Europe/Lisbon) */
+  var P={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Lisbon',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(p){P[p.type]=p.value});
+  var m=(+P.hour%24)*60+(+P.minute),isOpen=P.weekday!=='Sun'&&m>=600&&m<1140;
+  document.getElementById('open').classList.toggle('yes',isOpen);document.getElementById('openTxt').textContent=isOpen?'A loja está aberta agora':'A loja está fechada neste momento';
+
+  var yrs=new Date().getFullYear()-1925;
+  if(!window.gsap||reduce){document.getElementById('yrs').textContent=yrs;paint(COL[0]);return}
+  gsap.registerPlugin(ScrollTrigger);
+
+  /* hero: the fitting */
+  var fit=document.getElementById('fit');
+  function talc(){var r=fit.getBoundingClientRect();for(var i=0;i<16;i++){var s=document.createElement('i');s.className='talc';s.style.left=(r.width*(.38+Math.random()*.24))+'px';s.style.top=(r.height*.62)+'px';fit.appendChild(s);
+    gsap.fromTo(s,{opacity:.9,scale:.5},{x:Math.random()*120-60,y:-(20+Math.random()*90),opacity:0,scale:1.8,duration:1.4+Math.random(),ease:'power2.out',onComplete:(function(s){return function(){s.remove()}})(s)})}}
+  var ci=0;
+  function fitting(){var c=COL[ci%COL.length];ci++;
+    var tl=gsap.timeline({onComplete:function(){gsap.delayedCall(1.6,fitting)}});
+    tl.set('#glove',{y:-300,opacity:0}).add(function(){paint(c)})
+      .fromTo('.colname',{opacity:0,y:10},{opacity:1,y:0,duration:.5},0)
+      .to('#abridor',{opacity:1,duration:.3},.1)
+      .fromTo('#abridor',{x:40,y:-30},{x:0,y:0,duration:.6,ease:'power2.out'},.1)
+      .to('#abridor',{opacity:0,x:40,y:-30,duration:.4},.9)
+      .add(talc,.9)
+      .to('#glove',{opacity:1,duration:.3},1)
+      .to('#glove',{y:0,duration:1.1,ease:'power3.out'},1)
+      .to('#hand',{scaleX:1.02,transformOrigin:'50% 80%',duration:.2,yoyo:true,repeat:1},2)
+      .to('#glove',{rotation:-3,transformOrigin:'50% 85%',duration:.5,yoyo:true,repeat:1,ease:'sine.inOut'},2.2)
+      .to({},{duration:1.8})
+      .to('#glove',{y:-320,opacity:0,duration:.8,ease:'power2.in'})
+      .to('.colname',{opacity:0,duration:.4},'<');
+  }
+  var intro=gsap.timeline({delay:.1});
+  intro.from('.fit svg',{opacity:0,y:40,duration:1,ease:'power3.out'})
+    .from('.hero h1 .ln span',{yPercent:110,duration:.9,stagger:.12,ease:'power4.out'},.2)
+    .from('.hero .kick,.lead,.cta>*,.since>div',{y:22,opacity:0,duration:.6,stagger:.07},.6)
+    .add(fitting,.8);
+  var o={v:0};gsap.to(o,{v:yrs,duration:2.2,delay:.9,ease:'power2.out',onUpdate:function(){document.getElementById('yrs').textContent=Math.round(o.v)}});
+  gsap.to('.fit',{yPercent:-6,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+
+  gsap.from('.facade',{rotation:-8,y:60,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.story-grid',start:'top 80%'}});
+  gsap.from('.ev',{x:40,opacity:0,stagger:.15,duration:.7,scrollTrigger:{trigger:'.timeline',start:'top 80%'}});
+  gsap.from('.quote',{y:30,opacity:0,duration:.7,scrollTrigger:{trigger:'.quote',start:'top 90%'}});
+  gsap.from('.step',{y:60,opacity:0,stagger:.14,duration:.7,ease:'power3.out',scrollTrigger:{trigger:'.steps',start:'top 85%'}});
+  gsap.from('.step svg',{rotation:-90,scale:.4,stagger:.14,duration:.9,ease:'back.out(1.8)',scrollTrigger:{trigger:'.steps',start:'top 85%'}});
+  gsap.from('.dw',{opacity:0,stagger:{each:.04,from:'random'},duration:.5,scrollTrigger:{trigger:'.cabinet',start:'top 85%'}});
+  ScrollTrigger.create({trigger:'.cabinet',start:'top 65%',once:true,onEnter:function(){var seq=[5,10,15,2];seq.forEach(function(k,i){gsap.delayedCall(.6+i*.7,function(){drawers[k].click()})})}});
+  ScrollTrigger.create({trigger:'.size-box',start:'top 75%',once:true,onEnter:function(){var t={v:15};gsap.to(t,{v:19,duration:1.4,ease:'power2.out',onUpdate:function(){rng.value=Math.round(t.v*2)/2;size()}})}});
+  gsap.from('.mosaic figure',{y:50,opacity:0,scale:.96,stagger:.08,duration:.7,scrollTrigger:{trigger:'.mosaic',start:'top 85%'}});
+  gsap.to('.visit .bg img',{yPercent:12,ease:'none',scrollTrigger:{trigger:'.visit',start:'top bottom',end:'bottom top',scrub:true}});
+  gsap.from('.vcard',{x:-70,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'.visit',start:'top 70%'}});
+})();
+</script>
+</body>
+</html>
