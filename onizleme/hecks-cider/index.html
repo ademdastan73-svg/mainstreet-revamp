@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hecks Farmhouse Cider — six generations, straight from the wood, Street, Somerset</title>
+<meta name="description" content="The Hecks family have made traditional farmhouse cider in Somerset since 1841. Fermented in oak barrels and sold draught from the wood at our farm shop in Street since 1896.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Public+Sans:wght@400;600;800&family=Gloria+Hallelujah&display=swap" rel="stylesheet">
+<style>
+:root{--oak:#3b2416;--oak2:#5a3820;--hoop:#26201c;--cider:#e8a33a;--gold:#f2c46a;--apple:#b8322a;--leaf:#4f6b2c;--blossom:#f7e3e6;--cream:#f6efe1;--chalk:#2b3330;--ink:#231812;--mute:#6f5f52}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.65 "Public Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{font-family:"Libre Caslon Text",serif;font-weight:700;line-height:1.08}
+h2{font-size:clamp(2.1rem,4.6vw,3.6rem)}
+h2 em{font-weight:400;color:var(--apple)}
+.stamp{font-family:Rye,serif;letter-spacing:.06em}
+.kick{font:800 .74rem/1 "Public Sans";letter-spacing:.24em;text-transform:uppercase;color:var(--apple)}
+.btn{display:inline-flex;gap:.5rem;align-items:center;padding:.95rem 1.5rem;border-radius:999px;font-weight:800;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--oak)}
+.btn-line{border:2px solid rgba(246,239,225,.6);color:var(--cream)}
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:60;transition:background .3s}
+.top.solid{background:rgba(35,24,18,.94);backdrop-filter:blur(6px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;color:var(--cream)}
+.logo{display:flex;align-items:center;gap:.7rem;text-decoration:none}
+.logo .seal{width:46px;height:46px;border-radius:50%;background:var(--apple);display:grid;place-items:center;border:2px solid var(--gold)}
+.logo b{display:block;font:400 1.35rem/1 Rye,serif;letter-spacing:.08em}
+.logo small{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;opacity:.75}
+.nav{display:flex;gap:1.6rem;font-weight:600;font-size:.93rem}
+.nav a{text-decoration:none;opacity:.85}.nav a:hover{opacity:1;color:var(--gold)}
+.top .btn{padding:.6rem 1.1rem;font-size:.88rem}
+/* hero */
+.hero{position:relative;min-height:max(100svh,820px);background:radial-gradient(ellipse at 70% 40%,#5d3a21 0%,#2c1a10 60%,#1b100a 100%);color:var(--cream);overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(0,0,0,.08) 0 3px,transparent 3px 90px);opacity:.6}
+.hero-in{position:relative;z-index:3;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;min-height:max(100svh,820px);padding:6rem 0 4rem}
+.hero .kick{color:var(--gold)}
+.hero h1{font-size:clamp(3rem,6.6vw,6rem);margin:1rem 0 1.2rem;letter-spacing:-.01em}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .ln span{display:inline-block}
+.hero h1 em{color:var(--gold);font-weight:400}
+.hero .lead{font-size:1.15rem;max-width:38ch;color:rgba(246,239,225,.82)}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+.since{display:flex;gap:2rem;margin-top:2.4rem}
+.since div{border-left:2px solid var(--gold);padding-left:.8rem}
+.since b{display:block;font:400 1.8rem/1 Rye,serif;color:var(--gold)}
+.since span{font-size:.8rem;color:rgba(246,239,225,.7)}
+.pour{position:relative;height:620px}
+.pour svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.ph{position:absolute;width:150px;background:#fff;padding:6px 6px 26px;box-shadow:0 20px 40px -14px rgba(0,0,0,.7);border-radius:2px}
+.ph img{width:100%;aspect-ratio:1;object-fit:cover}
+.ph span{position:absolute;left:8px;bottom:5px;font:400 .72rem "Gloria Hallelujah",cursive;color:var(--ink)}
+.ph1{left:-2%;top:6%;transform:rotate(-8deg)}
+.ph2{right:0;top:0;transform:rotate(6deg)}
+.ph3{right:-3%;bottom:10%;transform:rotate(-5deg)}
+.ph4{left:2%;bottom:4%;transform:rotate(7deg)}
+/* family */
+.family{padding:7rem 0;background:var(--cream)}
+.fm-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center}
+.fm-photo{position:relative}
+.fm-photo .a{border-radius:6px;width:78%;aspect-ratio:3/4.4;object-fit:cover;box-shadow:0 30px 60px -30px rgba(35,24,18,.7)}
+.fm-photo .b{position:absolute;right:0;bottom:-8%;width:52%;border:8px solid var(--cream);border-radius:4px;aspect-ratio:3/2;object-fit:cover}
+.family p{color:var(--mute);margin-top:1rem;max-width:50ch}
+.rings{margin-top:2.4rem;display:flex;align-items:center;gap:0;position:relative;overflow:hidden}
+.ring{flex:1;text-align:center;position:relative;cursor:default}
+.ring i{display:block;width:44px;height:44px;margin:0 auto .5rem;border-radius:50%;border:3px solid var(--oak2);background:var(--cream);position:relative;z-index:1;transition:all .3s}
+.ring.on i{background:var(--cider);border-color:var(--cider)}
+.ring b{display:block;font:400 1.15rem Rye,serif;color:var(--oak)}
+.ring span{font-size:.78rem;color:var(--mute);display:block;max-width:15ch;margin:0 auto}
+.rings:before{content:"";position:absolute;top:22px;left:8%;right:8%;height:3px;background:repeating-linear-gradient(90deg,var(--oak2) 0 8px,transparent 8px 14px)}
+/* wood */
+.wood{background:linear-gradient(180deg,#24160d,#3b2416);color:var(--cream);padding:7rem 0;position:relative;overflow:hidden}
+.wood .kick{color:var(--gold)}
+.wood h2 em{color:var(--gold)}
+.wd-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.wood p{color:rgba(246,239,225,.8);margin-top:1rem;max-width:46ch}
+.steps{margin-top:2rem;display:grid;gap:1.1rem}
+.step{display:grid;grid-template-columns:56px 1fr;gap:1rem;align-items:center}
+.step i{width:56px;height:56px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font:400 1.1rem Rye,serif;color:var(--gold);font-style:normal}
+.step b{display:block;font:700 1.1rem "Libre Caslon Text",serif}
+.step span{font-size:.92rem;color:rgba(246,239,225,.7)}
+.casks{position:relative;height:560px}
+.casks img{position:absolute;border-radius:6px;object-fit:cover;box-shadow:0 30px 50px -20px rgba(0,0,0,.8)}
+.casks .c1{left:0;top:0;width:58%;height:78%}
+.casks .c2{right:0;top:12%;width:46%;height:46%;border:6px solid #24160d}
+.casks .c3{right:6%;bottom:0;width:50%;height:36%;border:6px solid #24160d}
+.drip{position:absolute;width:9px;height:14px;background:var(--cider);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;opacity:0}
+/* tasting board */
+.taste{padding:7rem 0;background:#e9dfcb}
+.ts-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2.4rem}
+.ts-head p{max-width:42ch;color:var(--mute)}
+.ts-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:stretch}
+.board{background:var(--chalk);color:#f1f1ea;border-radius:10px;border:14px solid #6b4426;box-shadow:inset 0 0 60px rgba(0,0,0,.45),0 30px 50px -30px rgba(0,0,0,.6);padding:1.6rem 1.8rem}
+.board h3{font:400 1.7rem "Gloria Hallelujah",cursive;text-align:center;margin-bottom:.8rem;border-bottom:2px dashed rgba(241,241,234,.35);padding-bottom:.5rem}
+.board ul{list-style:none;columns:2;column-gap:2rem}
+.board li{break-inside:avoid;font:400 1.05rem/1.25 "Gloria Hallelujah",cursive;padding:.38rem .5rem;border-radius:6px;cursor:pointer;display:flex;justify-content:space-between;gap:.5rem;transition:background .2s}
+.board li small{opacity:.65;font-size:.78rem;white-space:nowrap}
+.board li:hover,.board li.on{background:rgba(241,241,234,.12)}
+.board li.on{color:var(--gold)}
+.board .note{text-align:center;margin-top:1rem;font:400 .85rem "Gloria Hallelujah",cursive;opacity:.7}
+.glass-card{background:#fffaf0;border-radius:10px;padding:1.8rem;display:grid;grid-template-columns:150px 1fr;gap:1.4rem;align-items:center;border:1px solid #ddcfb5}
+.glass-card svg{width:150px;height:230px;overflow:visible}
+.glass-card h3{font-size:1.7rem}
+.glass-card .tag{display:inline-block;margin:.4rem 0 .8rem;font:800 .7rem "Public Sans";letter-spacing:.16em;text-transform:uppercase;color:#fff;background:var(--apple);padding:.3rem .6rem;border-radius:4px}
+.glass-card p{color:var(--mute);font-size:.98rem}
+.meter{margin-top:1rem}
+.meter small{display:flex;justify-content:space-between;font-size:.72rem;color:var(--mute);font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.meter div{height:8px;border-radius:8px;background:#eadfca;position:relative;margin-top:.35rem}
+.meter div i{position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:var(--oak);transform:translate(-50%,-50%);transition:left .6s cubic-bezier(.3,1.5,.5,1)}
+.bottles{display:flex;gap:1rem;margin-top:1.4rem;justify-content:center}
+.bottles img{width:23%;border-radius:6px;aspect-ratio:2/3.2;object-fit:cover;object-position:50% 40%}
+/* orchards */
+.orch{padding:7rem 0;background:var(--blossom);position:relative;overflow:hidden}
+.petal{position:absolute;top:-30px;width:14px;height:11px;background:#fff;border-radius:80% 0 80% 0;box-shadow:inset -2px -2px 0 #f2c3cc;pointer-events:none;z-index:1}
+.or-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:4rem;align-items:center;position:relative;z-index:2}
+.orch p{color:#6b4c52;margin-top:1rem;max-width:46ch}
+.ofacts{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+.ofacts div{background:#fff;border-radius:10px;padding:1rem 1.1rem}
+.ofacts b{display:block;font:400 2rem/1 Rye,serif;color:var(--leaf)}
+.ofacts span{font-size:.86rem;color:#6b4c52}
+.mosaic{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,240px);gap:.8rem}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+.mosaic img:first-child{grid-row:span 2}
+/* shop */
+.shop{padding:7rem 0;background:var(--cream)}
+.sh-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:start}
+.shop-pics{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.shop-pics img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px}
+.shop-pics img:first-child{grid-column:span 2;aspect-ratio:16/8}
+.larder{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.4rem}
+.larder span{border:1.5px solid #d6c8ae;border-radius:999px;padding:.35rem .8rem;font-size:.86rem;background:#fff}
+.hours{background:var(--oak);color:var(--cream);border-radius:12px;padding:1.8rem 2rem}
+.hours .now{display:flex;align-items:center;gap:.7rem;font-weight:800;margin-bottom:1rem}
+.hours .now i{width:12px;height:12px;border-radius:50%;background:#7a7a7a}
+.hours .now.open i{background:#7bc043;box-shadow:0 0 0 5px rgba(123,192,67,.25)}
+.tabs{display:flex;gap:.4rem;margin-bottom:.8rem}
+.tabs button{flex:1;border:1.5px solid rgba(246,239,225,.4);background:none;color:var(--cream);border-radius:6px;padding:.45rem;font:800 .8rem "Public Sans";cursor:pointer}
+.tabs button.on{background:var(--gold);color:var(--oak);border-color:var(--gold)}
+.hours table{width:100%;border-collapse:collapse}
+.hours td{padding:.55rem 0;border-bottom:1px dashed rgba(246,239,225,.2);font-size:.95rem}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours .addr{margin-top:1.3rem;font-size:.93rem;color:rgba(246,239,225,.82);line-height:1.8}
+.hours .addr a{color:var(--gold)}
+/* online */
+.online{background:var(--apple);color:#fff;padding:5.5rem 0;overflow:hidden}
+.on-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;align-items:center}
+.online h2 em{color:var(--gold)}
+.online p{color:rgba(255,255,255,.85);margin-top:1rem;max-width:42ch}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.pack{background:#fff;color:var(--ink);border-radius:10px;overflow:hidden;text-align:center}
+.pack img{width:100%;aspect-ratio:1;object-fit:cover}
+.pack b{display:block;padding:.8rem .5rem;font:700 1rem "Libre Caslon Text",serif}
+.online .btn{margin-top:1.6rem;background:#fff;color:var(--apple)}
+/* footer */
+.foot{background:var(--ink);color:rgba(246,239,225,.8);padding:4rem 0 2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:3rem}
+.foot h3{font:400 2rem Rye,serif;color:var(--gold);margin-bottom:.6rem;letter-spacing:.06em}
+.foot .h{font:800 .7rem "Public Sans";letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:.7rem}
+.foot p{line-height:1.9;font-size:.95rem}
+.foot a{text-decoration:none}.foot a:hover{color:var(--gold)}
+.fine{margin-top:2.5rem;padding-top:1.2rem;border-top:1px solid rgba(246,239,225,.12);font-size:.76rem;opacity:.6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media (max-width:960px){
+  .nav{display:none}
+  .hero-in,.fm-grid,.wd-grid,.ts-grid,.or-grid,.sh-grid,.on-grid{grid-template-columns:1fr}
+  .pour{height:520px}
+  .ts-head{flex-direction:column;align-items:start}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .top .btn{display:none}
+  .hero-in{padding-top:6.5rem}
+  .pour{height:430px}
+  .ph{width:96px;padding:4px 4px 18px}.ph span{font-size:.5rem;bottom:2px}
+  .since{gap:1rem}.since b{font-size:1.4rem}
+  .rings{flex-wrap:wrap;row-gap:1.4rem}.ring{flex:0 0 50%}.rings:before{display:none}
+  .casks{height:420px}
+  .board{padding:1.1rem;border-width:10px}.board ul{columns:1}
+  .glass-card{grid-template-columns:1fr;text-align:center}.glass-card svg{margin:0 auto}
+  .mosaic{grid-template-rows:repeat(2,150px)}
+  .packs{grid-template-columns:1fr 1fr 1fr;gap:.5rem}.pack b{font-size:.8rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#"><span class="seal"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 7c-2-3-9-2-9 5s5 12 9 10c4 2 9-3 9-10s-7-8-9-5z" fill="#f6efe1"/><path d="M13 7c0-2 1-4 3-5" stroke="#f2c46a" stroke-width="2" fill="none"/></svg></span><span><b>HECKS</b><small>Farmhouse Cider · Est. 1841</small></span></a>
+    <nav class="nav"><a href="#family">Family</a><a href="#wood">From the wood</a><a href="#taste">Single varieties</a><a href="#orchards">Orchards</a><a href="#shop">Farm shop</a></nav>
+    <a class="btn btn-gold" href="#online">Order online</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="kick">Street, Somerset · six generations</p>
+      <h1><span class="ln"><span>Cider drawn</span></span><span class="ln"><span><em>from the wood.</em></span></span></h1>
+      <p class="lead">The Hecks family have made traditional farmhouse cider in Somerset since 1841. Local apples, oak barrels, and a farm shop in Street that’s been pouring it since 1896.</p>
+      <div class="cta"><a class="btn btn-gold" href="#taste">Pick a cider</a><a class="btn btn-line" href="#shop">Visit the farm shop</a></div>
+      <div class="since"><div><b>1841</b><span>making cider</span></div><div><b>1896</b><span>shop in Street</span></div><div><b>6th</b><span>generation</span></div></div>
+    </div>
+    <div class="pour" aria-hidden="true">
+      <svg viewBox="0 0 520 620" id="pourSvg">
+        <defs>
+          <linearGradient id="staves" x1="0" x2="1"><stop offset="0" stop-color="#3a2212"/><stop offset=".25" stop-color="#7a4a26"/><stop offset=".5" stop-color="#9a6234"/><stop offset=".75" stop-color="#7a4a26"/><stop offset="1" stop-color="#3a2212"/></linearGradient>
+          <linearGradient id="ciderG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c766"/><stop offset="1" stop-color="#c97a1c"/></linearGradient>
+          <clipPath id="glassClip"><path d="M318 400 L410 400 L398 590 L330 590Z"/></clipPath>
+        </defs>
+        <ellipse cx="250" cy="600" rx="230" ry="16" fill="rgba(0,0,0,.35)"/>
+        <!-- stand -->
+        <path d="M110 520 L150 330 M330 520 L290 330" stroke="#24160d" stroke-width="18" stroke-linecap="round"/>
+        <!-- barrel lying on its side -->
+        <g id="barrel">
+          <path d="M60 170 Q220 120 380 170 L380 340 Q220 390 60 340Z" fill="url(#staves)"/>
+          <ellipse cx="60" cy="255" rx="40" ry="86" fill="#5d3a1f"/>
+          <ellipse cx="60" cy="255" rx="32" ry="76" fill="#7b4c27"/>
+          <g stroke="#2a1a0e" stroke-width="2" opacity=".55"><path d="M60 200 Q220 160 380 200"/><path d="M60 230 Q220 200 380 230"/><path d="M60 280 Q220 300 380 280"/><path d="M60 310 Q220 340 380 310"/></g>
+          <path d="M120 155 Q125 255 120 355" stroke="#26201c" stroke-width="12" fill="none"/><path d="M320 155 Q315 255 320 355" stroke="#26201c" stroke-width="12" fill="none"/>
+          <text x="220" y="250" text-anchor="middle" font-family="Rye" font-size="34" fill="#f2c46a" letter-spacing="3">HECKS</text>
+          <text x="220" y="282" text-anchor="middle" font-family="Rye" font-size="14" fill="#f2c46a" letter-spacing="4">VINTAGE DRY</text>
+          <!-- tap -->
+          <rect x="355" y="300" width="40" height="14" rx="3" fill="#b88a3a"/><rect x="385" y="300" width="12" height="40" rx="3" fill="#b88a3a"/>
+          <g id="handle"><rect x="368" y="284" width="8" height="20" rx="3" fill="#8a6326"/></g>
+        </g>
+        <!-- stream -->
+        <rect id="stream" x="388" y="340" width="7" height="0" rx="3" fill="url(#ciderG)"/>
+        <!-- glass -->
+        <g clip-path="url(#glassClip)">
+          <rect id="fill" x="310" y="590" width="110" height="0" fill="url(#ciderG)"/>
+          <g id="bubbles"></g>
+        </g>
+        <path d="M318 400 L410 400 L398 590 L330 590Z" fill="rgba(255,255,255,.1)" stroke="rgba(255,255,255,.75)" stroke-width="3"/>
+        <path d="M332 410 L338 575" stroke="rgba(255,255,255,.35)" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <figure class="ph ph1"><img src="img/barrels.jpg" alt=""><span>Vintage dry &amp; sweet</span></figure>
+      <figure class="ph ph2"><img src="img/apples.jpg" alt=""><span>Somerset apples</span></figure>
+      <figure class="ph ph3"><img src="img/blossom2.jpg" alt=""><span>Our orchards</span></figure>
+      <figure class="ph ph4"><img src="img/crate.jpg" alt=""><span>Hecks &amp; Son</span></figure>
+    </div>
+  </div>
+</section>
+
+<section class="family" id="family">
+  <div class="wrap fm-grid">
+    <div class="fm-photo">
+      <img class="a" src="img/family-barrels.jpg" alt="Three people from the cider farm sitting on oak cider barrels in the cider barn">
+      <img class="b" src="img/tractor.jpg" alt="An old tractor in the barn in warm evening light">
+    </div>
+    <div>
+      <p class="kick">The family</p>
+      <h2>Six generations, <em>one Somerset family.</em></h2>
+      <p>The Hecks family have been making traditional farmhouse cider in Somerset for six generations, since 1841. In 1896 they started selling it from the farm shop in Street, and today sixth-generation cider makers Andrew and Chris Hecks carry it on.</p>
+      <p>The method hasn’t changed much: juice from locally grown apples, blended, fermented in wooden barrels and sold draught from the wood.</p>
+      <div class="rings" id="rings">
+        <div class="ring"><i></i><b>1841</b><span>The family are making cider in Somerset</span></div>
+        <div class="ring"><i></i><b>1896</b><span>The farm shop in Street opens</span></div>
+        <div class="ring"><i></i><b>2000</b><span>A new perry pear orchard is planted</span></div>
+        <div class="ring"><i></i><b>Today</b><span>The sixth generation at the barrels</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wood" id="wood">
+  <div class="wrap wd-grid">
+    <div>
+      <p class="kick">From the wood</p>
+      <h2>Fermented in oak. <em>Poured from the tap.</em></h2>
+      <p>Proper farmhouse cider, sweet, medium or dry, made the way the family always have. At the farm shop it’s sold draught, straight from the barrel.</p>
+      <div class="steps">
+        <div class="step"><i>I</i><div><b>Local apples</b><span>All grown in Somerset, most of them in our own orchards.</span></div></div>
+        <div class="step"><i>II</i><div><b>Blended juice</b><span>Juice from different local apples, blended together.</span></div></div>
+        <div class="step"><i>III</i><div><b>Oak barrels</b><span>Fermented in wooden barrels.</span></div></div>
+        <div class="step"><i>IV</i><div><b>Draught from the wood</b><span>Sweet, medium or dry, straight from the tap.</span></div></div>
+      </div>
+    </div>
+    <div class="casks">
+      <img class="c1" src="img/barrels.jpg" alt="A row of oak cider barrels marked Vintage Sweet and Vintage Dry, with brass taps">
+      <img class="c2" src="img/barrels-kingston.jpg" alt="Barrels labelled Kingston Black, Vintage Sweet and Vintage Dry">
+      <img class="c3" src="img/bottling.jpg" alt="Bottling cider by hand at the farm">
+    </div>
+  </div>
+</section>
+
+<section class="taste" id="taste">
+  <div class="wrap">
+    <div class="ts-head">
+      <div><p class="kick">Single variety ciders</p><h2>One apple, <em>one cider.</em></h2></div>
+      <p>Alongside the farmhouse blends, Hecks make ciders from a single apple variety. Tap one on the board to pour a glass. The list changes most weeks, so check Facebook or Instagram for what’s on.</p>
+    </div>
+    <div class="ts-grid">
+      <div class="board">
+        <h3>Single variety ciders</h3>
+        <ul id="list"></ul>
+        <p class="note">Ask in the farm shop what’s in the barrels this week</p>
+      </div>
+      <div>
+        <div class="glass-card">
+          <svg viewBox="0 0 150 230" aria-hidden="true">
+            <defs><clipPath id="gc2"><path d="M20 20 L130 20 L116 216 L34 216Z"/></clipPath></defs>
+            <g clip-path="url(#gc2)"><rect id="gfill" x="0" y="216" width="150" height="0" fill="#e8a33a"/><rect id="gfoam" x="0" y="216" width="150" height="8" fill="#fff3d6" opacity=".9"/></g>
+            <path d="M20 20 L130 20 L116 216 L34 216Z" fill="none" stroke="#231812" stroke-width="3"/>
+            <path d="M36 30 L44 205" stroke="rgba(255,255,255,.5)" stroke-width="5" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <h3 id="tn">Kingston Black</h3>
+            <span class="tag" id="tt">Somerset classic</span>
+            <p id="tp">Arose in Somerset in the late 19th century. Copper coloured, rounded, almost velvety, and full of flavour.</p>
+            <div class="meter"><small><span>Sharp</span><span>Rich</span></small><div><i id="tm" style="left:70%"></i></div></div>
+          </div>
+        </div>
+        <div class="bottles">
+          <img src="img/b-kingston.jpg" alt="Bottle of Hecks Kingston Black cider">
+          <img src="img/b-browns.jpg" alt="Bottle of Hecks Browns Apple cider">
+          <img src="img/b-gold.jpg" alt="Bottle of Hecks Glastonbury Gold cider">
+          <img src="img/b-perry.jpg" alt="Bottle of Hecks Perry">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="orch" id="orchards">
+  <div class="wrap or-grid">
+    <div>
+      <p class="kick" style="color:var(--leaf)">The orchards</p>
+      <h2>Unsprayed trees, <em>and sheep for lawnmowers.</em></h2>
+      <p>All the apples and pears come from local Somerset orchards. Our own orchards are never sprayed or fertilised, and sheep keep the grass short. The dessert apples for our juice grow in orchards overlooked by Glastonbury Tor.</p>
+      <div class="ofacts">
+        <div><b>5</b><span>orchards of our own</span></div>
+        <div><b>70–80%</b><span>of the fruit we need</span></div>
+        <div><b>2000</b><span>perry pear orchard planted</span></div>
+        <div><b>~50 yrs</b><span>for a perry pear tree to grow</span></div>
+      </div>
+    </div>
+    <div class="mosaic">
+      <img src="img/orchard-rows.jpg" alt="Rows of apple trees in blossom">
+      <img src="img/blossom1.jpg" alt="An apple tree covered in white blossom">
+      <img src="img/apples-tree.jpg" alt="Red cider apples on the branch">
+      <img src="img/orchard-wide.jpg" alt="The orchard in spring">
+      <img src="img/blossom3.jpg" alt="Blossom in the evening light">
+    </div>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="wrap sh-grid">
+    <div>
+      <p class="kick">The farm shop</p>
+      <h2 style="margin:1rem 0 1.6rem">Cider, chutney <em>and Cheddar.</em></h2>
+      <div class="shop-pics">
+        <img src="img/shop-door.jpg" alt="The open door of the Hecks farm shop, with barrels and shelves inside">
+        <img src="img/shop-left.jpg" alt="Shelves of home-made pickles, jams and cider in the farm shop">
+        <img src="img/shop-right.jpg" alt="Fruit, vegetables and bottled cider in the farm shop">
+      </div>
+      <div class="larder">
+        <span>Apple cider vinegar</span><span>Pickles</span><span>Chutneys</span><span>Eggs</span><span>Mustards</span><span>Jams</span><span>Marmalades</span><span>Honey</span><span>Cheddar cheese</span><span>Fruit &amp; veg</span><span>Apple juice</span>
+      </div>
+    </div>
+    <div class="hours">
+      <div class="now" id="now"><i></i><span id="nowtxt">Checking…</span></div>
+      <div class="tabs"><button id="tS">Summer</button><button id="tW">Winter</button></div>
+      <table id="htab"></table>
+      <p style="font-size:.82rem;opacity:.7;margin-top:.6rem">Spring and summer bank holidays: 10.00am – 12.30pm</p>
+      <p class="addr">9–11 Middle Leigh, Street<br>Somerset BA16 0LB<br><a href="tel:+441458442367">01458 442367</a> · <a href="mailto:andrew@heckscider.com">andrew@heckscider.com</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="online" id="online">
+  <div class="wrap on-grid">
+    <div>
+      <p class="kick" style="color:var(--gold)">Order online</p>
+      <h2>Free delivery, <em>straight from Street.</em></h2>
+      <p>Bottles, 3 litre pouches and bag-in-box, sent next day. Parcels go out Monday to Thursday, before 10am. Please drink responsibly: you must be 18 or over to buy cider.</p>
+      <a class="btn" href="https://heckscider.com/shop/">Visit the online shop</a>
+    </div>
+    <div class="packs">
+      <div class="pack"><img src="img/show-stall.jpg" alt="Bottles of Hecks Browns Apple and Glastonbury Gold cider in a straw basket"><b>Bottled cider &amp; perry</b></div>
+      <div class="pack"><img src="img/pouch.jpg" alt="A 3 litre pouch of Hecks cider with its tap"><b>3 litre pouches</b></div>
+      <div class="pack"><img src="img/box.jpg" alt="A Hecks bag-in-box of cider on an old Hecks &amp; Son crate"><b>Bag in box</b></div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h3>HECKS</h3><p>Traditional farmhouse cider, made by the Hecks family in Somerset since 1841. Sold draught from the wood in Street since 1896.</p></div>
+      <div><p class="h">Farm shop</p><p>9–11 Middle Leigh<br>Street, Somerset BA16 0LB<br><a href="tel:+441458442367">01458 442367</a></p></div>
+      <div><p class="h">Say hello</p><p><a href="mailto:andrew@heckscider.com">andrew@heckscider.com</a><br><a href="https://heckscider.com/shop/">Online shop</a></p></div>
+    </div>
+    <div class="fine"><span>© Hecks Farmhouse Cider · Please drink responsibly · 18+</span><span>Preview redesign by MainStreet Revamp</span></div>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var top=document.getElementById('top');
+  addEventListener('scroll',function(){top.classList.toggle('solid',scrollY>40)},{passive:true});
+  if(window.Lenis&&!reduce){var l=new Lenis({lerp:.1});window.__lenis=l;(function raf(t){l.raf(t);requestAnimationFrame(raf)})(0);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var h=a.getAttribute('href');if(h.length>1){var t=document.querySelector(h);if(t){e.preventDefault();l.scrollTo(t,{offset:-70})}}})});
+    if(window.ScrollTrigger)l.on('scroll',ScrollTrigger.update)}
+
+  /* tasting board (notes from the Hecks single-variety list) */
+  var V=[
+   ['Kingston Black','Somerset classic','Arose in Somerset in the late 19th century. Copper coloured, rounded, almost velvety, and full of flavour.',70,'#d8862a','velvety'],
+   ["Brown's Apple",'Crisp & acidic','Bred in Devon in the early 20th century. A crisp, acidic cider with elderflower overtones.',20,'#efc25a','crisp'],
+   ['Loyal Drain','Red Jersey · bittersweet','Possibly the most local of all, with roots around Shepton Mallet. Lots of tannin and a strong smoky aftertaste.',85,'#b8661c','smoky'],
+   ["Tremlett's Bitter",'Sharp & dry','A popular Devon variety. Sharp and dry without too much acidity, with a butterscotch aftertaste.',40,'#dc9a35','sharp'],
+   ['Port Wine of Glastonbury','Session cider','From orchards below Glastonbury Tor. Easy on the palate, light effervescence and lemony tones.',30,'#f0c868','session'],
+   ['Yarlington Mill','Full & fruity','One of the most full-bodied and rounded, with a rich, fruity sweetness. Great with a ploughman’s.',80,'#cf7d22','fruity'],
+   ['Slack-ma-Girdle','Wine-like','Fruity on the nose with an intriguing walnut aftertaste. We leave the origins of the name to you.',55,'#e0a443','walnut'],
+   ["Dunkerton's Late Sweet",'Honeyed','Raised by Mr Dunkerton of Baltonsborough. Honeyed, fruity and smooth: a summer picnic cider.',65,'#e8b04c','honeyed'],
+   ['Dabinett','For the connoisseur','Discovered by William Dabinett of Somerset. Consistently rounded, with a sweet, fruity astringency.',75,'#d48a2c','rounded'],
+   ['Morgan Sweet','Light & refreshing','An 18th-century Somerset early apple. A refreshing, light-coloured cider for sitting in the garden.',15,'#f5d27a','light'],
+   ["Porter's Perfection",'Pinky hue','From East Lambrook, 19th century. Unusual, very crisp yet not acidic, more like a wine.',35,'#e7a07a','pink'],
+   ['Vilberie','Dry','Originally from Brittany, later introduced to Hereford. A dry, drinkable cider with an interesting aftertaste.',45,'#dfa040','dry']];
+  var list=document.getElementById('list');
+  V.forEach(function(v,i){var li=document.createElement('li');li.innerHTML=v[0]+'<small>'+v[5]+'</small>';li.onclick=function(){pick(i)};list.appendChild(li)});
+  function pick(i){var v=V[i];[].forEach.call(list.children,function(li,k){li.classList.toggle('on',k===i)});
+    document.getElementById('tn').textContent=v[0];document.getElementById('tt').textContent=v[1];document.getElementById('tp').textContent=v[2];document.getElementById('tm').style.left=v[3]+'%';
+    var f=document.getElementById('gfill'),fo=document.getElementById('gfoam');f.setAttribute('fill',v[4]);
+    if(window.gsap&&!reduce){gsap.fromTo(f,{attr:{y:216,height:0}},{attr:{y:44,height:172},duration:1.2,ease:'power2.out'});gsap.fromTo(fo,{attr:{y:216}},{attr:{y:38},duration:1.2,ease:'power2.out'})}else{f.setAttribute('y',44);f.setAttribute('height',172);fo.setAttribute('y',38)}}
+  pick(0);
+
+  /* hours + open now (Europe/London) */
+  var H={S:[['Weekdays','9.00am – 5.00pm',[540,1020]],['Saturday','9.00am – 5.00pm',[540,1020]],['Sunday','10.00am – 12.30pm',[600,750]]],W:[['Weekdays','9.00am – 5.00pm',[540,1020]],['Saturday','9.00am – 4.30pm',[540,990]],['Sunday','10.00am – 12.30pm',[600,750]]]};
+  var parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',hour:'2-digit',minute:'2-digit',month:'numeric',hour12:false}).formatToParts(new Date()),P={};parts.forEach(function(p){P[p.type]=p.value});
+  var mon=+P.month,season=(mon>=4&&mon<=9)?'S':'W';
+  function table(s){document.getElementById('tS').classList.toggle('on',s==='S');document.getElementById('tW').classList.toggle('on',s==='W');
+    document.getElementById('htab').innerHTML=H[s].map(function(r){return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td></tr>'}).join('')}
+  table(season);document.getElementById('tS').onclick=function(){table('S')};document.getElementById('tW').onclick=function(){table('W')};
+  var d=P.weekday,mins=(+P.hour%24)*60+(+P.minute),row=d==='Sun'?2:d==='Sat'?1:0,r=H[season][row][2],open=mins>=r[0]&&mins<r[1];
+  var now=document.getElementById('now');now.classList.toggle('open',open);document.getElementById('nowtxt').textContent=open?'The farm shop is open now':'The farm shop is closed right now';
+
+  if(!window.gsap||reduce)return;
+  gsap.registerPlugin(ScrollTrigger);
+  /* hero pour loop */
+  var stream=document.getElementById('stream'),fill=document.getElementById('fill'),bub=document.getElementById('bubbles');
+  function pour(){var t=gsap.timeline({onComplete:pour});
+    t.to('#handle',{rotation:-60,svgOrigin:'372 304',duration:.4,ease:'power2.out'})
+     .to(stream,{attr:{height:250},duration:.35,ease:'power1.in'})
+     .to(fill,{attr:{y:420,height:170},duration:3.2,ease:'power1.out'},'<')
+     .to('#handle',{rotation:0,svgOrigin:'372 304',duration:.4},'+=0')
+     .to(stream,{attr:{y:590,height:0},duration:.3,ease:'power1.in'},'<')
+     .to({},{duration:2.2})
+     .to(fill,{attr:{y:590,height:0},duration:.8,ease:'power2.in'})
+     .set(stream,{attr:{y:340}});}
+  setInterval(function(){if(document.hidden)return;var c=document.createElementNS('http://www.w3.org/2000/svg','circle');var h=+fill.getAttribute('height');if(h<20)return;c.setAttribute('cx',335+Math.random()*60);c.setAttribute('cy',588);c.setAttribute('r',1.5+Math.random()*2.5);c.setAttribute('fill','rgba(255,248,220,.75)');bub.appendChild(c);gsap.to(c,{attr:{cy:590-h+6},duration:1.2+Math.random(),ease:'none',onComplete:function(){c.remove()}})},120);
+  var tl=gsap.timeline({delay:.15,onComplete:pour});
+  tl.from('#barrel',{x:-420,rotation:-90,svgOrigin:'220 255',duration:1.4,ease:'power3.out'})
+    .from('.hero h1 .ln span',{yPercent:110,duration:.9,stagger:.14,ease:'power4.out'},.2)
+    .from('.hero .kick,.hero .lead,.cta>*,.since>div',{y:24,opacity:0,duration:.55,stagger:.08},.6)
+    .from('.ph',{scale:0,rotation:function(i){return i%2?40:-40},opacity:0,duration:.8,stagger:.12,ease:'back.out(1.8)'},1);
+  tl.add(function(){gsap.utils.toArray('.ph').forEach(function(p,i){gsap.to(p,{y:'+='+(8+i*2),rotation:'+='+(i%2?2:-2),duration:2.4+i*.3,yoyo:true,repeat:-1,ease:'sine.inOut'})})});
+  gsap.to('.pour',{yPercent:-10,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+
+  /* family rings light up in turn */
+  var rings=gsap.utils.toArray('.ring');
+  gsap.from(rings,{y:40,opacity:0,duration:.6,stagger:.15,scrollTrigger:{trigger:'#rings',start:'top 85%'}});
+  ScrollTrigger.create({trigger:'#rings',start:'top 70%',once:true,onEnter:function(){rings.forEach(function(r,i){setTimeout(function(){r.classList.add('on');gsap.fromTo(r.querySelector('i'),{scale:1.6},{scale:1,duration:.6,ease:'elastic.out(1,.4)'})},i*450)})}});
+  gsap.from('.fm-photo .a',{x:-160,rotation:-5,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.family',start:'top 70%'}});
+  gsap.from('.fm-photo .b',{y:120,rotation:6,opacity:0,duration:1,delay:.2,ease:'back.out(1.4)',scrollTrigger:{trigger:'.family',start:'top 70%'}});
+  /* wood */
+  gsap.from('.step',{x:-60,opacity:0,stagger:.15,duration:.6,scrollTrigger:{trigger:'.steps',start:'top 82%'}});
+  gsap.from('.casks .c1',{clipPath:'inset(100% 0 0 0)',duration:1.1,ease:'power3.inOut',scrollTrigger:{trigger:'.casks',start:'top 78%'}});
+  gsap.from('.casks .c2',{x:160,rotation:6,opacity:0,duration:.9,delay:.3,ease:'back.out(1.4)',scrollTrigger:{trigger:'.casks',start:'top 78%'}});
+  gsap.from('.casks .c3',{y:140,rotation:-5,opacity:0,duration:.9,delay:.45,ease:'back.out(1.4)',scrollTrigger:{trigger:'.casks',start:'top 78%'}});
+  /* board */
+  gsap.from('.board',{rotation:-4,y:80,opacity:0,duration:.9,ease:'back.out(1.4)',scrollTrigger:{trigger:'.board',start:'top 82%'}});
+  gsap.from('#list li',{x:-20,opacity:0,stagger:.05,duration:.35,delay:.4,scrollTrigger:{trigger:'.board',start:'top 80%'}});
+  gsap.utils.toArray('.bottles img').forEach(function(b,i){gsap.from(b,{y:200,rotation:(i-1.5)*14,opacity:0,duration:.9,delay:i*.1,ease:'back.out(1.5)',scrollTrigger:{trigger:'.bottles',start:'top 92%'}})});
+  /* blossom petals drift in the orchard section */
+  var orch=document.querySelector('.orch');
+  for(var k=0;k<22;k++){(function(k){var p=document.createElement('i');p.className='petal';p.style.left=(Math.random()*100)+'%';orch.appendChild(p);
+    gsap.to(p,{y:orch.offsetHeight+60,x:'+='+(60+Math.random()*120),rotation:360+Math.random()*360,duration:9+Math.random()*7,repeat:-1,delay:-Math.random()*14,ease:'none'})})(k)}
+  gsap.from('.ofacts div',{scale:.6,opacity:0,stagger:.1,duration:.6,ease:'back.out(2)',scrollTrigger:{trigger:'.ofacts',start:'top 85%'}});
+  gsap.utils.toArray('.mosaic img').forEach(function(m,i){gsap.from(m,{scale:.4,rotation:(i%2?1:-1)*12,opacity:0,duration:.9,delay:i*.1,ease:'back.out(1.4)',scrollTrigger:{trigger:'.mosaic',start:'top 82%'}})});
+  /* shop */
+  gsap.from('.shop-pics img',{y:80,opacity:0,stagger:.12,duration:.8,ease:'power3.out',scrollTrigger:{trigger:'.shop-pics',start:'top 82%'}});
+  gsap.from('.larder span',{scale:0,stagger:.04,duration:.4,ease:'back.out(2.5)',scrollTrigger:{trigger:'.larder',start:'top 90%'}});
+  gsap.from('.hours',{x:120,rotation:3,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'.hours',start:'top 85%'}});
+  gsap.utils.toArray('.pack').forEach(function(p,i){gsap.from(p,{y:160,rotation:(i-1)*10,opacity:0,duration:.8,delay:i*.12,ease:'back.out(1.5)',scrollTrigger:{trigger:'.packs',start:'top 88%'}})});
+})();
+</script>
+</body>
+</html>
