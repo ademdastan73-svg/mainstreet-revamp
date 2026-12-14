@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ballycotton Seafood — fresh fish from our boats to your table, East Cork since 1985</title>
+<meta name="description" content="Family-run since 1985. Fish landed at Ballycotton, oak-smoked in our own smokehouse and cooked fresh every day, at our shops in Garryvoe, Midleton and the English Market in Cork.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:wght@400;500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#0a2738;--sea:#12465c;--teal:#1f7a85;--foam:#f3f7f6;--ice:#e6f1f2;--buoy:#ef6a32;--sand:#ecdcb8;--ink:#0d1f2a;--mute:#5b6d76}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.6 Karla,system-ui,sans-serif;color:var(--ink);background:var(--foam)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{font-family:"DM Serif Display",serif;font-weight:400;line-height:1.02}
+h2{font-size:clamp(2.3rem,5vw,4rem)}
+h2 em{color:var(--buoy)}
+.tag{display:inline-flex;align-items:center;gap:.6rem;font:700 .74rem/1 Karla,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--teal)}
+.tag:before{content:"";width:22px;height:2px;background:currentColor}
+.chalk{font-family:Caveat,cursive}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.9rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-buoy{background:var(--buoy);color:#fff}
+.btn-ghost{border:1.5px solid rgba(243,247,246,.5);color:var(--foam)}
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s}
+.top.solid{background:rgba(10,39,56,.95);backdrop-filter:blur(8px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;color:var(--foam)}
+.logo{display:flex;align-items:center;gap:.65rem;text-decoration:none}
+.logo svg{width:40px;height:40px}
+.logo b{font:400 1.3rem/1 "DM Serif Display",serif;display:block}
+.logo small{font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;opacity:.75}
+.nav{display:flex;gap:1.7rem;font-size:.95rem}
+.nav a{text-decoration:none;opacity:.85}.nav a:hover{opacity:1;color:var(--sand)}
+.top .btn{padding:.6rem 1.1rem;font-size:.9rem}
+/* hero */
+.hero{position:relative;min-height:max(100svh,880px);background:linear-gradient(180deg,#0b2b3e 0%,#123f55 48%,#165268 62%,#0c3346 100%);color:var(--foam);overflow:hidden}
+.sky{position:absolute;inset:0 0 40% 0}
+.sun{position:absolute;right:16%;top:20%;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,#ffd9a0 0%,#f2a35e 55%,rgba(239,106,50,0) 72%);opacity:.85}
+.gull{position:absolute;width:34px;height:14px}
+.sea{position:absolute;left:0;right:0;bottom:0;height:30%}
+.sea svg{position:absolute;left:0;width:200%;height:100%}
+.boatwrap{position:absolute;left:44%;bottom:17%;width:200px;z-index:3}
+.boatwrap svg{width:100%;overflow:visible}
+.hero-in{position:relative;z-index:4;padding-top:7.5rem;padding-bottom:8rem;display:grid;grid-template-columns:1.2fr 1fr;gap:2rem}
+.hero .tag{color:var(--sand)}
+.hero h1{font-size:clamp(3rem,6.6vw,6rem);margin:1.1rem 0 1.3rem;letter-spacing:-.01em}
+.hero h1 .ln{display:block;overflow:hidden}
+.hero h1 .ln span{display:inline-block}
+.hero h1 em{color:var(--sand);font-style:italic}
+.hero p.lead{font-size:1.15rem;max-width:36ch;color:rgba(243,247,246,.85)}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+.trays{position:relative;height:520px}
+.tray{position:absolute;background:#fff;padding:8px 8px 34px;border-radius:4px;box-shadow:0 24px 50px -18px rgba(0,0,0,.6);width:44%}
+.tray img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px}
+.tray .lbl{position:absolute;left:12px;bottom:7px;font:600 1.25rem/1 Caveat,cursive;color:var(--deep)}
+.tray .pin{position:absolute;right:10px;bottom:9px;width:14px;height:14px;border-radius:50%;background:var(--buoy)}
+.t1{left:2%;top:0;transform:rotate(-5deg)}
+.t2{right:0;top:4%;transform:rotate(4deg);width:42%}
+.t3{left:18%;top:42%;transform:rotate(3deg);width:46%}
+.t4{right:4%;top:50%;transform:rotate(-4deg);width:38%}
+.facts{position:absolute;left:0;right:0;bottom:0;z-index:5;border-top:1px solid rgba(243,247,246,.18);background:linear-gradient(transparent,rgba(5,22,32,.55))}
+.facts ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.facts li{padding:1.1rem 0 1.3rem;border-right:1px solid rgba(243,247,246,.14);padding-left:1rem}
+.facts li:last-child{border:0}
+.facts b{display:block;font:400 1.9rem/1 "DM Serif Display",serif;color:var(--sand)}
+.facts span{font-size:.85rem;color:rgba(243,247,246,.75)}
+/* family */
+.family{padding:7rem 0;background:var(--foam)}
+.fam-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.family p{color:var(--mute);max-width:50ch;margin-top:1rem}
+.rope{margin-top:2.4rem;position:relative;display:grid;gap:1.5rem}
+.rope:before{content:"";position:absolute;left:21px;top:10px;bottom:10px;width:3px;background:repeating-linear-gradient(45deg,#c9a76b 0 4px,#e2c993 4px 8px);border-radius:3px}
+.knot{display:grid;grid-template-columns:46px 1fr;gap:1rem;align-items:start;position:relative}
+.knot i{width:46px;height:46px;border-radius:50%;background:var(--deep);color:var(--sand);display:grid;place-items:center;font:400 1rem "DM Serif Display",serif;font-style:normal;z-index:1}
+.knot h3{font-size:1.5rem}
+.knot p{margin:.2rem 0 0;font-size:.97rem}
+.fam-photos{position:relative;height:600px}
+.fp{position:absolute;border-radius:6px;overflow:hidden;box-shadow:0 30px 60px -28px rgba(10,39,56,.6)}
+.fp img{width:100%;height:100%;object-fit:cover}
+.fp1{left:0;top:0;width:70%;height:56%}
+.fp2{right:0;top:36%;width:58%;height:44%;border:8px solid var(--foam)}
+.fp3{left:8%;bottom:0;width:40%;height:30%;border:8px solid var(--foam)}
+.echo{position:absolute;right:2%;top:2%;background:var(--buoy);color:#fff;padding:1rem 1.2rem;max-width:230px;border-radius:4px;font:400 1.35rem/1.15 "DM Serif Display",serif;transform:rotate(3deg);z-index:2}
+.echo small{display:block;font:500 .72rem Karla,sans-serif;margin-top:.5rem;opacity:.9;letter-spacing:.04em}
+/* dawn route */
+.dawn{background:linear-gradient(180deg,#0e3044,#1b4d63 55%,#e9b98a 140%);color:var(--foam);padding:7rem 0 6rem;position:relative;overflow:hidden}
+.dawn .tag{color:var(--sand)}
+.dawn h2{margin:1rem 0 1rem;max-width:16ch}
+.dawn p.sub{color:rgba(243,247,246,.8);max-width:52ch}
+.route{margin-top:3rem;position:relative}
+.route svg{width:100%;height:auto;overflow:visible}
+.stop text{font:700 13px Karla,sans-serif;fill:#f3f7f6}
+.stop .t2{font:400 11px Karla,sans-serif;fill:rgba(243,247,246,.7)}
+.clock{position:absolute;right:0;top:-1rem;font:600 2.2rem/1 Caveat,cursive;color:var(--sand)}
+/* counter */
+.counter{padding:7rem 0;background:var(--ice)}
+.counter-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:2.6rem}
+.counter-head p{max-width:42ch;color:var(--mute)}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;perspective:1200px}
+.tile{position:relative;aspect-ratio:3/3.4;cursor:pointer;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.tile.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:6px;overflow:hidden;background:#fff;box-shadow:0 14px 30px -18px rgba(10,39,56,.5)}
+.face img{width:100%;height:74%;object-fit:cover}
+.face .nm{padding:.7rem .9rem;display:flex;justify-content:space-between;align-items:center}
+.face .nm b{font:400 1.35rem "DM Serif Display",serif}
+.face .nm small{font-size:.75rem;color:var(--teal);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.back{transform:rotateY(180deg);background:var(--deep);color:var(--foam);padding:1.3rem;display:flex;flex-direction:column;gap:.6rem}
+.back h3{font-size:1.6rem;color:var(--sand)}
+.back .lang{font-size:.85rem;color:rgba(243,247,246,.7)}
+.back .lang b{color:#fff;font-weight:700}
+.back p{font-size:.93rem;line-height:1.45}
+.more{margin-top:2rem;display:flex;flex-wrap:wrap;gap:.45rem}
+.more span{background:#fff;border:1px solid #cfe1e3;border-radius:999px;padding:.35rem .8rem;font-size:.86rem}
+/* fresh check */
+.fresh{padding:6.5rem 0;background:var(--foam)}
+.fresh-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center}
+.fresh p.sub{color:var(--mute);margin-top:1rem;max-width:44ch}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.chk{background:#fff;border:1.5px solid #d8e7e8;border-radius:8px;padding:1.3rem;cursor:pointer;transition:all .25s;text-align:left;font:inherit;color:inherit}
+.chk .box{width:30px;height:30px;border-radius:50%;border:2px solid var(--teal);display:grid;place-items:center;margin-bottom:.7rem;transition:all .25s}
+.chk .box svg{width:16px;opacity:0;transition:opacity .2s}
+.chk b{display:block;font:400 1.35rem "DM Serif Display",serif}
+.chk span{font-size:.92rem;color:var(--mute)}
+.chk.on{border-color:var(--teal);background:#eaf5f5}
+.chk.on .box{background:var(--teal)}.chk.on .box svg{opacity:1}
+.verdict{grid-column:1/-1;background:var(--deep);color:var(--foam);border-radius:8px;padding:1.1rem 1.3rem;font-size:1rem;display:flex;align-items:center;gap:.8rem}
+.verdict .chalk{font-size:1.6rem;color:var(--sand)}
+/* smoke & kitchen */
+.smoke{background:#20160f;color:#f6eee2;padding:7rem 0;position:relative;overflow:hidden}
+.smoke .tag{color:#e7b27a}
+.smk-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+.smk-photo{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/3}
+.smk-photo img{width:100%;height:100%;object-fit:cover}
+.puff{position:absolute;bottom:-40px;width:120px;height:120px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.35),rgba(255,255,255,0) 70%);filter:blur(6px);pointer-events:none}
+.smoke h2 em{color:#e7b27a}
+.smoke p{color:rgba(246,238,226,.78);margin-top:1rem;max-width:46ch}
+.menu{margin-top:1.8rem;display:grid;grid-template-columns:1fr 1fr;gap:.2rem 2rem}
+.menu div{display:flex;align-items:baseline;gap:.5rem;padding:.55rem 0;border-bottom:1px dotted rgba(246,238,226,.25);font-size:.98rem}
+.menu div:before{content:"~";color:#e7b27a}
+.kitchen-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:3.5rem}
+.kitchen-strip figure{border-radius:6px;overflow:hidden;position:relative;aspect-ratio:4/3}
+.kitchen-strip img{width:100%;height:100%;object-fit:cover}
+.kitchen-strip figcaption{position:absolute;left:.8rem;bottom:.6rem;font:600 1.5rem Caveat,cursive;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+/* shops */
+.shops{padding:7rem 0;background:var(--foam)}
+.shops h2{margin:1rem 0 2.6rem}
+.shop-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.shop{background:#fff;border-radius:10px;overflow:hidden;border:1px solid #dbe8e9}
+.shop img{width:100%;height:200px;object-fit:cover}
+.shop .in{padding:1.3rem 1.4rem 1.5rem}
+.shop h3{font-size:1.7rem}
+.shop .where{color:var(--teal);font-weight:700;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase;margin:.3rem 0 .8rem}
+.shop p{font-size:.95rem;color:var(--mute)}
+.shop .hrs{margin-top:.9rem;display:flex;justify-content:space-between;align-items:center;border-top:1px dashed #d7e5e6;padding-top:.9rem;font-size:.92rem}
+.shop .hrs a{font-weight:700;text-decoration:none;color:var(--buoy)}
+.trade{margin-top:3rem;background:var(--deep);color:var(--foam);border-radius:10px;padding:2rem 2.2rem;display:grid;grid-template-columns:auto 1fr auto;gap:2rem;align-items:center}
+.trade b{font:400 3rem/1 "DM Serif Display",serif;color:var(--sand)}
+.trade p{color:rgba(243,247,246,.82)}
+/* footer */
+.foot{background:#071d2a;color:rgba(243,247,246,.8);padding:4.5rem 0 2.5rem}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:3rem}
+.foot h3{font-size:2rem;color:#fff;margin-bottom:.8rem}
+.foot .h{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sand);margin-bottom:.8rem;font-weight:700}
+.foot a{text-decoration:none}.foot a:hover{color:var(--sand)}
+.foot p{line-height:1.9;font-size:.96rem}
+.fine{margin-top:3rem;padding-top:1.2rem;border-top:1px solid rgba(243,247,246,.12);font-size:.78rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;opacity:.6}
+@media (max-width:960px){
+  .nav{display:none}
+  .hero-in,.fam-grid,.fresh-grid,.smk-grid{grid-template-columns:1fr}
+  .trays{height:380px;margin-bottom:6rem}
+  .boatwrap{width:130px;left:auto;right:6%;bottom:11%}
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .shop-grid{grid-template-columns:1fr}
+  .counter-head{flex-direction:column;align-items:start}
+  .trade{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .kitchen-strip{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  .top .btn{display:none}
+  .facts ul{grid-template-columns:1fr 1fr}
+  .facts li:nth-child(2){border-right:0}
+  .trays{height:300px}
+  .tray .lbl{font-size:1rem}
+  .fam-photos{height:440px}
+  .echo{position:relative;right:auto;top:auto;margin-bottom:1rem;transform:none;max-width:none}
+  .checks{grid-template-columns:1fr}
+  .menu{grid-template-columns:1fr}
+  .kitchen-strip{grid-template-columns:1fr}
+  .clock{position:static;margin-bottom:1rem}
+  .face .nm small{display:none}
+  .face .nm b{font-size:1.15rem}
+  .back{padding:.9rem;gap:.35rem}.back h3{font-size:1.25rem}.back p{font-size:.8rem}
+  .sun{width:70px;height:70px;right:5%;top:11%}
+  .route{overflow-x:auto;margin-right:-4vw;padding-bottom:.6rem;-webkit-overflow-scrolling:touch}
+  .route svg{min-width:780px}
+  .route:after{content:"\2190  swipe the route";display:block;font:600 1.1rem Caveat,cursive;color:var(--sand);margin-top:.3rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#f3f7f6"/><path d="M6 24c4 0 4-3 7-3s4 3 7 3 4-3 7-3 4 3 7 3" fill="none" stroke="#1f7a85" stroke-width="2"/><path d="M12 17c4-5 12-5 16 0-4 4-12 4-16 0zm16 0l4-3v6z" fill="#0a2738"/><circle cx="15.5" cy="16.5" r="1" fill="#f3f7f6"/></svg>
+      <span><b>Ballycotton Seafood</b><small>East Cork · since 1985</small></span>
+    </a>
+    <nav class="nav"><a href="#family">The family</a><a href="#dawn">Boat to shop</a><a href="#counter">The counter</a><a href="#smokehouse">Smokehouse</a><a href="#shops">Our shops</a></nav>
+    <a class="btn btn-buoy" href="#shops">Find a shop</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="sky" aria-hidden="true">
+    <div class="sun"></div>
+    <svg class="gull g1" style="left:30%;top:24%" viewBox="0 0 34 14"><path d="M1 9c5-6 10-6 16 0 6-6 11-6 16 0" fill="none" stroke="#f3f7f6" stroke-width="2" stroke-linecap="round"/></svg>
+    <svg class="gull g2" style="left:44%;top:16%;width:24px" viewBox="0 0 34 14"><path d="M1 9c5-6 10-6 16 0 6-6 11-6 16 0" fill="none" stroke="#f3f7f6" stroke-width="2" stroke-linecap="round"/></svg>
+  </div>
+  <div class="sea" aria-hidden="true">
+    <svg class="w1" viewBox="0 0 2880 400" preserveAspectRatio="none" style="top:0"><path fill="#1a5a70" d="M0 60 Q180 20 360 60 T720 60 T1080 60 T1440 60 T1800 60 T2160 60 T2520 60 T2880 60 V400 H0Z"/></svg>
+    <svg class="w2" viewBox="0 0 2880 400" preserveAspectRatio="none" style="top:16%"><path fill="#14485d" d="M0 70 Q240 20 480 70 T960 70 T1440 70 T1920 70 T2400 70 T2880 70 V400 H0Z"/></svg>
+    <svg class="w3" viewBox="0 0 2880 400" preserveAspectRatio="none" style="top:36%"><path fill="#0e3a4d" d="M0 60 Q180 10 360 60 T720 60 T1080 60 T1440 60 T1800 60 T2160 60 T2520 60 T2880 60 V400 H0Z"/></svg>
+  </div>
+  <div class="boatwrap" aria-hidden="true">
+    <svg viewBox="0 0 220 130">
+      <path d="M100 18 L104 18 L104 70 L100 70Z" fill="#e9eef0"/>
+      <path d="M104 22 L150 60 L104 60Z" fill="#cfd9dc" opacity=".55"/>
+      <rect x="60" y="48" width="56" height="30" rx="3" fill="#f3f7f6"/>
+      <rect x="66" y="54" width="12" height="9" fill="#12465c"/><rect x="82" y="54" width="12" height="9" fill="#12465c"/><rect x="98" y="54" width="12" height="9" fill="#12465c"/>
+      <path d="M10 78 L210 78 L190 112 L30 112Z" fill="#ef6a32"/>
+      <path d="M24 98 L198 98" stroke="#f3f7f6" stroke-width="4"/>
+      <text x="110" y="93" text-anchor="middle" font-family="Karla" font-weight="700" font-size="10" fill="#fff" letter-spacing="2">BALLYCOTTON</text>
+      <path d="M150 78 L176 40" stroke="#e9eef0" stroke-width="3"/>
+    </svg>
+  </div>
+  <div class="wrap hero-in">
+    <div>
+      <p class="tag">Ballycotton · East Cork · family-run since 1985</p>
+      <h1><span class="ln"><span>From our boats</span></span><span class="ln"><span>to <em>your table.</em></span></span></h1>
+      <p class="lead">Fish landed fresh on the south coast, oak-smoked in our own smokehouse and cooked every morning in our kitchen. Three generations of the Walsh family, and a counter that will happily fillet it for you.</p>
+      <div class="cta"><a class="btn btn-buoy" href="#counter">See today's counter</a><a class="btn btn-ghost" href="#shops">Visit a shop</a></div>
+    </div>
+    <div class="trays">
+      <figure class="tray t1"><img src="img/fishmonger.jpg" alt="A Ballycotton Seafood fishmonger holding up a fresh fish"><span class="lbl">Landed this morning</span><i class="pin"></i></figure>
+      <figure class="tray t2"><img src="img/scallops.jpg" alt="Fresh scallops and clams on ice"><span class="lbl">Scallops</span><i class="pin"></i></figure>
+      <figure class="tray t3"><img src="img/fish-display.jpg" alt="Salmon steaks, whole fish and shellfish on the counter"><span class="lbl">Today's counter</span><i class="pin"></i></figure>
+      <figure class="tray t4"><img src="img/crab-claws.jpg" alt="Crab claws on crushed ice"><span class="lbl">Crab claws</span><i class="pin"></i></figure>
+    </div>
+  </div>
+  <div class="facts"><ul class="wrap">
+    <li><b>1985</b><span>family-run since</span></li>
+    <li><b>20</b><span>boats land to us</span></li>
+    <li><b>3</b><span>generations of Walshes</span></li>
+    <li><b>40+</b><span>people in East Cork</span></li>
+  </ul></div>
+</section>
+
+<section class="family" id="family">
+  <div class="wrap fam-grid">
+    <div>
+      <p class="tag">The family</p>
+      <h2>Forty years <em>on the same coast.</em></h2>
+      <p>Ballycotton Seafood started in 1985 with Richard and Mary Walsh. Today our own day boats, and boats that land exclusively to us, bring in the catch from the fishing grounds off East Cork, and we pick the best of it for our customers.</p>
+      <div class="rope">
+        <div class="knot"><i>I</i><div><h3>Richard &amp; Mary Walsh</h3><p>Founded the business in 1985, close to the fishing village of Ballycotton.</p></div></div>
+        <div class="knot"><i>II</i><div><h3>Adrian &amp; Diane Walsh</h3><p>Run it today. Adrian trained as a butcher before he joined the family fish business.</p></div></div>
+        <div class="knot"><i>III</i><div><h3>Kieran Walsh</h3><p>Already working with us, and the third generation to come.</p></div></div>
+      </div>
+    </div>
+    <div class="fam-photos">
+      <div class="echo">“We worked hard. It paid off.”<small>The Echo, marking 40 years of the family business</small></div>
+      <figure class="fp fp1"><img src="img/shop-interior.jpg" alt="Inside a Ballycotton Seafood shop, the counter full of fresh fish"></figure>
+      <figure class="fp fp2"><img src="img/boat.jpg" alt="A Ballycotton fishing boat heading out through the swell"></figure>
+      <figure class="fp fp3"><img src="img/catch.jpg" alt="The day's catch laid out on ice: monkfish, plaice, gurnard and ling"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="dawn" id="dawn">
+  <div class="wrap">
+    <p class="tag">Boat to shop</p>
+    <h2>Before Cork wakes up, the fish is on its way.</h2>
+    <p class="sub">The catch comes in at Ballycotton and goes to our plant in Garryvoe to be graded, filleted, smoked or cooked. Early each morning our refrigerated vans take it, and the day's cooking from our kitchen, to the shops.</p>
+    <div class="route">
+      <div class="clock" id="clock">5:30 am</div>
+      <svg viewBox="0 0 1000 300" aria-label="Route from Ballycotton harbour to Garryvoe, Midleton and the English Market in Cork">
+        <path d="M0 250 C120 230 200 270 330 248 S560 270 700 255 S900 262 1000 250" fill="none" stroke="rgba(243,247,246,.25)" stroke-width="2" stroke-dasharray="3 7"/>
+        <text x="40" y="285" font-family="Karla" font-size="11" fill="rgba(243,247,246,.5)" letter-spacing="3">CELTIC SEA</text>
+        <path id="road" d="M880 215 C860 170 830 150 800 140 C720 115 640 120 560 105 C470 88 380 96 300 90 C220 84 160 70 110 60" fill="none" stroke="rgba(243,247,246,.85)" stroke-width="3" stroke-dasharray="10 8" stroke-linecap="round"/>
+        <g class="stop"><circle cx="880" cy="215" r="9" fill="#ef6a32"/><text x="880" y="245" text-anchor="middle">Ballycotton harbour</text><text class="t2" x="880" y="260" text-anchor="middle">boats land the catch</text></g>
+        <g class="stop"><circle cx="800" cy="140" r="9" fill="#ecdcb8"/><text x="812" y="128">Garryvoe</text><text class="t2" x="812" y="112">plant, smokehouse, kitchen &amp; shop</text></g>
+        <g class="stop"><circle cx="560" cy="105" r="9" fill="#ecdcb8"/><text x="560" y="80" text-anchor="middle">Midleton</text><text class="t2" x="560" y="140" text-anchor="middle">46 Main Street</text></g>
+        <g class="stop"><circle cx="110" cy="60" r="9" fill="#ecdcb8"/><text x="110" y="36" text-anchor="middle">The English Market, Cork</text><text class="t2" x="110" y="90" text-anchor="middle">since 2007</text></g>
+        <g id="van"><rect x="-8" y="-13" width="30" height="20" rx="3" fill="#f3f7f6"/><path d="M-8 -9 h-9 l-6 7 v9 h15z" fill="#f3f7f6"/><rect x="-17" y="-7" width="6" height="5" fill="#12465c"/><circle cx="12" cy="9" r="4" fill="#0a2738"/><circle cx="-14" cy="9" r="4" fill="#0a2738"/><text x="7" y="1" text-anchor="middle" font-family="Karla" font-weight="700" font-size="5.5" fill="#1f7a85">FRESH</text></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="counter" id="counter">
+  <div class="wrap">
+    <div class="counter-head">
+      <div><p class="tag">The counter</p><h2>Tap a fish. <em>Ask us anything.</em></h2></div>
+      <p>We export to Europe twice a week, so our team knows every fish in three languages. Turn a card to see what it's called in France and Spain, and a tip from the counter.</p>
+    </div>
+    <div class="tiles">
+      <div class="tile" tabindex="0"><div class="face"><img src="img/monkfish.jpg" alt="Whole monkfish on ice"><div class="nm"><b>Monkfish</b><small>fresh</small></div></div><div class="face back"><h3>Monkfish</h3><p class="lang"><b>FR</b> Lotte · <b>ES</b> Rape</p><p>Firm, meaty and sweet. Ask us to skin and fillet it, and it's ready for the pan or the oven.</p></div></div>
+      <div class="tile" tabindex="0"><div class="face"><img src="img/ray.jpg" alt="Ray wings on ice"><div class="nm"><b>Ray</b><small>fresh</small></div></div><div class="face back"><h3>Ray</h3><p class="lang"><b>FR</b> Raie · <b>ES</b> Raya</p><p>A south-coast favourite. The wings come away from the cartilage in soft ribbons once cooked.</p></div></div>
+      <div class="tile" tabindex="0"><div class="face"><img src="img/smoked-salmon.jpg" alt="Ballycotton smoked salmon"><div class="nm"><b>Smoked salmon</b><small>our smokehouse</small></div></div><div class="face back"><h3>Smoked salmon</h3><p class="lang"><b>FR</b> Saumon fumé · <b>ES</b> Salmón ahumado</p><p>Smoked in our own smokehouse using traditional oak methods. Sold in our shops, to hotels and restaurants, and to customers in France.</p></div></div>
+      <div class="tile" tabindex="0"><div class="face"><img src="img/crab-claws.jpg" alt="Cooked crab claws"><div class="nm"><b>Crab claws</b><small>cooked here</small></div></div><div class="face back"><h3>Crab claws</h3><p class="lang"><b>FR</b> Crabe (pinces) · <b>ES</b> Pinzas de cangrejo</p><p>Cooked in our own kitchen at Garryvoe. Lovely warmed through in garlic butter.</p></div></div>
+      <div class="tile" tabindex="0"><div class="face"><img src="img/winkles.jpg" alt="Periwinkles"><div class="nm"><b>Winkles</b><small>shellfish</small></div></div><div class="face back"><h3>Winkles</h3><p class="lang"><b>FR</b> Bigorneau · <b>ES</b> Bígaro</p><p>Small, medium or large. A proper seaside treat: boil, then pick them out with a pin.</p></div></div>
+      <div class="tile" tabindex="0"><div class="face"><img src="img/prawn-tray.jpg" alt="A tray of mixed seafood"><div class="nm"><b>Seafood mix</b><small>ready to cook</small></div></div><div class="face back"><h3>Seafood mix</h3><p class="lang"><b>FR</b> Fruits de mer · <b>ES</b> Mariscos</p><p>Prawns, mussels and more, ready for a chowder, a paella or a pasta on a weeknight.</p></div></div>
+      <div class="tile" tabindex="0"><div class="face"><img src="img/catch.jpg" alt="Mixed whole fish on ice"><div class="nm"><b>The day's catch</b><small>changes daily</small></div></div><div class="face back"><h3>The day's catch</h3><p class="lang"><b>FR</b> Pêche du jour · <b>ES</b> Pesca del día</p><p>Plaice, megrim, gurnard, ling, John Dory... it depends on what the boats bring in. Ask what's best today.</p></div></div>
+      <div class="tile" tabindex="0"><div class="face"><img src="img/oven-ready.jpg" alt="Oven-ready seafood dishes from the Ballycotton kitchen"><div class="nm"><b>Oven ready</b><small>our kitchen</small></div></div><div class="face back"><h3>Oven ready</h3><p class="lang"><b>FR</b> Prêt à cuire · <b>ES</b> Listo para hornear</p><p>Fisherman's pie, seafood lasagne and more, made every day with our own fish and locally sourced ingredients.</p></div></div>
+    </div>
+    <div class="more">
+      <span>Hake</span><span>Cod</span><span>Haddock</span><span>John Dory</span><span>Turbot</span><span>Brill</span><span>Black sole</span><span>Lemon sole</span><span>Plaice</span><span>Megrim</span><span>Ling</span><span>Whiting</span><span>Pollock</span><span>Squid</span><span>Prawns</span><span>Shrimps</span><span>Crab meat</span><span>Smoked haddock</span><span>Smoked mackerel</span>
+    </div>
+  </div>
+</section>
+
+<section class="fresh">
+  <div class="wrap fresh-grid">
+    <div>
+      <p class="tag">How to buy fish</p>
+      <h2>Is it fresh? <em>Four things to look for.</em></h2>
+      <p class="sub">The same checks our team makes at the counter. Tick them off, and remember: if you'd rather not gut, fillet or bone it yourself, just ask us.</p>
+    </div>
+    <div class="checks" id="checks">
+      <button class="chk"><span class="box"><svg viewBox="0 0 16 16"><path d="M2 8l4 4 8-9" fill="none" stroke="#fff" stroke-width="2.5"/></svg></span><b>Bright eyes</b><span>Prominent and shining, never cloudy or sunken.</span></button>
+      <button class="chk"><span class="box"><svg viewBox="0 0 16 16"><path d="M2 8l4 4 8-9" fill="none" stroke="#fff" stroke-width="2.5"/></svg></span><b>Red gills</b><span>Bright red or pink under the gill cover.</span></button>
+      <button class="chk"><span class="box"><svg viewBox="0 0 16 16"><path d="M2 8l4 4 8-9" fill="none" stroke="#fff" stroke-width="2.5"/></svg></span><b>Clear colour</b><span>Distinct skin colour. Fillets translucent, no discolouring.</span></button>
+      <button class="chk"><span class="box"><svg viewBox="0 0 16 16"><path d="M2 8l4 4 8-9" fill="none" stroke="#fff" stroke-width="2.5"/></svg></span><b>Sea smell</b><span>Above all, a clean, fresh smell of the sea.</span></button>
+      <div class="verdict"><span class="chalk" id="vtxt">0 of 4</span><span id="vsub">Tap each check above.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="smoke" id="smokehouse">
+  <div class="wrap smk-grid">
+    <div class="smk-photo"><img src="img/smoked-salmon.jpg" alt="Oak-smoked salmon from the Ballycotton smokehouse"><div class="puff p1" style="left:10%"></div><div class="puff p2" style="left:40%"></div><div class="puff p3" style="left:70%"></div></div>
+    <div>
+      <p class="tag">Smokehouse &amp; kitchen</p>
+      <h2>Oak smoke, <em>and a kitchen that never stops.</em></h2>
+      <p>In our smokehouse we use age-old techniques, passed from one generation to the next, to smoke salmon, mackerel and haddock. Next door, our chefs cook and bake every day for the shops, using our own fish and natural ingredients sourced locally.</p>
+      <div class="menu"><div>Seafood chowder</div><div>Fisherman's pie</div><div>Salmon tartlets</div><div>Seafood vol-au-vent</div><div>Seafood quiche</div><div>Seafood lasagne</div><div>Stuffed garlic mussels</div><div>Our own breads</div></div>
+    </div>
+  </div>
+  <div class="wrap kitchen-strip">
+    <figure><img src="img/dish.jpg" alt="A baked seafood gratin with green beans"><figcaption>Cooked fresh daily</figcaption></figure>
+    <figure><img src="img/oven-ready.jpg" alt="Trays of oven-ready seafood pies"><figcaption>Oven ready</figcaption></figure>
+    <figure><img src="img/fish-display.jpg" alt="Salmon steaks, mussels and whole fish on the counter"><figcaption>Straight to the counter</figcaption></figure>
+  </div>
+</section>
+
+<section class="shops" id="shops">
+  <div class="wrap">
+    <p class="tag">Our shops</p>
+    <h2>Come and see <em>what came in today.</em></h2>
+    <div class="shop-grid">
+      <article class="shop"><img src="img/english-market.jpg" alt="The Ballycotton Seafood stall in the English Market, Cork"><div class="in"><h3>The English Market</h3><p class="where">Cork city · since 2007</p><p>Our stall in Cork's covered market: fresh fish, our smoked salmon and the day's cooking.</p><div class="hrs"><span>Mon–Sat 8am–6pm</span><a href="tel:+353214272093">021 427 2093</a></div></div></article>
+      <article class="shop"><img src="img/counter.jpg" alt="The fish counter at the Midleton shop"><div class="in"><h3>Midleton</h3><p class="where">46 Main Street</p><p>Fresh, smoked and oven-ready fish in the heart of Midleton, with staff who'll take the time to help.</p><div class="hrs"><span>Mon–Sat 9am–6pm</span><a href="tel:+353214613122">021 461 3122</a></div></div></article>
+      <article class="shop"><img src="img/market-counter.jpg" alt="A Ballycotton Seafood counter full of fresh fish"><div class="in"><h3>Garryvoe</h3><p class="where">East Cork</p><p>Our home village, a few minutes from Ballycotton harbour, where the catch is graded, smoked and cooked at our plant.</p><div class="hrs"><span>Call for hours</span><a href="tel:+353214646522">021 464 6522</a></div></div></article>
+    </div>
+    <div class="trade"><b>Twice a week</b><p>Hotels, restaurants and wholesale customers across Ireland are served daily from Garryvoe, and our fish goes to European markets twice a week by refrigerated transport.</p><a class="btn btn-buoy" href="mailto:info@ballycottonseafood.ie?subject=Trade%20enquiry">Trade enquiries</a></div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><h3>Ballycotton Seafood</h3><p>A family-owned and run fish and seafood business on the south coast of Ireland. From our boats to your table, since 1985.</p></div>
+      <div><p class="h">Plant &amp; office</p><p>Garryvoe, Co. Cork, Ireland<br><a href="tel:+353214646522">+353 21 464 6522</a><br><a href="mailto:info@ballycottonseafood.ie">info@ballycottonseafood.ie</a></p></div>
+      <div><p class="h">Shops</p><p>English Market, Cork · <a href="tel:+353214272093">021 427 2093</a><br>46 Main St, Midleton · <a href="tel:+353214613122">021 461 3122</a><br>Garryvoe · <a href="tel:+353214646522">021 464 6522</a></p></div>
+    </div>
+    <div class="fine"><span>© Ballycotton Seafood</span><span>Preview redesign by MainStreet Revamp</span></div>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var top=document.getElementById('top');
+  addEventListener('scroll',function(){top.classList.toggle('solid',scrollY>40)},{passive:true});
+  if(window.Lenis&&!reduce){var l=new Lenis({lerp:.1});window.__lenis=l;(function raf(t){l.raf(t);requestAnimationFrame(raf)})(0);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var h=a.getAttribute('href');if(h.length>1){var t=document.querySelector(h);if(t){e.preventDefault();l.scrollTo(t,{offset:-70})}}})});
+    if(window.ScrollTrigger)l.on('scroll',ScrollTrigger.update)}
+
+  /* flip tiles */
+  document.querySelectorAll('.tile').forEach(function(t){function f(){t.classList.toggle('flip')}t.addEventListener('click',f);t.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();f()}})});
+  /* fresh checks */
+  var cs=document.querySelectorAll('.chk'),vt=document.getElementById('vtxt'),vs=document.getElementById('vsub');
+  var msg=['Tap each check above.','Good start, keep looking.','Halfway there.','Nearly. One more.','That’s a fresh fish. Ask us to fillet it!'];
+  cs.forEach(function(c){c.addEventListener('click',function(){c.classList.toggle('on');var n=document.querySelectorAll('.chk.on').length;vt.textContent=n+' of 4';vs.textContent=msg[n];if(window.gsap)gsap.fromTo(vt,{scale:1.4},{scale:1,duration:.5,ease:'back.out(3)'})})});
+
+  if(!window.gsap||reduce)return;
+  gsap.registerPlugin(ScrollTrigger);
+  /* sea */
+  gsap.to('.w1',{xPercent:-25,duration:9,repeat:-1,ease:'none'});
+  gsap.to('.w2',{xPercent:-33.3,duration:13,repeat:-1,ease:'none'});
+  gsap.to('.w3',{xPercent:-25,duration:7,repeat:-1,ease:'none'});
+  gsap.fromTo('.w1,.w3',{y:0},{y:8,duration:2.2,yoyo:true,repeat:-1,ease:'sine.inOut'});
+  gsap.to('.boatwrap',{y:-10,rotation:3,duration:1.8,yoyo:true,repeat:-1,ease:'sine.inOut',transformOrigin:'50% 80%'});
+  gsap.to('.g1',{x:60,y:-12,duration:6,yoyo:true,repeat:-1,ease:'sine.inOut'});
+  gsap.to('.g2',{x:-40,y:10,duration:5,yoyo:true,repeat:-1,ease:'sine.inOut'});
+  /* intro */
+  var tl=gsap.timeline({delay:.15});
+  tl.from('.sun',{y:140,opacity:0,duration:1.6,ease:'power2.out'})
+    .from('.boatwrap',{xPercent:-260,duration:2.4,ease:'power3.out'},.1)
+    .from('.hero h1 .ln span',{yPercent:110,duration:.9,stagger:.15,ease:'power4.out'},.3)
+    .from('.hero .tag,.hero p.lead,.cta>*',{y:24,opacity:0,duration:.6,stagger:.1,ease:'power2.out'},.8)
+    .from('.tray',{x:function(i){return i%2?700:-700},y:function(i){return i<2?-260:260},rotation:function(i){return i%2?35:-35},opacity:0,duration:1.2,stagger:.15,ease:'back.out(1.25)'},.6)
+    .from('.facts li',{y:30,opacity:0,duration:.5,stagger:.08},1.4);
+  tl.add(function(){gsap.utils.toArray('.tray').forEach(function(t,i){gsap.to(t,{y:'+='+(6+i*2),rotation:'+='+(i%2?1.5:-1.5),duration:2.4+i*.3,yoyo:true,repeat:-1,ease:'sine.inOut'})})});
+  gsap.to('.trays',{yPercent:-14,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.boatwrap',{x:200,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+
+  /* family */
+  gsap.from('.knot',{x:-50,opacity:0,duration:.7,stagger:.2,ease:'power2.out',scrollTrigger:{trigger:'.rope',start:'top 80%'}});
+  gsap.from('.rope',{'--h':0,duration:1});
+  gsap.from('.fp1',{x:-180,rotation:-6,opacity:0,duration:1,ease:'back.out(1.3)',scrollTrigger:{trigger:'.fam-photos',start:'top 80%'}});
+  gsap.from('.fp2',{x:200,rotation:8,opacity:0,duration:1,delay:.15,ease:'back.out(1.3)',scrollTrigger:{trigger:'.fam-photos',start:'top 80%'}});
+  gsap.from('.fp3',{y:160,rotation:-5,opacity:0,duration:1,delay:.3,ease:'back.out(1.3)',scrollTrigger:{trigger:'.fam-photos',start:'top 80%'}});
+  gsap.from('.echo',{scale:0,rotation:-20,duration:.8,delay:.6,ease:'back.out(2)',scrollTrigger:{trigger:'.fam-photos',start:'top 75%'}});
+
+  /* dawn route: van drives the road, clock ticks */
+  var road=document.getElementById('road'),van=document.getElementById('van'),len=road.getTotalLength(),clock=document.getElementById('clock');
+  var st={p:0};
+  function place(){var pt=road.getPointAtLength(st.p*len),pt2=road.getPointAtLength(Math.min(len,st.p*len+2));var a=Math.atan2(pt2.y-pt.y,pt2.x-pt.x)*180/Math.PI;van.setAttribute('transform','translate('+pt.x+','+(pt.y-8)+') rotate('+(a+180)+')');
+    var mins=330+Math.round(st.p*150);var h=Math.floor(mins/60),m=mins%60;clock.textContent=h+':'+(m<10?'0':'')+m+' am'}
+  place();
+  var rt=document.querySelector('.route');if(rt.scrollWidth>rt.clientWidth)rt.scrollLeft=rt.scrollWidth;
+  gsap.fromTo(road,{strokeDashoffset:400},{strokeDashoffset:0,duration:6,repeat:-1,ease:'none'});
+  gsap.to(st,{p:1,duration:7,ease:'power1.inOut',repeat:-1,repeatDelay:1.2,onUpdate:place,scrollTrigger:{trigger:'.route',start:'top 80%',toggleActions:'play pause resume pause'}});
+  gsap.from('.stop',{scale:0,transformOrigin:'50% 50%',opacity:0,duration:.6,stagger:.2,ease:'back.out(2)',scrollTrigger:{trigger:'.route',start:'top 80%'}});
+
+  /* counter tiles fly in, then flip once to show they turn */
+  gsap.utils.toArray('.tile').forEach(function(t,i){gsap.from(t,{x:(i%4<2?-1:1)*(240+(i%4)*40),y:60,rotation:(i%2?1:-1)*25,opacity:0,duration:.9,delay:(i%4)*.08,ease:'back.out(1.3)',scrollTrigger:{trigger:t,start:'top 92%'}})});
+  ScrollTrigger.create({trigger:'.tiles',start:'top 60%',once:true,onEnter:function(){var t=document.querySelectorAll('.tile')[2];setTimeout(function(){t.classList.add('flip');setTimeout(function(){t.classList.remove('flip')},1600)},900)}});
+
+  gsap.from('.chk',{y:50,opacity:0,duration:.6,stagger:.1,ease:'back.out(1.6)',scrollTrigger:{trigger:'.checks',start:'top 82%'}});
+  /* smoke puffs */
+  gsap.utils.toArray('.puff').forEach(function(p,i){gsap.fromTo(p,{y:0,scale:.6,opacity:0},{y:-360,scale:2.2,opacity:.9,duration:5+i,repeat:-1,delay:i*1.4,ease:'power1.out',keyframes:{opacity:[0,.9,0]}})});
+  gsap.from('.menu div',{x:40,opacity:0,duration:.5,stagger:.06,scrollTrigger:{trigger:'.menu',start:'top 85%'}});
+  gsap.utils.toArray('.kitchen-strip figure').forEach(function(f,i){gsap.from(f,{y:120,rotation:(i-1)*8,opacity:0,duration:.9,delay:i*.12,ease:'back.out(1.4)',scrollTrigger:{trigger:'.kitchen-strip',start:'top 88%'}})});
+  gsap.utils.toArray('.shop').forEach(function(s,i){gsap.from(s,{x:(i-1)*220,y:i===1?120:0,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'.shop-grid',start:'top 85%'}})});
+  gsap.from('.trade',{scaleX:.8,opacity:0,duration:.8,ease:'power2.out',scrollTrigger:{trigger:'.trade',start:'top 90%'}});
+})();
+</script>
+</body>
+</html>
