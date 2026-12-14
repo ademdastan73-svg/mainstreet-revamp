@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carlos Roberts — Liutaio a Cremona · violini, viole, violoncelli</title>
+<meta name="description" content="Carlos Roberts, liutaio a Cremona dal 1987. Violini, viole, violoncelli, contrabbassi e strumenti barocchi fatti a mano nella bottega di Piazza S. Antonio Maria Zaccaria, accanto al Duomo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IM+Fell+English:ital@0;1&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--varnish:#5b1f10;--varnish2:#7d2f17;--amber:#c47a2c;--gold:#c9a24e;--paper:#f3ead8;--paper2:#e9dcc2;--ink:#2a1710;--mute:#725f50;--night:#1a0f0a}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.7 Jost,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:600;line-height:1.02}
+h2{font-size:clamp(2.4rem,5vw,4.2rem)}
+h2 em{font-style:italic;color:var(--varnish2)}
+.kick{font:600 .72rem/1 Jost;letter-spacing:.28em;text-transform:uppercase;color:var(--amber)}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.95rem 1.6rem;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--night)}
+.btn-line{border:1.5px solid rgba(243,234,216,.5);color:var(--paper)}
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:60;transition:background .3s}
+.top.solid{background:rgba(26,15,10,.93);backdrop-filter:blur(6px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;color:var(--paper)}
+.brand{display:flex;align-items:center;gap:.8rem;text-decoration:none}
+.brand .cr{width:44px;height:44px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;font:600 1.15rem "Cormorant Garamond";color:var(--gold)}
+.brand b{display:block;font:600 1.35rem/1 "Cormorant Garamond"}
+.brand small{font-size:.64rem;letter-spacing:.24em;text-transform:uppercase;opacity:.7}
+.nav{display:flex;gap:1.7rem;font-size:.92rem}
+.nav a{text-decoration:none;opacity:.82}.nav a:hover{opacity:1;color:var(--gold)}
+/* hero */
+.hero{position:relative;min-height:max(100svh,860px);background:radial-gradient(ellipse at 30% 45%,#4a2414 0%,#24130c 55%,#140a06 100%);color:var(--paper);overflow:hidden}
+.grain{position:absolute;inset:0;background:repeating-linear-gradient(100deg,rgba(255,220,180,.025) 0 2px,transparent 2px 9px);pointer-events:none}
+.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1.05fr;gap:3rem;align-items:center;min-height:max(100svh,860px);padding:6rem 0 3rem}
+.violin{position:relative;height:740px}
+.violin svg{height:100%;width:auto;display:block;margin:0 auto;overflow:visible}
+.violin .str{cursor:pointer}
+.hint{position:absolute;left:50%;bottom:-6px;transform:translateX(-50%);font:italic 1rem "IM Fell English";color:var(--gold);white-space:nowrap;display:flex;gap:.5rem;align-items:center}
+.hint i{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{transform:scale(1.8);opacity:.3}}
+.note{position:absolute;font:600 1.6rem "Cormorant Garamond";color:var(--gold);pointer-events:none;opacity:0}
+.hero .kick{color:var(--gold)}
+.hero h1{font-size:clamp(3.2rem,6.6vw,6.2rem);margin:1.1rem 0 1.4rem;letter-spacing:-.01em}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln span{display:inline-block}
+.hero h1 em{color:var(--gold)}
+.hero .lead{font-size:1.12rem;max-width:40ch;color:rgba(243,234,216,.8)}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
+.label{margin-top:2.4rem;display:inline-block;background:linear-gradient(160deg,#f1e4c4,#dccaa0);color:#3a2616;padding:1rem 1.6rem 1.1rem;border-radius:3px;box-shadow:0 18px 40px -16px rgba(0,0,0,.8);font-family:"IM Fell English",serif;position:relative;transform:rotate(-2deg)}
+.label:before{content:"";position:absolute;inset:5px;border:1px solid rgba(58,38,22,.35)}
+.label .n{font-size:1.5rem;letter-spacing:.04em}
+.label .f{font-style:italic;font-size:1.05rem}
+.label .y{font:400 1.7rem "Pinyon Script";color:#5b1f10;display:inline-block;min-width:3.2ch}
+.label small{display:block;font:500 .6rem Jost;letter-spacing:.2em;text-transform:uppercase;opacity:.6;margin-top:.3rem}
+.shaving{position:absolute;width:26px;height:14px;border:2px solid rgba(201,162,78,.35);border-color:rgba(201,162,78,.4) transparent transparent transparent;border-radius:50%;pointer-events:none}
+/* journey */
+.journey{padding:7rem 0;background:var(--paper);position:relative;overflow:hidden}
+.jr-head{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:end}
+.jr-head p{color:var(--mute);max-width:46ch}
+.atlantic{position:relative;margin:3rem 0 1rem;height:300px;background:linear-gradient(180deg,#e7dcc3,#efe5d0);border-radius:14px;overflow:hidden;border:1px solid #dccdb0}
+.atlantic svg{width:100%;height:100%}
+.place{font:600 1.05rem "Cormorant Garamond";fill:var(--ink)}
+.placesub{font:500 10px Jost;letter-spacing:.14em;fill:var(--mute);text-transform:uppercase}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;margin-top:2rem}
+.stp{border-top:2px solid var(--varnish2);padding-top:1rem}
+.stp b{display:block;font:600 1.7rem/1 "Cormorant Garamond";color:var(--varnish2)}
+.stp h3{font-size:1.2rem;margin:.4rem 0 .3rem}
+.stp p{font-size:.88rem;color:var(--mute);line-height:1.55}
+.portrait{display:flex;gap:1.4rem;align-items:center;margin-top:3rem;background:#fff8ea;border:1px solid #e3d4b5;border-radius:14px;padding:1.2rem 1.4rem;max-width:760px}
+.portrait img{width:96px;height:150px;object-fit:cover;border-radius:6px}
+.portrait q{font:italic 1.35rem/1.35 "Cormorant Garamond";color:var(--ink)}
+.portrait small{display:block;margin-top:.5rem;font-size:.82rem;color:var(--mute)}
+/* anatomy */
+.anat{padding:7rem 0;background:var(--night);color:var(--paper);position:relative}
+.anat h2 em{color:var(--gold)}
+.anat .kick{color:var(--gold)}
+.an-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4rem;align-items:center;margin-top:3rem}
+.an-violin{position:relative;max-width:360px;margin:0 auto}
+.an-violin img{border-radius:10px;width:100%}
+.hot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:2px solid var(--gold);background:rgba(26,15,10,.55);color:var(--gold);font:600 1rem "Cormorant Garamond";cursor:pointer;display:grid;place-items:center;transition:all .25s}
+.hot:after{content:"";position:absolute;inset:-8px;border-radius:50%;border:1px solid var(--gold);opacity:.5;animation:ring 2s infinite}
+@keyframes ring{to{inset:-18px;opacity:0}}
+.hot.on,.hot:hover{background:var(--gold);color:var(--night)}
+.an-card{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:center}
+.an-card .pic{border-radius:10px;overflow:hidden;background:#f2efe9;aspect-ratio:4/5}
+.an-card .pic img{width:100%;height:100%;object-fit:contain}
+.an-card h3{font-size:2.3rem;color:var(--gold)}
+.an-card .it{font:italic 1.05rem "IM Fell English";opacity:.7}
+.an-card p{color:rgba(243,234,216,.78);margin-top:.8rem}
+.an-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.4rem}
+.an-tabs button{border:1px solid rgba(243,234,216,.3);background:none;color:var(--paper);border-radius:999px;padding:.4rem .9rem;font:500 .85rem Jost;cursor:pointer}
+.an-tabs button.on{background:var(--gold);color:var(--night);border-color:var(--gold)}
+/* family */
+.family{padding:7rem 0;background:var(--paper2)}
+.fam-tabs{display:flex;gap:.6rem;flex-wrap:wrap;margin:2.2rem 0 2rem}
+.fam-tabs button{border:1.5px solid #c9b48c;background:var(--paper);border-radius:999px;padding:.6rem 1.2rem;font:500 .95rem Jost;cursor:pointer;color:var(--ink);transition:all .2s}
+.fam-tabs button.on{background:var(--varnish);color:var(--paper);border-color:var(--varnish)}
+.shelf{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;min-height:440px}
+.inst{background:#fbf6ec;border-radius:12px;overflow:hidden;border:1px solid #e0d0b0;display:flex;flex-direction:column}
+.inst .ph{background:#f4f1ec;aspect-ratio:3/4;display:grid;place-items:center;overflow:hidden}
+.inst .ph img{height:100%;width:100%;object-fit:contain;transition:transform .6s}
+.inst:hover .ph img{transform:scale(1.06) rotate(-1deg)}
+.inst div.t{padding:.9rem 1rem 1.1rem}
+.inst b{display:block;font:600 1.25rem/1.1 "Cormorant Garamond"}
+.inst span{font-size:.8rem;color:var(--mute)}
+.fam-note{margin-top:1.4rem;color:var(--mute);font-size:.95rem}
+.fam-note b{color:var(--varnish2)}
+/* gamba heads */
+.heads{padding:7rem 0;background:linear-gradient(180deg,#2a150c,#1a0f0a);color:var(--paper);overflow:hidden}
+.heads .kick{color:var(--gold)}.heads h2 em{color:var(--gold)}
+.hd-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem;align-items:center}
+.heads p{color:rgba(243,234,216,.78);margin-top:1rem;max-width:42ch}
+.carousel{position:relative;height:560px;perspective:1400px;overflow:hidden}
+@media (max-width:1100px){.hd-grid{grid-template-columns:1fr}.carousel{height:480px}}
+.card3{position:absolute;left:50%;top:50%;width:280px;height:360px;margin:-180px 0 0 -140px;border-radius:12px;overflow:hidden;background:#f2efe9;box-shadow:0 30px 60px -20px rgba(0,0,0,.8);transition:transform .9s cubic-bezier(.3,.9,.3,1),opacity .9s,filter .9s;cursor:pointer}
+.card3 img{width:100%;height:100%;object-fit:cover}
+.car-nav{display:flex;gap:.6rem;margin-top:1.6rem}
+.car-nav button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--gold);background:none;color:var(--gold);font-size:1.2rem;cursor:pointer}
+.car-nav button:hover{background:var(--gold);color:var(--night)}
+/* bottega */
+.bottega{padding:7rem 0;background:var(--paper);position:relative}
+.bt-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:3.5rem;align-items:center}
+.citymap{position:relative;background:#efe4cc;border-radius:14px;border:1px solid #dccdb0;overflow:hidden;aspect-ratio:1.25}
+.citymap svg{width:100%;height:100%}
+.pin{cursor:pointer}
+.bt-list{display:grid;gap:.8rem;margin-top:1.6rem}
+.bt-item{display:grid;grid-template-columns:70px 1fr;gap:1rem;align-items:center;padding:.9rem 1rem;border-radius:10px;border:1.5px solid transparent;cursor:pointer;transition:all .25s}
+.bt-item b{font:600 1.8rem/1 "Cormorant Garamond";color:var(--varnish2)}
+.bt-item span{display:block;font-weight:600}
+.bt-item small{color:var(--mute)}
+.bt-item.on{background:#fff8ea;border-color:#d8c49b}
+.photos2{display:grid;grid-template-columns:1.3fr 1fr;gap:.8rem;margin-top:2.6rem}
+.photos2 figure{position:relative;border-radius:10px;overflow:hidden}
+.photos2 img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.photos2 figcaption{position:absolute;left:.7rem;bottom:.6rem;background:rgba(26,15,10,.72);color:var(--paper);font-size:.78rem;padding:.25rem .6rem;border-radius:4px}
+/* work */
+.work{padding:6rem 0;background:var(--varnish);color:var(--paper)}
+.wk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.6rem}
+.wk{background:rgba(255,240,220,.06);border:1px solid rgba(243,234,216,.18);border-radius:14px;padding:1.6rem}
+.wk svg{width:46px;height:46px;margin-bottom:.8rem}
+.wk h3{font-size:1.7rem;color:var(--gold)}
+.wk p{color:rgba(243,234,216,.8);font-size:.96rem;margin-top:.5rem}
+.work h2 em{color:var(--gold)}
+/* contact */
+.contact{padding:7rem 0;background:var(--paper);text-align:center}
+.letter{max-width:720px;margin:2.4rem auto 0;background:#fffaf0;border:1px solid #e3d4b5;border-radius:6px;padding:2.6rem 2rem;box-shadow:0 30px 60px -40px rgba(42,23,16,.6);position:relative}
+.letter .sig{font:400 2.6rem "Pinyon Script";color:var(--varnish)}
+.letter address{font-style:normal;margin:1rem 0 1.6rem;color:var(--mute);line-height:1.9}
+.letter .row{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
+.btn-dark{background:var(--varnish);color:var(--paper)}
+.btn-out{border:1.5px solid var(--varnish);color:var(--varnish)}
+.foot{background:var(--night);color:rgba(243,234,216,.7);padding:3rem 0 2rem;font-size:.86rem}
+.foot .wrap{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.foot b{font:600 1.5rem "Cormorant Garamond";color:var(--gold);display:block}
+.credits{font-size:.72rem;opacity:.55;margin-top:1.6rem;width:100%}
+@media (max-width:960px){
+  .nav{display:none}
+  .hero-in,.jr-head,.an-grid,.hd-grid,.bt-grid{grid-template-columns:1fr}
+  .violin{height:560px;order:2}
+  .steps{grid-template-columns:1fr 1fr}
+  .shelf{grid-template-columns:repeat(2,1fr)}
+  .wk-grid{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .hero-in{padding-top:6rem;gap:1.5rem}
+  .violin{height:470px}
+  .atlantic{height:220px}
+  .steps{grid-template-columns:1fr}
+  .portrait{flex-direction:column;text-align:center}
+  .an-card{grid-template-columns:1fr}
+  .an-card .pic{max-width:260px;margin:0 auto}
+  .carousel{height:420px}.card3{width:210px;height:270px;margin:-135px 0 0 -105px}
+  .photos2{grid-template-columns:1fr}
+  .letter{padding:2rem 1.2rem}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#"><span class="cr">CR</span><span><b>Carlos Roberts</b><small>Liutaio d'arte · Cremona</small></span></a>
+    <nav class="nav"><a href="#storia">La storia</a><a href="#anatomia">Da vicino</a><a href="#strumenti">Strumenti</a><a href="#barocco">Barocco</a><a href="#bottega">La bottega</a><a href="#contatti">Contatti</a></nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="grain"></div>
+  <div class="wrap hero-in">
+    <div class="violin" id="violin">
+      <svg viewBox="0 0 300 760" id="vsvg" aria-label="Violino: tocca le corde">
+        <defs>
+          <linearGradient id="varn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8541f"/><stop offset=".45" stop-color="#8a3414"/><stop offset="1" stop-color="#4a1a0a"/></linearGradient>
+          <radialGradient id="glow" cx=".45" cy=".4" r=".6"><stop offset="0" stop-color="#ffcf8a" stop-opacity=".45"/><stop offset="1" stop-color="#ffcf8a" stop-opacity="0"/></radialGradient>
+          <linearGradient id="ebony" x1="0" x2="1"><stop offset="0" stop-color="#0d0806"/><stop offset=".5" stop-color="#2a1c14"/><stop offset="1" stop-color="#0d0806"/></linearGradient>
+        </defs>
+        <g id="body">
+          <path id="outline" d="M150,215 C200,215 238,240 238,300 C238,340 228,360 222,372 C206,390 204,430 222,450 C240,470 258,510 258,570 C258,650 210,700 150,700 C90,700 42,650 42,570 C42,510 60,470 78,450 C96,430 94,390 78,372 C72,360 62,340 62,300 C62,240 100,215 150,215Z" fill="url(#varn)" stroke="#e0a65a" stroke-width="2.5"/>
+          <path d="M150,225 C196,225 228,248 228,300 C228,336 219,356 213,367 C198,386 196,432 213,454 C231,474 248,512 248,570 C248,642 205,690 150,690 C95,690 52,642 52,570 C52,512 69,474 87,454 C104,432 102,386 87,367 C81,356 72,336 72,300 C72,248 104,225 150,225Z" fill="none" stroke="#2a0f05" stroke-width="1.6" opacity=".6"/>
+          <ellipse cx="135" cy="430" rx="80" ry="150" fill="url(#glow)"/>
+          <path d="M110,445 c-14,6 -10,22 2,20 c6,22 -6,44 -2,66 c-10,2 -14,14 -4,20" fill="none" stroke="#120804" stroke-width="5" stroke-linecap="round"/>
+          <path d="M190,445 c14,6 10,22 -2,20 c-6,22 6,44 2,66 c10,2 14,14 4,20" fill="none" stroke="#120804" stroke-width="5" stroke-linecap="round"/>
+          <path d="M126,602 L174,602 L164,682 L136,682Z" fill="url(#ebony)"/>
+          <rect x="114" y="515" width="72" height="8" rx="3" fill="#e6c99a"/>
+          <path d="M120,515 Q150,498 180,515" fill="#e6c99a"/>
+        </g>
+        <g id="neck">
+          <path d="M139,30 L161,30 L163,230 L137,230Z" fill="#8a3414"/>
+          <path d="M141,70 L159,70 L170,470 L130,470Z" fill="url(#ebony)"/>
+          <circle cx="150" cy="38" r="20" fill="#9a3f18" stroke="#e0a65a" stroke-width="2"/>
+          <path d="M150,38 m-12,0 a12,12 0 1,1 12,12 a8,8 0 1,1 -6,-10" fill="none" stroke="#3a1206" stroke-width="2.5"/>
+          <rect x="120" y="76" width="22" height="7" rx="3" fill="#1a0f0a"/><rect x="158" y="96" width="22" height="7" rx="3" fill="#1a0f0a"/>
+          <rect x="120" y="116" width="22" height="7" rx="3" fill="#1a0f0a"/><rect x="158" y="136" width="22" height="7" rx="3" fill="#1a0f0a"/>
+          <rect x="139" y="66" width="22" height="5" fill="#e6c99a"/>
+        </g>
+        <g id="strings">
+          <path class="s" data-i="0" d="M143,68 L136,515 L140,604" stroke="#d9c7a3" stroke-width="2.4" fill="none"/>
+          <path class="s" data-i="1" d="M148,68 L145,515 L146,604" stroke="#d9c7a3" stroke-width="2" fill="none"/>
+          <path class="s" data-i="2" d="M152,68 L155,515 L154,604" stroke="#e8dcc0" stroke-width="1.6" fill="none"/>
+          <path class="s" data-i="3" d="M157,68 L164,515 L160,604" stroke="#f3ead8" stroke-width="1.2" fill="none"/>
+          <line class="str" data-i="0" x1="140" y1="200" x2="135" y2="510" stroke="transparent" stroke-width="12"/>
+          <line class="str" data-i="1" x1="147" y1="200" x2="144" y2="510" stroke="transparent" stroke-width="9"/>
+          <line class="str" data-i="2" x1="153" y1="200" x2="156" y2="510" stroke="transparent" stroke-width="9"/>
+          <line class="str" data-i="3" x1="160" y1="200" x2="165" y2="510" stroke="transparent" stroke-width="12"/>
+        </g>
+      </svg>
+      <div class="hint"><i></i>Tocca una corda</div>
+    </div>
+    <div>
+      <p class="kick">Liutaio a Cremona dal 1987</p>
+      <h1><span class="ln"><span>Violini fatti</span></span><span class="ln"><span><em>a mano,</em></span></span><span class="ln"><span>accanto al Duomo.</span></span></h1>
+      <p class="lead">Violini, viole, violoncelli, contrabbassi e strumenti barocchi, costruiti secondo la tradizione della liuteria cremonese di Stradivari, Guarneri e Bergonzi.</p>
+      <div class="cta"><a class="btn btn-gold" href="#strumenti">Gli strumenti</a><a class="btn btn-line" href="#contatti">Visita la bottega</a></div>
+      <div class="label" id="label"><div class="n">Carlos Roberts</div><div class="f">fece in Cremona, anno <span class="y" id="year">1990</span></div><small>l'etichetta dentro ogni strumento</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="journey" id="storia">
+  <div class="wrap">
+    <div class="jr-head">
+      <div><p class="kick">La storia</p><h2>Da Trelew <em>a Cremona.</em></h2></div>
+      <p>Nato in Argentina, Carlos Roberts ha imparato il mestiere tra i violini degli emigrati italiani di Buenos Aires. Poi ha attraversato l'oceano verso la città di Stradivari, e non è più ripartito.</p>
+    </div>
+    <div class="atlantic">
+      <svg viewBox="0 0 1000 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs><pattern id="wv" width="40" height="16" patternUnits="userSpaceOnUse"><path d="M0 8 q10 -6 20 0 t20 0" fill="none" stroke="#cdbb95" stroke-width="1"/></pattern></defs>
+        <rect width="1000" height="300" fill="url(#wv)" opacity=".7"/>
+        <path d="M60,40 C110,30 150,60 160,110 C170,160 140,200 150,250 L130,300 L40,300 C30,220 20,120 60,40Z" fill="#dccaa3"/>
+        <path d="M820,20 C870,10 930,40 960,80 C980,120 960,170 930,200 C900,230 880,280 860,300 L780,300 C790,230 760,170 780,110 C790,70 790,30 820,20Z" fill="#dccaa3"/>
+        <path id="route" d="M128,222 C150,205 150,190 170,175 C350,40 650,20 850,95" fill="none" stroke="#7d2f17" stroke-width="2.5" stroke-dasharray="8 7"/>
+        <circle cx="128" cy="222" r="6" fill="#7d2f17"/><text x="40" y="250" class="place">Trelew</text><text x="40" y="264" class="placesub">1954</text>
+        <circle cx="170" cy="175" r="6" fill="#7d2f17"/><text x="186" y="178" class="place">Buenos Aires</text><text x="186" y="192" class="placesub">bottega Bertoncello</text>
+        <circle cx="838" cy="88" r="5" fill="#7d2f17"/><text x="760" y="70" class="place">Milano</text>
+        <circle cx="850" cy="98" r="7" fill="#c47a2c" stroke="#7d2f17" stroke-width="2"/><text x="864" y="120" class="place">Cremona</text><text x="864" y="134" class="placesub">dal 1987</text>
+        <g id="plane"><path d="M-10,-4 L6,0 L-10,4 L-6,0Z M-4,-9 L2,0 L-4,9Z" fill="#2a1710"/></g>
+      </svg>
+    </div>
+    <div class="steps">
+      <div class="stp"><b>1954</b><h3>Trelew, Argentina</h3><p>Nasce in Patagonia. Comincia a costruire strumenti da autodidatta.</p></div>
+      <div class="stp"><b>3 anni</b><h3>Buenos Aires</h3><p>Nel laboratorio del liutaio Alessandro Bertoncello costruisce i primi violini e fa i primi restauri.</p></div>
+      <div class="stp"><b>Milano</b><h3>Civica Scuola di Liuteria</h3><p>Si diploma in costruzione e restauro degli strumenti a corde.</p></div>
+      <div class="stp"><b>1987</b><h3>Cremona</h3><p>Si trasferisce nella culla della liuteria e frequenta il corso di archetteria della Regione Lombardia.</p></div>
+      <div class="stp"><b>1990</b><h3>La prima bottega</h3><p>Apre il suo laboratorio e comincia a lavorare in proprio.</p></div>
+    </div>
+    <div class="portrait">
+      <img src="img/carlos-strad.jpg" alt="Carlos Roberts con un violino di Antonio Stradivari">
+      <div><q>Per perfezionare la tecnica di costruzione, si è trasferito nella culla dell’arte liutaia: Cremona.</q><small>Dalla sua biografia. A Buenos Aires aveva conosciuto il lavoro dei liutai italiani emigrati, come Luigi Rovati, Alcide Gavatelli, Dante Baldoni e Camillo Mandelli. Nella foto, con un violino di Antonio Stradivari.</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="anat" id="anatomia">
+  <div class="wrap">
+    <p class="kick">Da vicino</p>
+    <h2>Un Guarneri del Gesù, <em>pezzo per pezzo.</em></h2>
+    <p style="max-width:56ch;color:rgba(243,234,216,.75);margin-top:1rem">La copia del violino "Heifetz" di Guarneri del Gesù, 1740. Tocca i punti dorati per guardare i dettagli che il liutaio lavora a mano.</p>
+    <div class="an-grid">
+      <div class="an-violin">
+        <img src="img/h-front.jpg" alt="Copia del violino Guarneri del Gesù Heifetz 1740, di Carlos Roberts">
+        <button class="hot" data-k="0" style="left:50%;top:5%">1</button>
+        <button class="hot" data-k="1" style="left:30%;top:63%">2</button>
+        <button class="hot" data-k="2" style="left:74%;top:44%">3</button>
+        <button class="hot" data-k="3" style="left:50%;top:94%">4</button>
+      </div>
+      <div>
+        <div class="an-card">
+          <div class="pic"><img id="anImg" src="img/h-riccio.jpg" alt=""></div>
+          <div><span class="it" id="anIt">1 · il riccio</span><h3 id="anH">The scroll</h3><p id="anP"></p></div>
+        </div>
+        <div class="an-tabs" id="anTabs"><button>Riccio</button><button>Effe</button><button>Fondo</button><button>Tallone</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="family" id="strumenti">
+  <div class="wrap">
+    <p class="kick">Gli strumenti</p>
+    <h2>Tutta la famiglia <em>degli archi.</em></h2>
+    <div class="fam-tabs" id="famTabs"></div>
+    <div class="shelf" id="shelf"></div>
+    <p class="fam-note" id="famNote"></p>
+  </div>
+</section>
+
+<section class="heads" id="barocco">
+  <div class="wrap hd-grid">
+    <div>
+      <p class="kick">Strumenti barocchi</p>
+      <h2>Teste scolpite <em>a mano.</em></h2>
+      <p>Una parte del lavoro di Carlos Roberts è dedicata agli strumenti barocchi: viole da gamba e viole d'amore, con il cavigliere che finisce in una testa scolpita nel legno, come si faceva nel Seicento.</p>
+      <div class="car-nav"><button id="prev" aria-label="Precedente">←</button><button id="next" aria-label="Successiva">→</button></div>
+    </div>
+    <div class="carousel" id="car">
+      <div class="card3"><img src="img/gamba1.jpg" alt="Testa scolpita di una viola da gamba"></div>
+      <div class="card3"><img src="img/gamba2.jpg" alt="Testa scolpita di una viola da gamba, di lato"></div>
+      <div class="card3"><img src="img/gamba-tavola.jpg" alt="La tavola di una viola da gamba"></div>
+      <div class="card3"><img src="img/gamba3.jpg" alt="Il cavigliere di una viola da gamba"></div>
+      <div class="card3"><img src="img/gamba5.jpg" alt="Testa scolpita di una viola da gamba, di fronte"></div>
+      <div class="card3"><img src="img/gamba-fondo.jpg" alt="Il fondo di una viola da gamba"></div>
+    </div>
+  </div>
+</section>
+
+<section class="bottega" id="bottega">
+  <div class="wrap">
+    <div class="bt-grid">
+      <div class="citymap">
+        <svg viewBox="0 0 500 400" aria-label="Le botteghe di Carlos Roberts a Cremona">
+          <rect width="500" height="400" fill="#efe4cc"/>
+          <g stroke="#dccdb0" stroke-width="14" fill="none" stroke-linecap="round">
+            <path d="M0,120 L500,150"/><path d="M0,290 L500,250"/><path d="M120,0 L160,400"/><path d="M360,0 L330,400"/><path d="M60,40 L460,380"/>
+          </g>
+          <g stroke="#e6d9be" stroke-width="7" fill="none"><path d="M0,200 L500,205"/><path d="M240,0 L250,400"/><path d="M0,350 L500,330"/></g>
+          <rect x="262" y="178" width="58" height="40" fill="#d6c19a" rx="3"/>
+          <rect x="300" y="148" width="14" height="30" fill="#c9a87a"/>
+          <text x="262" y="236" style="font:600 13px 'Cormorant Garamond';fill:#5b1f10">Duomo · Torrazzo</text>
+          <text x="14" y="388" style="font:500 10px Jost;letter-spacing:.14em;fill:#8a7660">CENTRO STORICO DI CREMONA · SCHEMA</text>
+          <g class="pin" data-k="0" transform="translate(110,90)"><circle r="16" fill="#fff8ea" stroke="#7d2f17" stroke-width="2"/><text y="5" text-anchor="middle" style="font:600 14px 'Cormorant Garamond';fill:#7d2f17">90</text></g>
+          <g class="pin" data-k="1" transform="translate(395,300)"><circle r="16" fill="#fff8ea" stroke="#7d2f17" stroke-width="2"/><text y="5" text-anchor="middle" style="font:600 14px 'Cormorant Garamond';fill:#7d2f17">94</text></g>
+          <g class="pin" data-k="2" transform="translate(338,198)"><circle r="18" fill="#7d2f17" stroke="#c9a24e" stroke-width="3"/><text y="5" text-anchor="middle" style="font:600 14px 'Cormorant Garamond';fill:#f3ead8">99</text></g>
+          <circle id="halo" cx="338" cy="198" r="18" fill="none" stroke="#7d2f17" stroke-width="2"/>
+        </svg>
+      </div>
+      <div>
+        <p class="kick">La bottega</p>
+        <h2>Tre botteghe, <em>sempre più vicino al Duomo.</em></h2>
+        <div class="bt-list" id="btList">
+          <div class="bt-item"><b>1990</b><div><span>Via Bissolati 17</span><small>La prima bottega, appena arrivato in proprio.</small></div></div>
+          <div class="bt-item"><b>1994</b><div><span>Via Sicardo 12</span><small>Il secondo laboratorio.</small></div></div>
+          <div class="bt-item on"><b>1999</b><div><span>Piazza S. Antonio Maria Zaccaria 11</span><small>Da allora, nel cuore della città, affacciata sulla Piazza del Duomo.</small></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="photos2">
+      <figure><img src="img/piazza-zaccaria.jpg" alt="Piazza Sant'Antonio Maria Zaccaria vista dal Torrazzo di Cremona"><figcaption>Piazza S. Antonio Maria Zaccaria, vista dal Torrazzo</figcaption></figure>
+      <figure><img src="img/duomo-torrazzo.jpg" alt="Il Duomo di Cremona e il Torrazzo"><figcaption>Il Duomo e il Torrazzo, a due passi dalla bottega</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="work">
+  <div class="wrap">
+    <p class="kick" style="color:var(--gold)">Il lavoro</p>
+    <h2>Costruire, restaurare, <em>e fare l'arco.</em></h2>
+    <div class="wk-grid">
+      <div class="wk"><svg viewBox="0 0 46 46" aria-hidden="true"><path d="M23 4c-6 0-9 4-9 9 0 3 2 5 2 7s-3 3-3 8c0 8 4 14 10 14s10-6 10-14c0-5-3-6-3-8s2-4 2-7c0-5-3-9-9-9z" fill="none" stroke="#c9a24e" stroke-width="2"/><path d="M19 22c2 1 2 4 0 5M27 22c-2 1-2 4 0 5" stroke="#c9a24e" stroke-width="2" fill="none"/></svg><h3>Costruzione</h3><p>Modelli classici dei Maestri come Stradivari, Guarneri, Bergonzi e Montagnana, e copie fedeli di violini antichi. Ottimi risultati acustici, senza trascurare la bellezza delle linee.</p></div>
+      <div class="wk"><svg viewBox="0 0 46 46" aria-hidden="true"><circle cx="23" cy="23" r="16" fill="none" stroke="#c9a24e" stroke-width="2"/><path d="M15 23l6 6 11-12" fill="none" stroke="#c9a24e" stroke-width="2.4"/></svg><h3>Restauro</h3><p>Il restauro è una parte importante della sua passione: è diplomato in restauro degli strumenti a corde alla Civica Scuola di Liuteria di Milano.</p></div>
+      <div class="wk"><svg viewBox="0 0 46 46" aria-hidden="true"><path d="M5 38L41 8" stroke="#c9a24e" stroke-width="2.4"/><path d="M8 40L43 11" stroke="#c9a24e" stroke-width="1" opacity=".6"/><rect x="3" y="35" width="8" height="6" rx="1" fill="#c9a24e"/></svg><h3>Archi</h3><p>Dopo il corso di archetteria della Regione Lombardia, costruisce archi di tutti i tipi per accompagnare i propri strumenti.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contatti">
+  <div class="wrap">
+    <p class="kick">Contatti</p>
+    <h2>Venite a trovarci <em>in bottega.</em></h2>
+    <div class="letter">
+      <div class="sig">Carlos Roberts</div>
+      <address>Piazza S. Antonio Maria Zaccaria 11<br>26100 Cremona, Italia<br>Tel. 0372 410369 · Cell. 340 310 0906</address>
+      <div class="row"><a class="btn btn-dark" href="mailto:carlosroberts@libero.it">carlosroberts@libero.it</a><a class="btn btn-out" href="tel:+390372410369">Chiama la bottega</a></div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div><b>Carlos Roberts</b>Liutaio d'arte · Cremona<br>P.IVA 00972750194</div>
+    <div>Piazza S. Antonio Maria Zaccaria 11, 26100 Cremona<br><a href="mailto:carlosroberts@libero.it">carlosroberts@libero.it</a></div>
+    <p class="credits">Foto di Cremona: Zairon, CC BY-SA 4.0 (Piazza S. Antonio Maria Zaccaria; Duomo e Torrazzo), via Wikimedia Commons. Foto degli strumenti: Carlos Roberts. · Anteprima di MainStreet Revamp</p>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var top=document.getElementById('top');
+  addEventListener('scroll',function(){top.classList.toggle('solid',scrollY>40)},{passive:true});
+  if(window.Lenis&&!reduce){var l=new Lenis({lerp:.1});window.__lenis=l;(function raf(t){l.raf(t);requestAnimationFrame(raf)})(0);
+    document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var h=a.getAttribute('href');if(h.length>1){var t=document.querySelector(h);if(t){e.preventDefault();l.scrollTo(t,{offset:-70})}}})});
+    if(window.ScrollTrigger)l.on('scroll',ScrollTrigger.update)}
+
+  /* strings: pluck sound (Karplus-Strong) + vibration */
+  var ctx=null,F=[196,293.66,440,659.25],N=['Sol','Re','La','Mi'];
+  function pluck(f){try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();if(ctx.state==='suspended')ctx.resume();
+    var sr=ctx.sampleRate,P=Math.round(sr/f),len=Math.round(sr*2.2),b=ctx.createBuffer(1,len,sr),d=b.getChannelData(0),i;
+    for(i=0;i<P;i++)d[i]=(Math.random()*2-1)*.9;
+    for(i=P;i<len;i++)d[i]=.4985*(d[i-P]+d[i-P+1]);
+    var s=ctx.createBufferSource(),g=ctx.createGain(),lp=ctx.createBiquadFilter();lp.type='lowpass';lp.frequency.value=f*5;g.gain.value=.5;
+    s.buffer=b;s.connect(lp);lp.connect(g);g.connect(ctx.destination);s.start()}catch(e){}}
+  var S=[].slice.call(document.querySelectorAll('#strings .s'));
+  var base=S.map(function(p){return p.getAttribute('d')});
+  function vibrate(i,amp){var p=S[i],m=base[i].match(/M([\d.]+),([\d.]+) L([\d.]+),([\d.]+) L([\d.]+),([\d.]+)/),o={a:amp};
+    var x1=+m[1],y1=+m[2],x2=+m[3],y2=+m[4],cx=(x1+x2)/2,cy=(y1+y2)/2;
+    if(window.gsap){gsap.killTweensOf(o);gsap.to(o,{a:0,duration:1.6,ease:'power2.out',onUpdate:function(){var w=Math.sin(performance.now()/14)*o.a;p.setAttribute('d','M'+x1+','+y1+' Q'+(cx+w)+','+cy+' '+x2+','+y2+' L'+m[5]+','+m[6])},onComplete:function(){p.setAttribute('d',base[i])}})}
+    p.setAttribute('stroke','#f2c46a');setTimeout(function(){p.setAttribute('stroke',i==3?'#f3ead8':'#d9c7a3')},500)}
+  var vio=document.getElementById('violin');
+  function floatNote(i){var n=document.createElement('div');n.className='note';n.textContent=N[i];var r=vio.getBoundingClientRect(),sv=document.getElementById('vsvg').getBoundingClientRect();
+    n.style.left=(sv.left-r.left+sv.width*(.42+i*.06))+'px';n.style.top=(sv.height*.42)+'px';vio.appendChild(n);
+    if(window.gsap)gsap.fromTo(n,{y:0,opacity:1},{y:-120,x:(i-1.5)*30,opacity:0,duration:1.6,ease:'power1.out',onComplete:function(){n.remove()}});else setTimeout(function(){n.remove()},1000)}
+  document.querySelectorAll('#strings .str').forEach(function(h){var i=+h.dataset.i;
+    h.addEventListener('pointerdown',function(){pluck(F[i]);vibrate(i,5);floatNote(i);document.querySelector('.hint').style.opacity=0});
+    h.addEventListener('pointerenter',function(e){if(e.buttons){pluck(F[i]);vibrate(i,4)}})});
+
+  /* anatomy */
+  var A=[['img/h-riccio.jpg','1 · il riccio','La voluta','Il riccio è scolpito a mano da un unico blocco d’acero, con la voluta che gira tre volte attorno all’occhio. È la firma del liutaio: due ricci non sono mai uguali.'],
+         ['img/h-effe.jpg','2 · le effe','Le effe','I due fori a forma di “f” lasciano uscire il suono. In un Guarneri del Gesù sono lunghe, inclinate, quasi nervose: copiarle bene è una delle prove più difficili.'],
+         ['img/h-fondo.jpg','3 · il fondo','Il fondo','L’acero fiammato del fondo, con le sue marezzature, prende vita sotto la vernice. Qui si vede come il legno è stato scelto e accoppiato.'],
+         ['img/h-tallone.jpg','4 · il tallone','Il tallone','Il punto dove il manico incontra il corpo. Un dettaglio piccolo, dove si vede la pulizia del lavoro e la mano del liutaio.']];
+  var hots=document.querySelectorAll('.hot'),tabs=document.querySelectorAll('#anTabs button');
+  function an(k){var a=A[k];hots.forEach(function(h,j){h.classList.toggle('on',j==k)});tabs.forEach(function(t,j){t.classList.toggle('on',j==k)});
+    var img=document.getElementById('anImg');
+    var swap=function(){img.src=a[0];img.alt=a[2];document.getElementById('anIt').textContent=a[1];document.getElementById('anH').textContent=a[2];document.getElementById('anP').textContent=a[3]};
+    if(window.gsap&&!reduce){gsap.to('.an-card',{opacity:0,y:14,duration:.2,onComplete:function(){swap();gsap.to('.an-card',{opacity:1,y:0,duration:.4})}})}else swap()}
+  hots.forEach(function(h){h.onclick=function(){an(+h.dataset.k)}});tabs.forEach(function(t,j){t.onclick=function(){an(j)}});an(0);
+
+  /* family shelf */
+  var FAM={
+   'Violini':{items:[['img/h-front.jpg','Copia Guarneri del Gesù','“Heifetz” 1740'],['img/rosand-front.jpg','Copia Guarneri del Gesù','ex Kochanski / Rosand 1741'],['img/diable-front.jpg','Copia Guarneri del Gesù','“Violon du Diable” 1734'],['img/vieux-front.jpg','Copia Guarneri del Gesù','“Vieuxtemps” 1741'],['img/strad-front.jpg','Violino','mod. Antonio Stradivari'],['img/bergonzi-front.jpg','Violino','mod. Carlo Bergonzi'],['img/guarn-front.jpg','Violino','mod. Guarneri del Gesù'],['img/kochanski-fondo.jpg','Il fondo','copia ex Kochanski 1741']],note:'Le copie fedeli di violini antichi: <b>misure, bombature e vernice</b> studiate sull’originale.'},
+   'Viole':{items:[['img/viola-front.jpg','Viola','mod. Stradivari 1672 “Malher”'],['img/viola-riccio.jpg','Il riccio','viola mod. Stradivari 1672']],note:'Viole sui modelli di Antonio Stradivari, tra cui la viola “del quintetto”.'},
+   'Violoncelli':{items:[['img/cello-front.jpg','Violoncello','mod. Stradivari “De Munck” 1710'],['img/cello3-front.jpg','Violoncello','mod. Stradivari “Gore-Booth” 1710'],['img/cello2-front.jpg','Violoncello','mod. Stradivari “Ornati” 1717'],['img/cello-riccio.jpg','La chiocciola','mod. “Ornati” 1717']],note:'<b>Il violoncello è lo strumento che il Maestro predilige:</b> l’esperienza di anni gli permette di realizzare ottimi violoncelli.'},
+   'Contrabbasso':{items:[['img/basso-front.jpg','Contrabbasso','mod. Landolfi'],['img/basso-riccio.jpg','Il riccio','contrabbasso mod. Landolfi']],note:'Anche il più grande della famiglia nasce in bottega.'},
+   'Barocco':{items:[['img/gamba-tavola.jpg','Viola da gamba','la tavola'],['img/gamba1.jpg','Viola da gamba','testa scolpita'],['img/gamba-fondo.jpg','Viola da gamba','il fondo'],['img/decorazione.jpg','Decorazione','intarsio sulla tastiera']],note:'Viole da gamba e viole d’amore, costruite e restaurate come nel Seicento.'}};
+  var ft=document.getElementById('famTabs'),sh=document.getElementById('shelf');
+  Object.keys(FAM).forEach(function(k,i){var b=document.createElement('button');b.textContent=k;b.onclick=function(){fam(k)};ft.appendChild(b)});
+  function fam(k){[].forEach.call(ft.children,function(b){b.classList.toggle('on',b.textContent===k)});
+    sh.innerHTML=FAM[k].items.map(function(it){return '<div class="inst"><div class="ph"><img src="'+it[0]+'" alt="'+it[1]+', '+it[2]+'" loading="lazy"></div><div class="t"><b>'+it[1]+'</b><span>'+it[2]+'</span></div></div>'}).join('');
+    document.getElementById('famNote').innerHTML=FAM[k].note;
+    if(window.gsap&&!reduce)gsap.from('#shelf .inst',{y:50,opacity:0,rotation:function(i){return (i%2?3:-3)},stagger:.07,duration:.6,ease:'back.out(1.5)'})}
+  fam('Violini');
+
+  /* carved heads carousel */
+  var cards=[].slice.call(document.querySelectorAll('.card3')),cur=0;
+  function car(){var n=cards.length;cards.forEach(function(c,i){var o=((i-cur)%n+n)%n;if(o>n/2)o-=n;var a=Math.abs(o);
+    c.style.transform='translateX('+(o*64)+'%) translateZ('+(-a*160)+'px) rotateY('+(-o*24)+'deg)';c.style.zIndex=10-a;c.style.opacity=a>2?0:1-a*.22;c.style.filter='brightness('+(1-a*.25)+')';c.onclick=function(){cur=i;car()}})}
+  document.getElementById('prev').onclick=function(){cur=(cur-1+cards.length)%cards.length;car()};
+  document.getElementById('next').onclick=function(){cur=(cur+1)%cards.length;car()};car();
+  var auto=setInterval(function(){if(!document.hidden){cur=(cur+1)%cards.length;car()}},3800);
+  document.getElementById('car').addEventListener('pointerenter',function(){clearInterval(auto)});
+
+  /* workshops */
+  var items=document.querySelectorAll('.bt-item'),pins=document.querySelectorAll('.pin'),P=[[110,90],[395,300],[338,198]];
+  function bt(k){items.forEach(function(it,j){it.classList.toggle('on',j==k)});var h=document.getElementById('halo');h.setAttribute('cx',P[k][0]);h.setAttribute('cy',P[k][1]);
+    if(window.gsap&&!reduce)gsap.fromTo(h,{attr:{r:18},opacity:1},{attr:{r:40},opacity:0,duration:1.2,repeat:2})}
+  items.forEach(function(it,j){it.onclick=function(){bt(j)}});pins.forEach(function(p){p.onclick=function(){bt(+p.dataset.k)}});
+
+  if(!window.gsap||reduce)return;
+  gsap.registerPlugin(ScrollTrigger);
+  /* hero intro: violin draws itself, label year counts up */
+  var out=document.getElementById('outline'),L=out.getTotalLength();
+  gsap.set(out,{strokeDasharray:L,strokeDashoffset:L,fillOpacity:0});
+  var tl=gsap.timeline({delay:.15});
+  tl.to(out,{strokeDashoffset:0,duration:1.6,ease:'power2.inOut'})
+    .to(out,{fillOpacity:1,duration:.8},'-=.3')
+    .from('#body>*:not(#outline)',{opacity:0,duration:.6,stagger:.05},'-=.4')
+    .from('#neck',{y:-80,opacity:0,duration:.9,ease:'power3.out'},'-=.6')
+    .from('#strings .s',{scaleY:0,transformOrigin:'50% 0%',duration:.7,stagger:.08,ease:'power2.out'},'-=.3')
+    .add(function(){[0,1,2,3].forEach(function(i){setTimeout(function(){vibrate(i,4)},i*140)})})
+    .from('.hint',{opacity:0,y:10,duration:.5})
+    .from('.hero h1 .ln span',{yPercent:110,duration:.9,stagger:.12,ease:'power4.out'},.4)
+    .from('.hero .kick,.hero .lead,.cta>*',{y:24,opacity:0,duration:.6,stagger:.08},.9)
+    .from('#label',{y:60,rotation:-12,opacity:0,duration:.9,ease:'back.out(1.6)'},1.4)
+    .add(function(){var o={y:1990};gsap.to(o,{y:2026,duration:2.2,ease:'power2.out',onUpdate:function(){document.getElementById('year').textContent=Math.round(o.y)}})},1.9);
+  gsap.to('#vsvg',{rotation:-1.5,y:-8,duration:3.5,yoyo:true,repeat:-1,ease:'sine.inOut',transformOrigin:'50% 80%'});
+  /* drifting wood shavings */
+  var hero=document.querySelector('.hero');
+  for(var k=0;k<14;k++){(function(){var s=document.createElement('i');s.className='shaving';s.style.left=Math.random()*100+'%';s.style.top=(60+Math.random()*40)+'%';hero.appendChild(s);
+    gsap.to(s,{y:-(300+Math.random()*400),x:'+='+(Math.random()*120-60),rotation:Math.random()*720,opacity:0,duration:8+Math.random()*6,repeat:-1,delay:-Math.random()*10,ease:'none'})})()}
+  gsap.to('.violin',{yPercent:-8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  /* journey: route draws and plane flies */
+  var route=document.getElementById('route'),RL=route.getTotalLength(),plane=document.getElementById('plane'),po={t:0};
+  function placePlane(){var t=po.t*RL,p=route.getPointAtLength(t),q=route.getPointAtLength(Math.min(RL,t+2));plane.setAttribute('transform','translate('+p.x+','+p.y+') rotate('+(Math.atan2(q.y-p.y,q.x-p.x)*180/Math.PI)+')')}
+  placePlane();
+  gsap.to(po,{t:1,ease:'none',onUpdate:placePlane,scrollTrigger:{trigger:'.atlantic',start:'top 80%',end:'bottom 35%',scrub:.6}});
+  gsap.from('.stp',{y:40,opacity:0,stagger:.12,duration:.6,scrollTrigger:{trigger:'.steps',start:'top 85%'}});
+  gsap.from('.portrait',{x:-80,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'.portrait',start:'top 88%'}});
+  /* anatomy */
+  gsap.from('.an-violin',{rotation:-8,y:80,opacity:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:'.an-grid',start:'top 75%'}});
+  gsap.from('.hot',{scale:0,stagger:.12,duration:.5,delay:.5,ease:'back.out(3)',scrollTrigger:{trigger:'.an-grid',start:'top 75%'}});
+  ScrollTrigger.create({trigger:'#strumenti',start:'top 70%',once:true,onEnter:function(){gsap.from('#shelf .inst',{y:60,opacity:0,stagger:.07,duration:.6,ease:'back.out(1.5)'})}});
+  gsap.from('.card3',{opacity:0,scale:.6,stagger:.1,duration:.8,scrollTrigger:{trigger:'#car',start:'top 80%'}});
+  gsap.from('.bt-item',{x:60,opacity:0,stagger:.15,duration:.6,scrollTrigger:{trigger:'#btList',start:'top 85%'}});
+  gsap.from('.pin',{opacity:0,stagger:.25,duration:.6,scrollTrigger:{trigger:'.citymap',start:'top 75%'},onComplete:function(){bt(2)}});
+  gsap.from('.photos2 figure',{y:80,opacity:0,stagger:.15,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'.photos2',start:'top 88%'}});
+  gsap.from('.wk',{y:60,opacity:0,stagger:.15,duration:.7,scrollTrigger:{trigger:'.wk-grid',start:'top 85%'}});
+  gsap.from('.letter',{y:60,rotation:2,opacity:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:'.letter',start:'top 88%'}});
+})();
+</script>
+</body>
+</html>
