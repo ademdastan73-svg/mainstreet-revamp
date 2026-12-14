@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drechslerei Stephani · Olbernhau im Erzgebirge · seit 1981</title>
+<meta name="description" content="Familienbetrieb in zweiter Generation: Drechslermeister Heiner Stephani dreht in Olbernhau Räuchermänner, Schwebeengel und die limitierte Serie der Berg- und Hüttenleute. Schauwerkstatt mit Linksdrehbank, Drechselkurse, Ferienwohnung.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;0,800;1,500&family=Alegreya+Sans:wght@400;500;700;800&family=UnifrakturMaguntia&display=swap" rel="stylesheet">
+<style>
+:root{--holz:#ecd6a8;--holz2:#c9975a;--holz3:#8a5a2b;--tanne:#1d3a2c;--tanne2:#28503d;--nacht:#121815;--rot:#b3261e;--papier:#f5eddd;--papier2:#ebdfc6;--gold:#d9a738;--ink:#231c14}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--nacht)}
+body{font-family:"Alegreya Sans",system-ui,sans-serif;color:var(--ink);background:var(--papier);line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Alegreya",Georgia,serif;line-height:1.05;letter-spacing:-.01em}
+.frak{font-family:"UnifrakturMaguntia",serif;font-weight:400;letter-spacing:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.kick{font-weight:800;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rot)}
+section{position:relative}
+
+/* ---------- HERO ---------- */
+.hero{min-height:100svh;background:radial-gradient(120% 80% at 50% 105%,#3a2a18 0%,#1a1f19 45%,var(--nacht) 100%);color:var(--papier);display:flex;flex-direction:column;overflow:hidden}
+.hero nav{display:flex;justify-content:space-between;align-items:center;padding:22px 34px;font-weight:700;font-size:.92rem;position:relative;z-index:3}
+.hero nav .logo{font-family:"Alegreya",serif;font-size:1.25rem;font-weight:800;text-decoration:none}
+.hero nav .logo i{font-style:normal;color:var(--gold)}
+.hero nav ul{display:flex;gap:26px;list-style:none}
+.hero nav ul a{text-decoration:none;opacity:.8}
+.hero nav ul a:hover{opacity:1;color:var(--gold)}
+.hero .copy{position:relative;z-index:3;text-align:center;padding:5vh 24px 0}
+.hero .gluck{font-size:clamp(1.9rem,3.6vw,3rem);color:var(--gold);display:block;margin-bottom:.15em}
+.hero h1{font-size:clamp(2.8rem,7.4vw,6.6rem);font-weight:800}
+.hero .sub{max-width:640px;margin:1.1rem auto 0;font-size:clamp(1.02rem,1.5vw,1.22rem);opacity:.85}
+.hero .ctas{display:flex;gap:12px;justify-content:center;margin-top:1.6rem;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.5em;font-weight:800;font-size:.98rem;padding:.85em 1.4em;border-radius:999px;text-decoration:none;border:2px solid currentColor;cursor:pointer;background:none;color:inherit;font-family:inherit}
+.btn.f{background:var(--gold);border-color:var(--gold);color:var(--nacht)}
+.btn:hover{filter:brightness(1.08)}
+.stage{position:relative;flex:1;min-height:330px;z-index:2}
+#hero-c{position:absolute;inset:0;width:100%;height:100%}
+.onlathe{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:.95rem;background:rgba(18,24,21,.7);border:1px solid rgba(236,214,168,.25);padding:.45em 1.1em;border-radius:999px;white-space:nowrap;z-index:3}
+.onlathe b{color:var(--gold);font-family:"Alegreya",serif;font-size:1.08rem}
+.onlathe span{opacity:.6;margin-left:.5em}
+
+/* ---------- GENERATIONEN ---------- */
+.gen{padding:120px 0 110px;background:var(--papier)}
+.gen .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.gen h2{font-size:clamp(2.3rem,4.6vw,3.9rem);margin:.4em 0 .5em}
+.gen p{font-size:1.14rem;max-width:520px;margin-bottom:1em}
+.years{display:flex;gap:0;margin-top:2rem;border-top:2px solid var(--ink)}
+.years div{flex:1;padding:14px 16px 0 0}
+.years b{font-family:"Alegreya",serif;font-size:2.6rem;display:block;line-height:1;color:var(--rot)}
+.years span{font-size:.95rem;font-weight:500}
+.photos{position:relative;height:540px}
+.photos figure{position:absolute;background:#fff;padding:10px 10px 38px;box-shadow:0 18px 40px rgba(35,28,20,.22);border-radius:2px}
+.photos figure img{width:100%;height:100%;object-fit:cover}
+.photos figcaption{position:absolute;left:12px;right:12px;bottom:9px;font-family:"Alegreya",serif;font-style:italic;font-size:.95rem;color:#555}
+.photos .p1{width:58%;height:66%;left:0;top:4%;rotate:-3deg}
+.photos .p2{width:36%;height:56%;right:2%;top:0;rotate:4deg}
+.photos .p3{width:44%;height:42%;right:8%;bottom:0;rotate:-2deg}
+.photos .p1 img{height:calc(100% - 0px)}
+
+/* ---------- SELBER DRECHSELN ---------- */
+.dreh{background:var(--tanne);color:var(--papier);padding:110px 0 120px;overflow:hidden}
+.dreh .head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:34px}
+.dreh h2{font-size:clamp(2.2rem,4.4vw,3.7rem);margin-top:.35em}
+.dreh .kick{color:var(--gold)}
+.dreh p{font-size:1.1rem;opacity:.88}
+.bench{position:relative;background:linear-gradient(#21443a,#183327);border-radius:22px;border:1px solid rgba(236,214,168,.14);overflow:hidden}
+#dreh-c{display:block;width:100%;height:340px;touch-action:none;cursor:crosshair}
+.bench .hint{position:absolute;left:22px;top:18px;font-weight:700;font-size:.95rem;opacity:.85;pointer-events:none}
+.bench .tools{position:absolute;right:16px;top:14px;display:flex;gap:8px}
+.bench .tools button{font:800 .88rem "Alegreya Sans",sans-serif;padding:.55em 1em;border-radius:999px;border:1.5px solid rgba(236,214,168,.5);background:rgba(18,24,21,.55);color:var(--papier);cursor:pointer}
+.bench .tools button.on{background:var(--rot);border-color:var(--rot)}
+.bench .count{position:absolute;left:22px;bottom:16px;font-size:.9rem;opacity:.7;pointer-events:none}
+.links{display:grid;grid-template-columns:300px 1fr;gap:44px;margin-top:64px;align-items:center}
+.links img{border-radius:14px;width:100%;height:330px;object-fit:cover;object-position:50% 30%}
+.links h3{font-size:2rem;margin-bottom:.5em}
+.links p{max-width:640px;margin-bottom:.9em}
+.links .facts{display:flex;gap:28px;margin-top:1.3rem;flex-wrap:wrap}
+.links .facts div{border-left:3px solid var(--gold);padding-left:12px}
+.links .facts b{display:block;font-family:"Alegreya",serif;font-size:1.35rem}
+
+/* ---------- REGAL ---------- */
+.regal{background:var(--papier2);padding:120px 0 120px}
+.regal .head{max-width:760px;margin-bottom:46px}
+.regal h2{font-size:clamp(2.3rem,4.6vw,3.9rem);margin:.4em 0 .4em}
+.regal p{font-size:1.12rem}
+.cabinet{background:linear-gradient(90deg,#6b4423,#8a5a2b 8%,#7a4e26 92%,#5c3a1d);padding:22px 22px 6px;border-radius:12px;box-shadow:0 30px 60px rgba(35,28,20,.28),inset 0 0 0 6px #5a381c}
+.shelf{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;align-items:end;background:linear-gradient(#f4ead6,#e8dbc0);padding:16px 12px 0;margin-bottom:16px;border-radius:4px;position:relative}
+.shelf:after{content:"";position:absolute;left:-10px;right:-10px;bottom:-14px;height:16px;background:linear-gradient(#b07a43,#7d5128);border-radius:2px;box-shadow:0 6px 10px rgba(0,0,0,.25)}
+.fig{position:relative;cursor:pointer;display:flex;flex-direction:column;align-items:center;padding-bottom:8px;background:none;border:0;font:inherit;color:inherit}
+.fig img{height:150px;width:auto;object-fit:contain;mix-blend-mode:multiply;transform-origin:50% 100%;transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.fig:hover img,.fig:focus-visible img{transform:translateY(-8px) scale(1.06)}
+.fig .yr{font-family:"Alegreya",serif;font-weight:800;font-size:.95rem;margin-top:4px;color:var(--holz3)}
+.fig.mystery .sil{height:150px;width:56px;display:flex;align-items:center;justify-content:center;font:800 2.6rem "Alegreya",serif;color:var(--holz2);border:2px dashed var(--holz2);border-radius:30px 30px 8px 8px}
+.figbox{position:fixed;inset:0;z-index:50;background:rgba(18,24,21,.75);display:none;align-items:center;justify-content:center;padding:20px}
+.figbox.open{display:flex}
+.figbox .card{background:var(--papier);border-radius:18px;max-width:640px;width:100%;display:grid;grid-template-columns:1fr 1.1fr;gap:24px;padding:26px;position:relative}
+.figbox .card img{max-height:420px;margin:auto;mix-blend-mode:multiply}
+.figbox .nr{font-weight:800;color:var(--rot);letter-spacing:.14em;font-size:.8rem;text-transform:uppercase}
+.figbox h3{font-size:2rem;margin:.3em 0 .4em}
+.figbox .x{position:absolute;right:14px;top:10px;font-size:1.8rem;background:none;border:0;cursor:pointer;color:var(--ink)}
+.order{margin-top:34px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;font-size:1.05rem}
+.order b{font-family:"Alegreya",serif;font-size:1.25rem}
+
+/* ---------- COMIC ---------- */
+.comic{background:#fffaf0;padding:110px 0}
+.comic h2{font-size:clamp(2.1rem,4vw,3.4rem);margin:.4em 0 1.1em;max-width:760px}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.panel{background:#fff;border:3px solid var(--ink);border-radius:6px;overflow:hidden;box-shadow:6px 6px 0 var(--ink)}
+.panel img{width:100%;aspect-ratio:4/2.75;object-fit:cover;object-position:50% 0}
+.panel p{font-family:"Alegreya",serif;font-style:italic;font-size:1.2rem;padding:12px 16px;border-top:3px solid var(--ink)}
+.comic .note{margin-top:30px;font-size:1.05rem;max-width:700px}
+
+/* ---------- MUSIK ---------- */
+.musik{background:var(--nacht);color:var(--papier);padding:120px 0;overflow:hidden}
+.musik .grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.musik h2{font-size:clamp(2.3rem,4.6vw,3.9rem);margin:.4em 0 .5em}
+.musik .kick{color:var(--gold)}
+.musik p{font-size:1.1rem;opacity:.88;margin-bottom:1em;max-width:520px}
+.vinyl{position:relative;height:520px}
+.vinyl .disc{position:absolute;width:400px;height:400px;border-radius:50%;right:0;top:40px;background:repeating-radial-gradient(circle,#161616 0 2px,#222 2px 4px);box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.vinyl .disc:after{content:"";position:absolute;inset:36%;border-radius:50%;background:var(--rot) url(img/hauskapelle.jpg) center/cover;box-shadow:0 0 0 6px var(--gold)}
+.vinyl .cover{position:absolute;left:0;top:0;width:360px;height:325px;object-fit:cover;box-shadow:0 20px 50px rgba(0,0,0,.55);border-radius:4px}
+.vinyl .band{position:absolute;left:40px;bottom:0;width:250px;height:230px;object-fit:cover;object-position:50% 20%;border:8px solid var(--papier);rotate:-4deg;box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.dates{margin-top:1.5rem;border-top:1px solid rgba(236,214,168,.25)}
+.dates div{display:grid;grid-template-columns:120px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid rgba(236,214,168,.25)}
+.dates b{color:var(--gold);font-family:"Alegreya",serif;font-size:1.1rem}
+
+/* ---------- KURSE & WOHNUNG ---------- */
+.bleiben{background:var(--papier);padding:120px 0}
+.bleiben h2{font-size:clamp(2.2rem,4.4vw,3.7rem);margin:.4em 0 1em;max-width:800px}
+.two{display:grid;grid-template-columns:1.15fr 1fr;gap:28px}
+.box{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(35,28,20,.1);display:flex;flex-direction:column}
+.box img{width:100%;height:280px;object-fit:cover}
+.box .in{padding:26px 28px 30px}
+.box h3{font-size:1.8rem;margin-bottom:.4em}
+.prices{margin:14px 0 6px}
+.prices div{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed #d8c9aa;font-size:1.03rem}
+.prices b{font-family:"Alegreya",serif;white-space:nowrap}
+.small{font-size:.92rem;opacity:.75;margin-top:10px}
+
+/* ---------- OLBERNHAU ---------- */
+.ort{position:relative;min-height:88vh;color:#fff;display:flex;align-items:flex-end;overflow:hidden}
+.ort .bg{position:absolute;inset:-8% 0;background:url(img/olbernhau.jpg) center/cover}
+.ort:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,24,21,.15),rgba(18,24,21,.85));z-index:1}
+.ort .wrap{position:relative;z-index:2;padding-bottom:90px;display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:end;width:100%}
+.ort h2{font-size:clamp(2.6rem,6vw,5rem)}
+.ort .frak{color:var(--gold);font-size:1.6rem;display:block;margin-bottom:.2em}
+.ort p{font-size:1.12rem;opacity:.92;margin-top:1rem;max-width:560px}
+.ort .saiger{border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.5);border:6px solid rgba(255,255,255,.9)}
+.ort .saiger+small{display:block;margin-top:8px;font-size:.85rem;opacity:.8}
+
+/* ---------- BESUCH ---------- */
+.besuch{background:var(--tanne);color:var(--papier);padding:110px 0}
+.besuch .grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:stretch}
+.besuch h2{font-size:clamp(2.3rem,4.6vw,3.9rem);margin:.4em 0 .6em}
+.besuch .kick{color:var(--gold)}
+.besuch .row{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid rgba(236,214,168,.2);font-size:1.1rem}
+.besuch .row span{width:110px;flex:none;opacity:.65;font-weight:700;font-size:.95rem;padding-top:2px}
+.status{display:inline-flex;align-items:center;gap:.5em;font-weight:800;margin-bottom:1.2rem;background:rgba(0,0,0,.2);padding:.45em 1em;border-radius:999px}
+.status i{width:10px;height:10px;border-radius:50%;background:#999}
+.status.open i{background:#5bd37a;box-shadow:0 0 0 4px rgba(91,211,122,.25)}
+.laden{position:relative;border-radius:20px;overflow:hidden;min-height:440px;width:100%;max-width:360px;justify-self:end;background:url(img/laden-winter.jpg) center/cover}
+.laden:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(0,0,0,.6))}
+.laden p{position:absolute;left:24px;bottom:20px;right:24px;z-index:2;font-family:"Alegreya",serif;font-size:1.3rem;font-style:italic}
+footer{background:var(--nacht);color:rgba(245,237,221,.65);padding:40px 0 50px;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer b{color:var(--papier)}
+
+.rv{opacity:0}
+@media (max-width:900px){
+  .hero nav ul{display:none}
+  .hero nav{padding:18px 20px}
+  .stage{min-height:290px}
+  .gen .grid,.dreh .head,.musik .grid,.two,.besuch .grid,.ort .wrap,.links{grid-template-columns:1fr;gap:36px}
+  .photos{height:420px}
+  .shelf{grid-template-columns:repeat(5,1fr)}
+  .fig img{height:118px}
+  .fig.mystery .sil{height:118px}
+  .strip{grid-template-columns:1fr}
+  .vinyl{height:420px}
+  .vinyl .disc{width:290px;height:290px;top:30px}
+  .vinyl .cover{width:240px;height:216px}
+  .vinyl .band{width:190px;height:170px;left:10px}
+  .figbox .card{grid-template-columns:1fr;max-height:90vh;overflow:auto}
+  .figbox .card img{max-height:260px}
+  .links img{height:260px}
+  #dreh-c{height:300px}
+  .bench .tools{top:auto;bottom:12px;right:12px}
+  .bench .count{bottom:auto;top:44px}
+  .wrap{padding:0 20px}
+  .gen,.dreh,.regal,.comic,.musik,.bleiben,.besuch{padding:80px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero" id="top">
+  <nav>
+    <a class="logo" href="#top">Drechslerei <i>Stephani</i></a>
+    <ul>
+      <li><a href="#familie">Familie</a></li>
+      <li><a href="#drechseln">Werkstatt</a></li>
+      <li><a href="#serie">Sammlerserie</a></li>
+      <li><a href="#musik">Musik</a></li>
+      <li><a href="#kurse">Kurse</a></li>
+      <li><a href="#besuch">Besuch</a></li>
+    </ul>
+  </nav>
+  <div class="copy">
+    <span class="gluck frak">Glück auf!</span>
+    <h1>Drechslerei Stephani</h1>
+    <p class="sub">Seit 1981 wird hier in Olbernhau, mitten im Erzgebirge, Holz zum Leben erweckt – heute in zweiter Generation von Drechslermeister Heiner Stephani.</p>
+    <div class="ctas">
+      <a class="btn f" href="#besuch">Werkstatt besuchen</a>
+      <a class="btn" href="#drechseln">Selbst drechseln ↓</a>
+    </div>
+  </div>
+  <div class="stage">
+    <canvas id="hero-c" aria-label="Animierte Drechselbank: ein Holzrohling wird zu einer Figur gedreht"></canvas>
+    <div class="onlathe">Jetzt auf der Drehbank: <b id="piece">Leuchter</b><span id="pnum">1 / 4</span></div>
+  </div>
+</header>
+
+<section class="gen" id="familie">
+  <div class="wrap grid">
+    <div class="rv">
+      <div class="kick">Familienbetrieb seit 1981</div>
+      <h2>Vom Vater zum Sohn – und jedes Stück von Hand.</h2>
+      <p>Gegründet hat die Drechslerei 1981 der Holzspielzeugmachermeister <b>Peter Stephani</b>. Seit 1992 führt sein Sohn <b>Heiner Stephani</b> sie weiter – mit Leidenschaft fürs Handwerk und einer großen Portion Humor.</p>
+      <p>Vom Räuchermann bis zur speziellen Auftragsarbeit: Die Ursprünglichkeit der Materialien, die Liebe zum Detail und die jahrelange Erfahrung stecken in jedem Stück, das hier entsteht.</p>
+      <div class="years">
+        <div><b>1981</b><span>Peter Stephani gründet die Werkstatt</span></div>
+        <div><b>1992</b><span>Heiner übernimmt in 2. Generation</span></div>
+        <div><b id="yrs">45</b><span>Jahre Drechslerei in Olbernhau</span></div>
+      </div>
+    </div>
+    <div class="photos rv">
+      <figure class="p1"><img src="img/heiner-ingrid.jpg" alt="Heiner Stephani mit Gitarre und Ingrid in der Werkstatt" style="height:100%"><figcaption>Heiner &amp; Ingrid im Drehwerk</figcaption></figure>
+      <figure class="p2"><img src="img/heiner-arbeit.jpg" alt="Heiner Stephani beim Drechseln" style="height:100%"><figcaption>„Schon als Kind hat mich Holz begeistert.“</figcaption></figure>
+      <figure class="p3"><img src="img/engel-wand.jpg" alt="Gedrechselter Schwebeengel mit Kerzen" style="height:100%"><figcaption>Schwebeengel aus der Werkstatt</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="dreh" id="drechseln">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <div class="kick">Schauwerkstatt</div>
+        <h2>Probieren Sie es selbst: Setzen Sie den Meißel an.</h2>
+      </div>
+      <p>Halten Sie die Maus gedrückt (oder den Finger) und fahren Sie über das Holz. Je näher Sie der Mitte kommen, desto tiefer schneidet der Meißel. Bei Heiner geht das natürlich schneller – und gerader.</p>
+    </div>
+    <div class="bench rv">
+      <canvas id="dreh-c" aria-label="Interaktive Drechselbank"></canvas>
+      <div class="hint" id="hint">↓ Hier drücken und ziehen</div>
+      <div class="count" id="count">0 Späne</div>
+      <div class="tools">
+        <button id="paint">Bemalen</button>
+        <button id="reset">Neuer Rohling</button>
+      </div>
+    </div>
+    <div class="links rv">
+      <img src="img/kurs.jpg" alt="Drechseln in der Werkstatt Stephani">
+      <div>
+        <h3>Die Linksdrehbank – in der Region so gut wie einmalig</h3>
+        <p>Das besondere Schmuckstück der Werkstatt ist die eigene Linksdrehbank. An ihr arbeitet der Drechsler im Sitzen. Im Arbeitsalltag wird sie heute kaum noch verwendet – aber Heiner nimmt sich gern die Zeit, Besuchern ihre Funktionsweise in einer praktischen Vorführung zu zeigen.</p>
+        <p>Sie sind herzlich eingeladen, Werkstattluft zu schnuppern und dem Chef persönlich über die Schulter zu schauen.</p>
+        <div class="facts">
+          <div><b>Räuchermänner</b>Bergmänner &amp; Hüttenleute</div>
+          <div><b>Schwebeengel</b>&amp; Baumbehang</div>
+          <div><b>Auftragsarbeiten</b>nach Ihren Wünschen</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="regal" id="serie">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="kick">Sammlerserie · Sächsische Berg- und Hüttenleute</div>
+      <h2>Jedes Jahr ein neuer Räuchermann. Seit 1995.</h2>
+      <p>Heiner Stephani entwickelt jedes Jahr eine neue, originalgetreue Figur aus der Bergbautradition des Erzgebirges – in limitierter Auflage. Vom Freiberger Hüttenältesten bis zum Bergsänger mit Cister. Tippen Sie auf eine Figur.</p>
+    </div>
+    <div class="cabinet rv" id="cabinet"></div>
+    <div class="order rv"><b>Bestellen?</b> Der Onlineshop ist geschlossen – Bestellungen gern telefonisch unter <a href="tel:+493736020284"><b>037360 20 284</b></a> oder per Mail an <a href="mailto:info@drechslerei-stephani.de">info@drechslerei-stephani.de</a>.</div>
+  </div>
+  <div class="figbox" id="figbox" role="dialog" aria-modal="true">
+    <div class="card">
+      <button class="x" id="figx" aria-label="Schließen">×</button>
+      <img id="fbimg" alt="">
+      <div>
+        <div class="nr" id="fbnr"></div>
+        <h3 id="fbname"></h3>
+        <p id="fbtext"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="comic">
+  <div class="wrap">
+    <div class="kick rv">Der Heiner-Comic</div>
+    <h2 class="rv">Morgens halb 6 in Olbernhau …</h2>
+    <div class="strip">
+      <figure class="panel rv"><img src="img/comic-1.jpg" alt="Comic: Heiner schläft noch"><p>Morgens halb 6 in Olbernhau …</p></figure>
+      <figure class="panel rv"><img src="img/comic-2.jpg" alt="Comic: Heiner bei der Morgentoilette"><p>… nach der Morgentoilette …</p></figure>
+      <figure class="panel rv"><img src="img/comic-3.jpg" alt="Comic: Heiner füttert die Gänse"><p>… füttere ich meine Gänse.</p></figure>
+    </div>
+    <p class="note rv">Und abends? „Ich schau mir noch die Bestellungen für den nächsten Tag an … bevor ich den Abend bei Musik und Bier ausklingen lassen kann.“</p>
+  </div>
+</section>
+
+<section class="musik" id="musik">
+  <div class="wrap grid">
+    <div class="vinyl rv">
+      <div class="disc" id="disc"></div>
+      <img class="cover" src="img/heiner-blues.jpg" alt="CD-Cover: Heiner Stephani – Blues meine Lieder">
+      <img class="band" src="img/hauskapelle.jpg" alt="Die Hauskapelle mit Akkordeon und Gitarre">
+    </div>
+    <div class="rv">
+      <div class="kick">Wenn der Meißel ruht</div>
+      <h2>Der Drechsler spielt auch Gitarre.</h2>
+      <p>Mit der <b>Hauskapelle</b> singt Heiner erzgebirgische Lieder auf Bühnen der ganzen Region – 2026 mit dem Programm „Der alte Musikant – 150 Jahre Anton Günther“.</p>
+      <p>Solo gibt es ihn auf CD: <b>„Blues meine Lieder“</b>. Und wer mag, holt ihn sich zum Wohnzimmerkonzert nach Hause – schon ab zwei Zuhörern.</p>
+      <div class="dates">
+        <div><b>18.–20.12.</b><span>Weihnachtsveranstaltung · Theater Variabel, Markt 5, Olbernhau · Karten 037360 75797</span></div>
+        <div><b>Jederzeit</b><span>CD „Blues meine Lieder“ im Laden in der Grünthaler Straße</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bleiben" id="kurse">
+  <div class="wrap">
+    <div class="kick rv">Lernen &amp; Bleiben</div>
+    <h2 class="rv">Drechseln lernen beim Meister – und gleich nebenan übernachten.</h2>
+    <div class="two">
+      <article class="box rv">
+        <img src="img/kurs.jpg" alt="Kursteilnehmerin an der Drechselbank" style="object-position:50% 40%">
+        <div class="in">
+          <h3>Drechselkurse</h3>
+          <p>Von Januar bis September, individuell nach Ihren Wünschen: vom Schnuppertag bis zur Vorbereitung auf die Meisterprüfung. 9 bis 16 Uhr, 2 bis 4 Teilnehmer. Ihre Stücke nehmen Sie mit nach Hause.</p>
+          <div class="prices">
+            <div><span>Schnupperkurs, 1 Tag inkl. Material</span><b>125 €</b></div>
+            <div><span>3-Tage-Kurs Anfänger inkl. Material</span><b>360 €</b></div>
+            <div><span>3-Tage-Kurs Fortgeschritten, plus Material</span><b>350 €</b></div>
+            <div><span>Klöppelkurs, pro Tag / 3 Tage</span><b>82 € / 240 €</b></div>
+          </div>
+          <p class="small">Preise 2026. Mindestalter 18 Jahre, festes Schuhwerk. Geschenk-Gutscheine möglich.</p>
+        </div>
+      </article>
+      <article class="box rv">
+        <img src="img/ferienwohnung.jpg" alt="Ferienwohnung im Drehwerk">
+        <div class="in">
+          <h3>Bei Ingrid &amp; Heiner im Drehwerk</h3>
+          <p>Klein und gemütlich wie eine moderne Erzgebirgsstube: 40 m² Ferienwohnung direkt neben der Werkstatt, mit Küche, Dusche/WC, WLAN, Fußbodenheizung und Stellplatz am Haus.</p>
+          <div class="prices">
+            <div><span>2 Betten + 2 Aufbettungen</span><b>bis 4 Gäste</b></div>
+            <div><span>Pro Nacht, bis 2 Personen</span><b>ab 50 €</b></div>
+          </div>
+          <p class="small">Zzgl. Gästetaxe Olbernhau 2,50 € p. P./Nacht. Ideal zusammen mit einem Kurs.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="ort">
+  <div class="bg" id="ortbg"></div>
+  <div class="wrap">
+    <div class="rv">
+      <span class="frak">Olbernhau</span>
+      <h2>Die Stadt der sieben Täler.</h2>
+      <p>Umgeben von Buchen- und Fichtenwäldern zieht sich das Städtchen rund 15 km entlang der Flöha – erstmals erwähnt 1434. Die erzgebirgischen Traditionen werden hier das ganze Jahr gelebt, nicht nur im Advent.</p>
+    </div>
+    <div class="rv">
+      <img class="saiger" src="img/saigerhuette.jpg" alt="Saigerhütte Olbernhau-Grünthal">
+      <small>Die Saigerhütte Grünthal – Vorbild für so manche Figur der Serie.</small>
+    </div>
+  </div>
+</section>
+
+<section class="besuch" id="besuch">
+  <div class="wrap grid">
+    <div class="rv">
+      <div class="kick">Laden &amp; Galerie</div>
+      <h2>Kommen Sie vorbei.</h2>
+      <div class="status" id="status"><i></i><span>…</span></div>
+      <div class="row"><span>Adresse</span><a href="https://www.google.com/maps/search/?api=1&query=Gr%C3%BCnthaler+Stra%C3%9Fe+154a+09526+Olbernhau" target="_blank" rel="noopener">Grünthaler Straße 154a<br>09526 Olbernhau</a></div>
+      <div class="row"><span>Geöffnet</span><div>Montag bis Freitag, 10 – 17 Uhr<br><small style="opacity:.75">Sicherheitshalber vorher anrufen. Außerhalb nach Vereinbarung.</small></div></div>
+      <div class="row"><span>Telefon</span><a href="tel:+493736020284">(0 37 360) 20 284</a></div>
+      <div class="row"><span>E-Mail</span><a href="mailto:info@drechslerei-stephani.de">info@drechslerei-stephani.de</a></div>
+      <div style="margin-top:28px;display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn f" href="tel:+493736020284">Jetzt anrufen</a>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Gr%C3%BCnthaler+Stra%C3%9Fe+154a+09526+Olbernhau" target="_blank" rel="noopener">Route planen</a>
+      </div>
+    </div>
+    <div class="laden rv"><p>„Wir haben immer ein offenes Ohr für Sie.“</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>Drechslerei Stephani</b> · Inh. Heiner Stephani · Grünthaler Straße 154a · 09526 Olbernhau · Handwerkskammer Chemnitz</div>
+    <div>Fotos: Drechslerei Stephani · Olbernhau: Aagnverglaser, Saigerhütte: Falk2 (Wikimedia Commons, CC BY-SA 4.0)</div>
+  </div>
+</footer>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script>
+gsap.registerPlugin(ScrollTrigger);
+const lenis=new Lenis({lerp:.11});window.__lenis=lenis;
+lenis.on('scroll',ScrollTrigger.update);
+gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();lenis.scrollTo(t,{offset:0})}}));
+
+/* ================= LATHE ENGINE ================= */
+const N=140;
+function sample(pts){const r=new Float32Array(N);for(let i=0;i<N;i++){const t=i/(N-1);let k=0;while(k<pts.length-2&&pts[k+1][0]<t)k++;const [a,ra]=pts[k],[b,rb]=pts[k+1];const u=b===a?0:Math.min(1,Math.max(0,(t-a)/(b-a)));r[i]=ra+(rb-ra)*u}
+  for(let p=0;p<3;p++){const c=r.slice();for(let i=1;i<N-1;i++)r[i]=(c[i-1]+c[i]*2+c[i+1])/4}return r}
+const PROF={
+ 'Leuchter':[[0,.88],[.07,.88],[.08,.5],[.12,.48],[.14,.62],[.17,.6],[.19,.42],[.34,.27],[.38,.38],[.41,.38],[.44,.26],[.6,.3],[.64,.44],[.67,.44],[.7,.3],[.77,.32],[.79,.72],[.97,.66],[1,.58]],
+ 'Bergmann':[[0,.86],[.08,.86],[.09,.34],[.3,.38],[.33,.6],[.5,.72],[.66,.62],[.68,.3],[.71,.3],[.73,.5],[.8,.54],[.85,.46],[.86,.64],[.885,.64],[.89,.44],[1,.42]],
+ 'Kreisel':[[0,.1],[.12,.12],[.13,.24],[.16,.24],[.17,.14],[.32,.16],[.44,.82],[.52,.88],[.56,.86],[.6,.62],[.86,.14],[.94,.07],[1,.05]],
+ 'Engel':[[0,.34],[.05,.78],[.14,.84],[.42,.6],[.56,.42],[.6,.3],[.62,.44],[.66,.52],[.71,.5],[.75,.32],[.78,.38],[.84,.36],[.9,.28],[1,.22]]
+};
+const NAMES=Object.keys(PROF);
+const TARGET={};NAMES.forEach(n=>TARGET[n]=sample(PROF[n]));
+function blank(){const r=new Float32Array(N);for(let i=0;i<N;i++)r[i]=.9+.018*Math.sin(i*.37)+.012*Math.sin(i*1.31);return r}
+const PAL=['#b3261e','#1f5c3a','#f3ead6','#1b1b1b','#d9a738','#2b4f86'];
+
+function Lathe(cv,opt){
+  const s={cv,ctx:cv.getContext('2d'),prof:blank(),phase:0,ch:{x:.5,on:0},parts:[],alpha:1,paint:null,snow:opt.snow?[]:null,W:0,H:0,dpr:1,opt};
+  s.resize=()=>{const b=cv.getBoundingClientRect();s.dpr=Math.min(2,window.devicePixelRatio||1);s.W=b.width;s.H=b.height;cv.width=b.width*s.dpr;cv.height=b.height*s.dpr;
+    const mob=s.W<700;s.x0=s.W*(mob?.15:opt.hero?.2:.13);s.x1=s.W*(mob?.86:opt.hero?.8:.87);s.cy=s.H*(opt.hero?.46:.5);s.R=Math.min(s.H*(mob?.27:opt.hero?.26:.3),(s.x1-s.x0)*.15);
+    if(s.snow&&!s.snow.length)for(let i=0;i<70;i++)s.snow.push({x:Math.random(),y:Math.random(),v:.02+Math.random()*.05,s:.8+Math.random()*1.8,w:Math.random()*6})};
+  s.rAt=t=>{const f=Math.max(0,Math.min(N-1,t*(N-1)));const i=Math.floor(f),u=f-i;return s.prof[i]*(1-u)+s.prof[Math.min(N-1,i+1)]*u};
+  s.emit=(x,y,n)=>{for(let k=0;k<n;k++){if(s.parts.length>90)s.parts.shift();s.parts.push({x,y,vx:(Math.random()*-1.2-.2)*(s.R/40)*2.2,vy:(Math.random()*-2.6-.6)*(s.R/40)*1.6,rot:Math.random()*6,vr:(Math.random()-.5)*.5,life:1,sz:(1.6+Math.random()*2.8)*(s.R/45)})}};
+  s.draw=dt=>{const c=s.ctx,W=s.W,H=s.H,x0=s.x0,x1=s.x1,cy=s.cy,R=s.R,L=x1-x0;c.setTransform(s.dpr,0,0,s.dpr,0,0);c.clearRect(0,0,W,H);
+    s.phase+=dt*.0125;
+    // snow
+    if(s.snow){c.fillStyle='rgba(245,237,221,.55)';s.snow.forEach(f=>{f.y+=f.v*dt/1000;f.w+=dt*.0012;if(f.y>1.02){f.y=-.02;f.x=Math.random()}c.beginPath();c.arc(f.x*W+Math.sin(f.w)*8,f.y*H,f.s,0,7);c.fill()})}
+    const bedY=cy+R*1.62;
+    // bed
+    c.fillStyle='#1c2a23';c.fillRect(x0-R*1.9,bedY,L+R*3.2,R*.36);c.fillStyle='#2f4a3c';c.fillRect(x0-R*1.9,bedY,L+R*3.2,R*.07);
+    // legs
+    c.fillStyle='#16211b';c.fillRect(x0-R*1.6,bedY+R*.36,R*.5,H);c.fillRect(x1+R*.6,bedY+R*.36,R*.5,H);
+    // headstock
+    const hx=x0-R*1.75,hw=R*1.6;c.fillStyle='#24493a';rr(c,hx,cy-R*1.25,hw,bedY-(cy-R*1.25),R*.18);c.fill();
+    c.fillStyle='rgba(255,255,255,.07)';rr(c,hx+R*.1,cy-R*1.15,hw-R*.2,R*.22,R*.08);c.fill();
+    // pulley with spokes
+    const px=hx+hw*.45,py=cy+R*.62,pr=R*.42;c.fillStyle='#132019';c.beginPath();c.arc(px,py,pr,0,7);c.fill();c.strokeStyle='#d9a738';c.lineWidth=Math.max(1.5,R*.05);c.beginPath();c.arc(px,py,pr*.86,0,7);c.stroke();
+    for(let k=0;k<4;k++){const a=s.phase*.35+k*Math.PI/2;c.beginPath();c.moveTo(px,py);c.lineTo(px+Math.cos(a)*pr*.8,py+Math.sin(a)*pr*.8);c.stroke()}
+    // spindle / spur
+    c.fillStyle='#8b9a92';c.fillRect(x0-R*.18,cy-R*.13,R*.2,R*.26);
+    // tailstock
+    c.fillStyle='#24493a';rr(c,x1+R*.28,cy-R*.62,R*1.15,bedY-(cy-R*.62),R*.14);c.fill();
+    c.fillStyle='#8b9a92';c.beginPath();c.moveTo(x1+R*.3,cy-R*.17);c.lineTo(x1-R*.02,cy);c.lineTo(x1+R*.3,cy+R*.17);c.fill();
+    c.fillStyle='#d9a738';c.beginPath();c.arc(x1+R*1.1,cy-R*.28,R*.12,0,7);c.fill();
+    // workpiece
+    c.save();c.globalAlpha=s.alpha;
+    const path=new Path2D();path.moveTo(x0,cy);for(let i=0;i<N;i++)path.lineTo(x0+L*i/(N-1),cy-s.prof[i]*R);for(let i=N-1;i>=0;i--)path.lineTo(x0+L*i/(N-1),cy+s.prof[i]*R);path.closePath();
+    if(s.paint){for(const sg of s.paint){const a=x0+L*sg.a/(N-1),b=x0+L*(sg.b)/(N-1);c.save();c.clip(path);c.fillStyle=sg.col;c.fillRect(a,cy-R,b-a+1,R*2);c.restore()}}
+    else{const g=c.createLinearGradient(0,cy-R,0,cy+R);g.addColorStop(0,'#f6e3b8');g.addColorStop(.35,'#ecd29e');g.addColorStop(.75,'#c99a5b');g.addColorStop(1,'#87582b');c.fillStyle=g;c.fill(path)}
+    c.save();c.clip(path);
+    const sh=c.createLinearGradient(0,cy-R,0,cy+R);sh.addColorStop(0,'rgba(255,255,255,.28)');sh.addColorStop(.3,'rgba(255,255,255,0)');sh.addColorStop(.7,'rgba(0,0,0,0)');sh.addColorStop(1,'rgba(0,0,0,.38)');
+    if(s.paint){c.fillStyle=sh;c.fillRect(x0-2,cy-R,L+4,R*2)}
+    const K=18;c.lineWidth=Math.max(1,R*.022);
+    for(let k=0;k<K;k++){const th=k/K*Math.PI*2+s.phase+(k%3)*.13;const co=Math.cos(th);if(co<.05)continue;const si=Math.sin(th);
+      c.strokeStyle=s.paint?`rgba(255,255,255,${.1*co})`:`rgba(122,74,32,${.32*co})`;c.beginPath();
+      for(let i=0;i<N;i+=2){const x=x0+L*i/(N-1),y=cy-s.prof[i]*R*si;i?c.lineTo(x,y):c.moveTo(x,y)}c.stroke()}
+    c.restore();
+    c.strokeStyle='rgba(60,35,15,.55)';c.lineWidth=1.2;c.stroke(path);
+    c.restore();
+    // tool rest
+    const ty=cy+R*1.04;c.fillStyle='#3d5a4c';c.fillRect(x0-R*.1,ty,L+R*.2,R*.11);
+    const chx=x0+L*s.ch.x;c.fillRect(chx-R*.09,ty,R*.18,bedY-ty);
+    // chisel
+    if(s.ch.on>.01){const tipY=cy+s.rAt(s.ch.x)*R+1;const off=(1-s.ch.on)*R*2.2;
+      c.save();c.translate(chx,tipY+off);c.rotate(.5);
+      c.fillStyle='#c8d1cc';c.beginPath();c.moveTo(-R*.05,0);c.lineTo(R*.07,0);c.lineTo(R*.1,R*1.25);c.lineTo(-R*.08,R*1.25);c.closePath();c.fill();
+      c.fillStyle='#e9eeeb';c.fillRect(-R*.05,0,R*.03,R*1.2);
+      c.fillStyle='#b3261e';rr(c,-R*.13,R*1.25,R*.26,R*.12,R*.04);c.fill();
+      const hg=c.createLinearGradient(-R*.12,0,R*.12,0);hg.addColorStop(0,'#7a4a20');hg.addColorStop(.5,'#c08648');hg.addColorStop(1,'#6b3f1a');c.fillStyle=hg;rr(c,-R*.12,R*1.37,R*.24,R*1.5,R*.1);c.fill();
+      c.restore()}
+    // shavings
+    c.lineCap='round';
+    for(let i=s.parts.length-1;i>=0;i--){const p=s.parts[i];p.vy+=.0028*dt*(R/45);p.x+=p.vx*dt*.06;p.y+=p.vy*dt*.06;p.rot+=p.vr*dt*.06;p.life-=dt*.0013;
+      if(p.life<=0||p.y>H+20){s.parts.splice(i,1);continue}
+      c.save();c.translate(p.x,p.y);c.rotate(p.rot);c.strokeStyle=`rgba(240,214,160,${Math.min(1,p.life*1.6)})`;c.lineWidth=Math.max(1.2,p.sz*.35);c.beginPath();c.arc(0,0,p.sz,0,4.2);c.stroke();c.restore()}
+  };
+  s.resize();addEventListener('resize',s.resize);return s;
+}
+function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+function segments(prof){const sm=prof.slice();const cuts=[0];for(let i=3;i<N-3;i++){if(sm[i]<sm[i-1]&&sm[i]<=sm[i+1]&&Math.max(sm[i-3],sm[i+3])-sm[i]>.025&&i-cuts[cuts.length-1]>4)cuts.push(i)}cuts.push(N-1);
+  const out=[];for(let k=0;k<cuts.length-1;k++)out.push({a:cuts[k],b:cuts[k+1],col:PAL[k%PAL.length]});return out}
+
+/* ---------- HERO LOOP ---------- */
+const H=Lathe(document.getElementById('hero-c'),{hero:true,snow:true});
+let heroVisible=true;
+gsap.ticker.add((t,dt)=>{if(heroVisible)H.draw(Math.min(dt,50))});
+ScrollTrigger.create({trigger:'.hero',start:'top top',end:'bottom top',onToggle:self=>heroVisible=self.isActive});
+let hk=0;const pieceEl=document.getElementById('piece'),pnum=document.getElementById('pnum');
+function heroCycle(){
+  const name=NAMES[hk%NAMES.length];const tgt=TARGET[name];const base=H.prof.slice();
+  pieceEl.textContent=name;pnum.textContent=(hk%NAMES.length+1)+' / '+NAMES.length;
+  const st={x:0};H.ch.x=0;
+  const tl=gsap.timeline({onComplete:()=>{hk++;heroCycle()}});
+  tl.to(H.ch,{on:1,duration:.45,ease:'power2.out'})
+    .to(st,{x:1.06,duration:3.6,ease:'sine.inOut',onUpdate:()=>{H.ch.x=Math.min(1,st.x);let cut=0;
+        for(let i=0;i<N;i++){const t=i/(N-1);const u=Math.max(0,Math.min(1,(st.x-t)/.06));const v=base[i]+(tgt[i]-base[i])*u;cut+=Math.max(0,H.prof[i]-v);H.prof[i]=v}
+        if(cut>.002&&Math.random()<.55)H.emit(H.x0+(H.x1-H.x0)*H.ch.x,H.cy+H.rAt(H.ch.x)*H.R,Math.min(2,1+Math.floor(cut*12)))}})
+    .to(H.ch,{on:0,duration:.45,ease:'power2.in'})
+    .to({},{duration:1.5})
+    .to(H,{alpha:0,duration:.35})
+    .add(()=>{H.prof=blank()})
+    .to(H,{alpha:1,duration:.35});
+}
+heroCycle();
+document.getElementById('yrs').textContent=new Date().getFullYear()-1981;
+
+/* ---------- INTERACTIVE BENCH ---------- */
+const dc=document.getElementById('dreh-c');const D=Lathe(dc,{});D.ch.on=0;
+let dVis=false,down=false,spane=0;const cnt=document.getElementById('count'),hint=document.getElementById('hint');
+ScrollTrigger.create({trigger:'.bench',start:'top bottom',end:'bottom top',onToggle:s=>dVis=s.isActive});
+gsap.ticker.add((t,dt)=>{if(dVis)D.draw(Math.min(dt,50))});
+function carve(e){const b=dc.getBoundingClientRect();const px=e.clientX-b.left,py=e.clientY-b.top;const t=(px-D.x0)/(D.x1-D.x0);
+  D.ch.x=Math.max(0,Math.min(1,t));gsap.to(D.ch,{on:1,duration:.2,overwrite:'auto'});
+  if(!down||t<0||t>1)return;const d=Math.max(.1,Math.abs(py-D.cy)/D.R);let cut=0;
+  for(let i=0;i<N;i++){const w=Math.exp(-Math.pow((i/(N-1)-t)/.022,2));if(w<.02)continue;const nr=D.prof[i]-(D.prof[i]-d)*w*.45;if(nr<D.prof[i]){cut+=D.prof[i]-nr;D.prof[i]=nr}}
+  if(cut>.001){D.paint=null;paintBtn.classList.remove('on');const n=Math.min(3,1+Math.floor(cut*12));D.emit(D.x0+(D.x1-D.x0)*t,D.cy+D.rAt(t)*D.R,n);spane+=n;cnt.textContent=spane+' Späne';if(hint.style.opacity!=='0')gsap.to(hint,{opacity:0,duration:.4})}}
+dc.addEventListener('pointerdown',e=>{down=true;dc.setPointerCapture(e.pointerId);carve(e)});
+dc.addEventListener('pointermove',carve);
+const up=()=>{down=false};dc.addEventListener('pointerup',up);dc.addEventListener('pointercancel',up);
+dc.addEventListener('pointerleave',()=>{if(!down)gsap.to(D.ch,{on:0,duration:.3})});
+const paintBtn=document.getElementById('paint');
+paintBtn.onclick=()=>{if(D.paint){D.paint=null;paintBtn.classList.remove('on')}else{D.paint=segments(D.prof);paintBtn.classList.add('on')}};
+document.getElementById('reset').onclick=()=>{gsap.timeline().to(D,{alpha:0,duration:.25}).add(()=>{D.prof=blank();D.paint=null;paintBtn.classList.remove('on')}).to(D,{alpha:1,duration:.25})};
+
+/* ---------- SAMMLER-REGAL ---------- */
+const FIGS=[[1997,'Freiberger Hüttenältester'],[1998,'Freiberger Hüttenknappe'],[1999,'Schwefelhüttenarbeiter'],[2000,'Amalgamierarbeiter'],[2001,'Freiberger Ober-Hüttenverwalter'],[2002,'Blaufarbenarbeiter'],[2003,'Blaufarbenmeister'],[2006,'Hüttenschmied'],[2008,'Oberberghauptmann'],[2009,'Amalgamierarbeiter in Arbeitstracht'],[2010,'Altvater'],[2013,'Blaufarbenfaktor'],[2014,'Bergknappe'],[2015,'Blaufarbenältester'],[2016,'Freiberger Hüttenmann in Arbeitstracht'],[2019,'Standartenträger der Saigerhütte'],[2022,'Grünthaler Saigerhüttenknappe mit Kupfertafel'],[2023,'Bergsänger mit CD „Steigerlied“'],[2024,'Bergsänger mit Cister']];
+const TXT={2010:'Der Altvater ist sozusagen der Alterspräsident eines Bergwerkes: schwarzer Kittel mit weiß umrandetem Kragen, weiße Fahrhaube, Froschlampe und Tzscherpertasche. Entwickelt 2010, limitiert auf 500 Stück.',2014:'Limitierte Auflage zum 12. Deutschen Bergmanns-, Hütten- und Knappentag 2014.',2019:'Ein Räuchermann „im dreifachen Sinn“ besonders – zum Jubiläum der Saigerhütte Olbernhau-Grünthal, seit 2019 Teil des UNESCO-Welterbes Montanregion Erzgebirge.',2022:'Limitierter Räuchermann Nr. 28 der Serie „Sächsische Berg- und Hüttenleute“.',2023:'Der Limitierte 2023 – mit der CD der Hauskapelle und dem Steigerlied.'};
+const cab=document.getElementById('cabinet');
+const all=FIGS.map(f=>({y:f[0],n:f[1]})).concat([{y:2026,n:'?',m:1}]);
+const per=10;for(let s=0;s<all.length;s+=per){const sh=document.createElement('div');sh.className='shelf';
+  all.slice(s,s+per).forEach(f=>{const b=document.createElement('button');b.className='fig'+(f.m?' mystery':'');
+    b.innerHTML=f.m?`<div class="sil">?</div><span class="yr">2026</span>`:`<img src="img/fig/${f.y}.jpg" alt="Räuchermann ${f.n}, ${f.y}" loading="lazy"><span class="yr">${f.y}</span>`;
+    b.onclick=()=>openFig(f);sh.appendChild(b)});cab.appendChild(sh)}
+const fb=document.getElementById('figbox');
+function openFig(f){
+  if(f.m){document.getElementById('fbimg').style.display='none';document.getElementById('fbnr').textContent='Jahrgang 2026';document.getElementById('fbname').textContent='Der Limitierte 2026';document.getElementById('fbtext').textContent='„Dieses Jahr wird es wieder einen limitierten Bergmann/Hüttenmann geben – lasst euch überraschen.“ Anfragen telefonisch unter 037360 20 284.'}
+  else{const im=document.getElementById('fbimg');im.style.display='';im.src='img/fig/'+f.y+'.jpg';im.alt=f.n;document.getElementById('fbnr').textContent='Nr. '+(f.y-1994)+' · Jahrgang '+f.y;document.getElementById('fbname').textContent=f.n;
+    document.getElementById('fbtext').textContent=TXT[f.y]||'Originalgetreue Figur aus der Bergbau- und Hüttentradition des Erzgebirges, entwickelt von Drechslermeister Heiner Stephani, in limitierter Auflage.'}
+  fb.classList.add('open');lenis.stop()}
+const closeFig=()=>{fb.classList.remove('open');lenis.start()};
+document.getElementById('figx').onclick=closeFig;fb.addEventListener('click',e=>{if(e.target===fb)closeFig()});addEventListener('keydown',e=>{if(e.key==='Escape')closeFig()});
+
+/* ---------- MISC ANIM ---------- */
+gsap.utils.toArray('.rv').forEach(el=>gsap.fromTo(el,{opacity:0,y:34},{opacity:1,y:0,duration:.9,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+gsap.to('#disc',{rotation:360,duration:6,repeat:-1,ease:'none'});
+gsap.fromTo('#ortbg',{yPercent:-6},{yPercent:6,ease:'none',scrollTrigger:{trigger:'.ort',start:'top bottom',end:'bottom top',scrub:true}});
+gsap.from('.hero .copy>*',{opacity:0,y:24,duration:.9,stagger:.12,ease:'power2.out'});
+
+/* ---------- OPEN NOW ---------- */
+(function(){const el=document.getElementById('status');const p=new Intl.DateTimeFormat('de-DE',{timeZone:'Europe/Berlin',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  const wd=p.find(x=>x.type==='weekday').value,h=+p.find(x=>x.type==='hour').value,m=+p.find(x=>x.type==='minute').value;const mins=h*60+m;
+  const work=['Mo','Di','Mi','Do','Fr'].some(d=>wd.startsWith(d));const open=work&&mins>=600&&mins<1020;
+  el.classList.toggle('open',open);el.querySelector('span').textContent=open?'Jetzt geöffnet – bis 17 Uhr':(work&&mins<600?'Heute ab 10 Uhr geöffnet':'Gerade geschlossen · Mo–Fr 10–17 Uhr')})();
+</script>
+</body>
+</html>
