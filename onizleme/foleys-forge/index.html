@@ -459,7 +459,7 @@ function heatCol(h){ // h 0..1
   return[255,246,214];
 }
 function buildGate(){
-  const mob=W<760;
+  const mob=W<=900;
   const gh=mob?H*.3:H*.72, gw=Math.min(mob?W*.86:W*.45,gh*1.05);
   const ox=mob?(W-gw)/2:W*.955-gw, oy=mob?H*.985:H*.9; // bottom-left
   const P=(x,y)=>[ox+x*gw,oy-y*gh];
@@ -532,6 +532,7 @@ hero.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mouse
 hero.addEventListener('pointerleave',()=>mouse.on=false);
 hero.addEventListener('pointerdown',e=>{const r=cv.getBoundingClientRect();burst(e.clientX-r.left,e.clientY-r.top,40,1.2)});
 resize();
+if(/[?&]shot/.test(location.search))for(let i=0;i<230;i++)heroDraw(30);
 let heroVis=true;new IntersectionObserver(e=>heroVis=e[0].isIntersecting).observe(hero);
 gsap.ticker.add((t,dt)=>{if(heroVis)heroDraw(Math.min(dt,50))});
 
