@@ -7,7 +7,7 @@
 <meta name="description" content="Five generations of the Foley family have bent iron on Main Street, Dunshaughlin since 1845. Gates, railings, staircases, restorations and one-off pieces for homes and historic houses across Ireland.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Spectral:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Spectral:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{--coal:#140f0c;--iron:#2a2421;--ember:#ff6a1a;--hot:#ffb238;--brass:#c9a24a;--paper:#efe7da;--ink:#211a16;--blue:#1d3a5c}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -42,7 +42,7 @@ nav ul a:hover{color:var(--hot)}
 .hero h1 em{font-style:normal;color:var(--ember);text-shadow:0 0 40px rgba(255,106,26,.45)}
 .hero p.sub{font-size:clamp(1.05rem,1.5vw,1.3rem);max-width:30em;margin:26px 0 34px;color:#d8c9b7}
 .hero .cta{display:flex;gap:14px;flex-wrap:wrap}
-.hero .note{position:absolute;right:32px;bottom:26px;z-index:2;font:500 .72rem "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#8d7a6a}
+.hero .note{position:absolute;right:32px;bottom:26px;text-align:right;line-height:1.9;z-index:2;font:500 .72rem "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#8d7a6a}
 
 /* generations */
 .gens{background:var(--coal);color:var(--paper);padding:130px 0 120px}
@@ -192,6 +192,60 @@ footer{background:var(--coal);color:#8d7a6a;padding:50px 0;font-size:.85rem}
 footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
 footer b{color:var(--paper);font:900 1.2rem "Big Shoulders Display";letter-spacing:.06em;text-transform:uppercase}
 
+
+/* grain + railing divider */
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.railing{height:64px;background:var(--coal);position:relative}
+.railing:after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:64px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='64' viewBox='0 0 48 64'%3E%3Cg fill='%23efe7da'%3E%3Cpath d='M0 64V56H48V64z'/%3E%3Cpath d='M0 0H48V56H28V14l-4-10-4 10V56H0z' fill-rule='evenodd'/%3E%3C/g%3E%3Cpath d='M0 46H48' stroke='%23140f0c' stroke-width='3'/%3E%3Ccircle cx='24' cy='46' r='5' fill='none' stroke='%23140f0c' stroke-width='2.5'/%3E%3C/svg%3E") repeat-x bottom/48px 64px}
+
+/* heat */
+.heat-s{background:#1a1310;color:var(--paper);padding:120px 0;overflow:hidden}
+.heat-s .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.heat-s h2{font-size:clamp(2.4rem,5vw,4.4rem)}
+.heat-s p.lead{color:#cdbca8;margin-top:20px;max-width:30em}
+.anvil{position:relative;background:radial-gradient(90% 70% at 50% 100%,#2c1c14,#140f0c);border-radius:6px;padding:40px 34px 30px;border:1px solid #2e241f}
+#heatc{display:block;width:100%;height:260px}
+.temp{display:flex;align-items:baseline;gap:16px;margin-top:10px}
+.temp b{font:900 4rem "Big Shoulders Display";line-height:1;transition:color .2s}
+.temp span{font:500 .78rem "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#a8968a}
+.heatname{font:800 1.5rem "Big Shoulders Display";text-transform:uppercase;letter-spacing:.06em;margin-top:6px}
+.heatdo{color:#cdbca8;min-height:3.2em;margin-top:6px}
+input[type=range].hr{-webkit-appearance:none;appearance:none;width:100%;height:14px;border-radius:7px;background:linear-gradient(90deg,#3a3330 0%,#3a3330 9%,#6e1405 22%,#c42a08 40%,#ff6a1a 62%,#ffc040 80%,#fff6d6 100%);margin:22px 0 8px;padding:0;border:0}
+input[type=range].hr::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--paper);border:5px solid #140f0c;box-shadow:0 0 0 2px var(--paper),0 6px 14px rgba(0,0,0,.5);cursor:grab}
+input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--paper);border:5px solid #140f0c;cursor:grab}
+.strike{margin-top:18px;color:var(--paper)}
+.scale{display:flex;justify-content:space-between;font:500 .66rem "JetBrains Mono",monospace;color:#7d6b5e;letter-spacing:.08em}
+
+/* workshop */
+.shop-s{background:var(--paper);padding:120px 0}
+.shop-s .top{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:46px}
+.shop-s h2{font-size:clamp(2.4rem,5vw,4.4rem)}
+.mosaic{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px}
+.mosaic button{position:relative;border:0;padding:0;border-radius:3px;overflow:hidden;cursor:zoom-in;background:#ddd}
+.mosaic button img{width:100%;height:100%;object-fit:cover;transition:transform .7s,filter .5s;filter:saturate(.85)}
+.mosaic button:hover img{transform:scale(1.06);filter:saturate(1.1)}
+.mosaic button span{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 10px;text-align:left;font:800 .95rem "Big Shoulders Display";letter-spacing:.08em;text-transform:uppercase;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.7));opacity:0;transition:opacity .3s}
+.mosaic button:hover span{opacity:1}
+.mosaic .t2{grid-row:span 2}.mosaic .w2{grid-column:span 2}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(10,7,5,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:30px}
+.lb.on{display:flex}
+.lb img{max-width:92vw;max-height:78vh;border-radius:3px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.lb p{color:var(--paper);font:800 1.2rem "Big Shoulders Display";letter-spacing:.08em;text-transform:uppercase;margin-top:18px;text-align:center}
+.lb p small{display:block;font:400 .95rem Spectral,serif;text-transform:none;letter-spacing:0;color:#bfae9c;margin-top:4px}
+.lb .x,.lb .pv,.lb .nx{position:absolute;background:none;border:2px solid #6b5b4f;color:var(--paper);width:52px;height:52px;border-radius:50%;font-size:1.3rem;cursor:pointer}
+.lb .x{top:22px;right:22px}.lb .pv{left:22px;top:50%}.lb .nx{right:22px;top:50%}
+
+/* chalkboard */
+.chalk{margin:70px 32px 0;background:#23282a;background-image:radial-gradient(120% 90% at 30% 20%,#2e3537,#1d2123);border:14px solid #5a3d27;border-radius:6px;box-shadow:inset 0 0 60px rgba(0,0,0,.5),0 30px 60px -20px rgba(0,0,0,.6);padding:36px 40px 30px;color:#eceae4;font-family:Caveat,cursive;max-width:1176px}
+.chalk h3{font:700 2.6rem Caveat,cursive;text-transform:none;letter-spacing:0;color:#fff;opacity:.92}
+.chalk ul{list-style:none;columns:3;column-gap:40px;margin-top:14px}
+.chalk li{font-size:1.65rem;line-height:1.5;position:relative;display:inline-block;width:100%;opacity:.88}
+.chalk li span{position:relative}.chalk li i{position:absolute;left:-6px;top:52%;height:3px;background:rgba(255,255,255,.75);border-radius:2px;width:0;transform:rotate(-1.5deg)}
+.chalk .by{font:500 .72rem "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#93a0a3;margin-top:16px}
+.chalk .by a{color:#ffb238}
+.mkt{display:flex;gap:10px;margin-bottom:18px}
+.mkt button{font:800 .95rem "Big Shoulders Display";letter-spacing:.1em;text-transform:uppercase;padding:.55em 1.1em;border:2px solid var(--ink);background:none;border-radius:2px;cursor:pointer;color:var(--ink)}
+.mkt button.on{background:var(--ink);color:var(--paper)}
 .rv{opacity:0}
 @media (max-width:900px){
   body{font-size:17.5px}
@@ -212,6 +266,13 @@ footer b{color:var(--paper);font:900 1.2rem "Big Shoulders Display";letter-spaci
   .rail{padding:0 20px}
   .railhint{padding:0 20px}
   .road .miles{font-size:1.8rem}
+  .heat-s .grid,.shop-s .top{grid-template-columns:1fr;gap:34px}
+  .mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+  .mosaic .w2{grid-column:span 2}
+  .chalk{margin:50px 14px 0;padding:24px 22px;border-width:10px}
+  .chalk ul{columns:1}
+  .chalk li{font-size:1.45rem}
+  .lb .pv,.lb .nx{top:auto;bottom:22px}
 }
 @media (prefers-reduced-motion:reduce){.rv{opacity:1!important}}
 </style>
@@ -231,7 +292,7 @@ footer b{color:var(--paper);font:900 1.2rem "Big Shoulders Display";letter-spaci
     <p class="sub">Five generations of Foleys have worked the same forge on Main Street. Gates for castles, railings rescued from the scrapyard, and a new post box for the house down the road.</p>
     <div class="cta"><a class="btn hot" href="#commission">Commission a piece</a><a class="btn ghost" href="tel:+35318259100">Call 01 825 9100</a></div>
   </div>
-  <div class="note">Move over the iron · it's still hot</div>
+  <div class="note"><span id="glbl">Now forging · Georgian spear-top gate</span><br>Move over the iron · it's still hot</div>
 </header>
 
 <section class="gens" id="family">
@@ -259,6 +320,7 @@ footer b{color:var(--paper);font:900 1.2rem "Big Shoulders Display";letter-spaci
   </div>
 </section>
 
+<div class="railing" aria-hidden="true"></div>
 <section class="christy">
   <div class="wrap">
     <div class="grid">
@@ -286,15 +348,35 @@ footer b{color:var(--paper);font:900 1.2rem "Big Shoulders Display";letter-spaci
   </div>
 </section>
 
+<section class="heat-s">
+  <div class="wrap"><div class="grid">
+    <div>
+      <div class="kick rv">Reading the fire</div>
+      <h2 class="rv">A smith reads the heat by its colour.</h2>
+      <p class="lead rv">No thermometer in a forge. For generations, blacksmiths have judged iron by the way it glows: too cold and it cracks under the hammer, too hot and it burns. Slide the bar into the fire, then strike it.</p>
+    </div>
+    <div class="anvil rv">
+      <canvas id="heatc" aria-label="An iron bar on an anvil glowing at the chosen heat"></canvas>
+      <input class="hr" id="hr" type="range" min="400" max="1300" step="10" value="820" aria-label="Iron temperature">
+      <div class="scale"><span>400 °C</span><span>850 °C</span><span>1300 °C</span></div>
+      <div class="temp"><b id="tv">820°</b><span>Celsius, roughly</span></div>
+      <div class="heatname" id="hn"></div>
+      <div class="heatdo" id="hd"></div>
+      <button class="btn ghost strike" id="strike">Strike the iron ⚒</button>
+    </div>
+  </div></div>
+</section>
+
 <section class="mk">
   <div class="wrap">
     <div class="top">
       <div><div class="kick rv">Monkstown, Dublin</div><h2 class="rv">Rescued from the scrapyard.</h2></div>
       <p class="rv">Edwardian gates and railings, so badly damaged they were nearly thrown away. Every piece was sandblasted and put back together, and new sections were forged to replace the parts that had rusted through. Drag to see them before and after.</p>
     </div>
+    <div class="mkt rv" id="mkt"><button class="on" data-a="img/mk-after.jpg" data-b="img/mk-before.jpg">The gate</button><button data-a="img/mk-after2.jpg" data-b="img/mk-broken2.jpg">The railings</button></div>
     <div class="cmp rv" id="cmp">
-      <img src="img/mk-after.jpg" alt="The Monkstown gates and railings restored">
-      <img class="a" src="img/mk-before.jpg" alt="The Monkstown gate before restoration, broken and rusted">
+      <img id="cmpA" src="img/mk-after.jpg" alt="The Monkstown gates and railings restored">
+      <img id="cmpB" class="a" src="img/mk-before.jpg" alt="The Monkstown ironwork before restoration, broken and rusted">
       <div class="h"><b>⇆</b></div>
       <span class="t l">Before</span><span class="t r">After</span>
     </div>
@@ -342,6 +424,28 @@ footer b{color:var(--paper);font:900 1.2rem "Big Shoulders Display";letter-spaci
     </div>
   </div>
 </section>
+
+<section class="shop-s">
+  <div class="wrap">
+    <div class="top">
+      <div><div class="kick rv">From the workshop floor</div><h2 class="rv">Every piece passes through the same yard.</h2></div>
+      <p class="rv">Gates laid out on the floor half-finished, a latch being fitted, torches and tee markers for a golf course, scrolls waiting for their bars. Tap any photo to see it larger.</p>
+    </div>
+    <div class="mosaic" id="mosaic">
+      <button class="t2 rv" data-c="Killeen gates in progress" data-s="Quatrefoil panels laid out before assembly"><img src="img/k-progress.jpg" alt="Killeen Castle gates in progress on the workshop floor"><span>Killeen gates, in progress</span></button>
+      <button class="w2 rv" data-c="The latch" data-s="Killeen Castle main gate"><img src="img/latch.jpg" alt="Wrought iron gate latch at Killeen Castle"><span>The latch</span></button>
+      <button class="t2 rv" data-c="Wrought iron torch" data-s="Made for Killeen Castle"><img src="img/torch.jpg" alt="Wrought iron torch bracket"><span>Torch bracket</span></button>
+      <button class="rv" data-c="Tee markers" data-s="Custom-made for the Killeen Castle golf course"><img src="img/tee.jpg" alt="Custom golf tee markers"><span>Tee markers</span></button>
+      <button class="rv" data-c="Gate detail" data-s="Killeen Castle"><img src="img/killeen-detail.jpg" alt="Detail of the Killeen Castle gate"><span>Gate detail</span></button>
+      <button class="w2 rv" data-c="Railing detail" data-s="Finished, painted and fitted"><img src="img/railing-detail.jpg" alt="Wrought iron railing detail"><span>Railing detail</span></button>
+      <button class="rv" data-c="Culmullen Church" data-s="St Martin of Tours, Co. Meath"><img src="img/culmullen.jpg" alt="Gate at Culmullen church yard"><span>Culmullen Church</span></button>
+      <button class="rv" data-c="Notice board" data-s="Culmullen community notices"><img src="img/notice.jpg" alt="Wrought iron community notice board at Culmullen"><span>Notice board</span></button>
+      <button class="w2 rv" data-c="Scroll gate" data-s="Ready for the paint shop"><img src="img/scroll-gate.jpg" alt="Wrought iron scroll gate"><span>Scroll gate</span></button>
+      <button class="w2 rv" data-c="Arched entrance" data-s="Wrought iron gate in a stone surround"><img src="img/arch-gate.jpg" alt="Arched wrought iron gate in a stone surround"><span>Arched entrance</span></button>
+    </div>
+  </div>
+</section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" aria-label="Close">✕</button><button class="pv" aria-label="Previous">←</button><img alt=""><p></p><button class="nx" aria-label="Next">→</button></div>
 
 <section class="vane">
   <div class="wrap"><div class="grid">
@@ -392,6 +496,11 @@ footer b{color:var(--paper);font:900 1.2rem "Big Shoulders Display";letter-spaci
     <figure><div class="im"><img src="img/baroque.jpg" alt="Baroque wrought iron gates at a driveway"></div><figcaption>Driveway gates<small>Baroque, Georgian, Art Deco…</small></figcaption></figure>
   </div>
   <div class="railhint">← Drag to look around →</div>
+  <div class="chalk rv" id="chalk">
+    <h3>Lately out of the forge…</h3>
+    <ul><li><span>Baroque gates<i></i></span></li><li><span>Christmas gates 🎄<i></i></span></li><li><span>Dunsany Castle<i></i></span></li><li><span>Large fire irons &amp; tongs<i></i></span></li><li><span>Cast iron bench<i></i></span></li><li><span>Garden pergola &amp; arch<i></i></span></li><li><span>Main St gate<i></i></span></li><li><span>Wrought iron hinges<i></i></span></li><li><span>Garden mirrors<i></i></span></li><li><span>Custom cross<i></i></span></li><li><span>A new sign<i></i></span></li><li><span>Stairs, more stairs<i></i></span></li></ul>
+    <div class="by">From the forge's Instagram · <a href="https://www.instagram.com/foleysforge/" target="_blank" rel="noopener">@foleysforge</a></div>
+  </div>
 </section>
 
 <section class="quote">
@@ -458,6 +567,7 @@ function heatCol(h){ // h 0..1
   for(let i=1;i<st.length;i++)if(h<=st[i][0]){const a=st[i-1],b=st[i],k=(h-a[0])/(b[0]-a[0]);return[a[1]+(b[1]-a[1])*k|0,a[2]+(b[2]-a[2])*k|0,a[3]+(b[3]-a[3])*k|0]}
   return[255,246,214];
 }
+const GATES=['Georgian spear-top gate','Baroque scroll gate','Rose gate'];let gv=0;
 function buildGate(){
   const mob=W<=900;
   const gh=mob?H*.3:H*.72, gw=Math.min(mob?W*.86:W*.45,gh*1.05);
@@ -465,22 +575,46 @@ function buildGate(){
   const P=(x,y)=>[ox+x*gw,oy-y*gh];
   const S=[];const add=(pts,w)=>S.push({pts,w:w||gw*.012});
   const line=(x1,y1,x2,y2,n=24,w)=>{const p=[];for(let i=0;i<=n;i++){const t=i/n;p.push(P(x1+(x2-x1)*t,y1+(y2-y1)*t))}add(p,w)};
-  const arch=x=>.74+.16*Math.sin(Math.PI*x);
-  line(0,0,0,.98,30,gw*.026);line(1,0,1,.98,30,gw*.026);
-  line(0,.06,1,.06,40);line(0,.56,1,.56,40);
-  {const p=[];for(let i=0;i<=60;i++){const x=i/60;p.push(P(x,arch(x)))}add(p,gw*.016)}
+  const curve=(f,n,w)=>{const p=[];for(let i=0;i<=n;i++)p.push(P(...f(i/n)));add(p,w)};
+  const asp=gh/gw;
+  const spiral=(cx,cy,r,turns,dir,a0)=>{const p=[];const N=46;for(let k=0;k<=N;k++){const t=k/N,rr=r*(1-.86*t),a=a0+dir*t*turns*Math.PI*2;p.push(P(cx+Math.cos(a)*rr*asp,cy+Math.sin(a)*rr))}return p};
+  const ring=(cx,cy,r,w)=>curve(t=>[cx+Math.cos(t*Math.PI*2)*r*asp,cy+Math.sin(t*Math.PI*2)*r],30,w||gw*.007);
   const n=9;
-  for(let i=1;i<=n;i++){const x=i/(n+1),top=arch(x)+.06;line(x,.06,x,top,28,gw*.011);
-    add([P(x-.018,top-.012),P(x,top+.045),P(x+.018,top-.012),P(x-.018,top-.012)],gw*.009)}
-  const spiral=(cx,cy,r,turns,dir,a0)=>{const p=[];const N=46;for(let k=0;k<=N;k++){const t=k/N,rr=r*(1-.86*t),a=a0+dir*t*turns*Math.PI*2;p.push(P(cx+Math.cos(a)*rr*gh/gw,cy+Math.sin(a)*rr))}return p};
-  for(let i=0;i<=n;i++){const x0=i/(n+1),x1=(i+1)/(n+1),cx=(x0+x1)/2,y0=.56,top=arch(cx);const mid=(y0+top)/2;const r=Math.min((top-y0)*.42,.07);
-    add(spiral(cx,mid+r*.55,r,1.25,i%2?1:-1,Math.PI*.5),gw*.008);add(spiral(cx,mid-r*.55,r,1.25,i%2?-1:1,-Math.PI*.5),gw*.008)}
-  for(let i=0;i<=n;i++){const cx=(i+.5)/(n+1),r=.028;const p=[];for(let k=0;k<=30;k++){const a=k/30*Math.PI*2;p.push(P(cx+Math.cos(a)*r*gh/gw,.12+Math.sin(a)*r))}add(p,gw*.007)}
-  // centre double C-scroll
-  [[-1],[1]].forEach(([d])=>{add(spiral(.5+d*.11,.34,.09,1.4,d,Math.PI),gw*.01);add(spiral(.5+d*.11,.24,.06,1.2,-d,Math.PI*.2),gw*.009)});
+  line(0,0,0,.98,30,gw*.026);line(1,0,1,.98,30,gw*.026);
+  if(gv===0){
+    const arch=x=>.74+.16*Math.sin(Math.PI*x);
+    line(0,.06,1,.06,40);line(0,.56,1,.56,40);
+    curve(x=>[x,arch(x)],60,gw*.016);
+    for(let i=1;i<=n;i++){const x=i/(n+1),top=arch(x)+.06;line(x,.06,x,top,28,gw*.011);
+      add([P(x-.018,top-.012),P(x,top+.045),P(x+.018,top-.012),P(x-.018,top-.012)],gw*.009)}
+    for(let i=0;i<=n;i++){const x0=i/(n+1),x1=(i+1)/(n+1),cx=(x0+x1)/2,y0=.56,top=arch(cx);const mid=(y0+top)/2;const r=Math.min((top-y0)*.42,.07);
+      S.push({pts:spiral(cx,mid+r*.55,r,1.25,i%2?1:-1,Math.PI*.5),w:gw*.008});S.push({pts:spiral(cx,mid-r*.55,r,1.25,i%2?-1:1,-Math.PI*.5),w:gw*.008})}
+    for(let i=0;i<=n;i++)ring((i+.5)/(n+1),.12,.028);
+    [-1,1].forEach(d=>{S.push({pts:spiral(.5+d*.11,.34,.09,1.4,d,Math.PI),w:gw*.01});S.push({pts:spiral(.5+d*.11,.24,.06,1.2,-d,Math.PI*.2),w:gw*.009})});
+  }else if(gv===1){
+    line(0,.06,1,.06,40);line(0,.5,1,.5,40);line(0,.78,1,.78,40,gw*.016);
+    for(let i=1;i<=n;i++){const x=i/(n+1);line(x,.06,x,.78,28,gw*.011);ring(x,.28,.016,gw*.006)}
+    // running scroll band
+    for(let i=0;i<=n;i++){const cx=(i+.5)/(n+1);S.push({pts:spiral(cx,.64,.07,1.3,i%2?1:-1,i%2?0:Math.PI),w:gw*.008})}
+    // crest: big S scrolls to a finial
+    [-1,1].forEach(d=>{curve(t=>[.5+d*(.46-.4*t),.78+.17*Math.sin(Math.PI*t*.5)],40,gw*.013);
+      S.push({pts:spiral(.5+d*.34,.86,.055,1.3,d,Math.PI*(d>0?0:1)),w:gw*.009});S.push({pts:spiral(.5+d*.14,.92,.045,1.2,-d,Math.PI*1.5),w:gw*.009})});
+    line(.5,.78,.5,1.04,20,gw*.012);ring(.5,1.06,.022,gw*.009);
+    [-1,1].forEach(d=>{S.push({pts:spiral(.5+d*.12,.32,.1,1.4,-d,Math.PI*.5),w:gw*.01})});
+  }else{
+    const peak=x=>.66+.3*Math.sin(Math.PI*x)**.7;
+    line(0,.06,1,.06,40);line(0,.42,1,.42,40);
+    curve(x=>[x,peak(x)],60,gw*.016);
+    for(let i=1;i<=n;i++){const x=i/(n+1);line(x,.06,x,peak(x),28,gw*.011)}
+    const rose=(cx,cy,r)=>{ring(cx,cy,r*.32,gw*.007);for(let k=0;k<5;k++){const a=k/5*Math.PI*2-Math.PI/2;curve(t=>{const b=a+(t-.5)*1.25,rr=r*(.35+.65*Math.sin(Math.PI*t));return[cx+Math.cos(b)*rr*asp,cy+Math.sin(b)*rr]},16,gw*.007)}};
+    const leaf=(x,y,d)=>curve(t=>[x+d*t*.07,y+Math.sin(Math.PI*t)*.03*(t<.5?1:-1)+t*.02],14,gw*.006);
+    rose(.5,.74,.085);rose(.3,.62,.06);rose(.7,.62,.06);rose(.2,.24,.05);rose(.8,.24,.05);rose(.5,.24,.065);
+    [[.38,.68,1],[.62,.68,-1],[.26,.3,1],[.74,.3,-1],[.4,.18,1],[.6,.18,-1]].forEach(a=>leaf(...a));
+    [-1,1].forEach(d=>S.push({pts:spiral(.5+d*.2,.5,.05,1.2,d,Math.PI/2),w:gw*.008}));
+  }
   let t=0;const sp=gh*1.25;
   S.forEach(s=>{let L=0;s.len=[0];for(let i=1;i<s.pts.length;i++){L+=Math.hypot(s.pts[i][0]-s.pts[i-1][0],s.pts[i][1]-s.pts[i-1][1]);s.len.push(L)}s.L=L;s.t0=t;s.dur=Math.max(.18,L/sp);t+=s.dur*.62;s.done=false});
-  G={total:t+S[S.length-1].dur};strokes=S;
+  G={total:t+S[S.length-1].dur};strokes=S;S.forEach(x=>x.hit=false);
 }
 function resize(){DPR=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*DPR;cv.height=H*DPR;c.setTransform(DPR,0,0,DPR,0,0);
   cache=document.createElement('canvas');cache.width=W*DPR;cache.height=H*DPR;cc=cache.getContext('2d');cc.setTransform(DPR,0,0,DPR,0,0);cc.lineCap=cc.lineJoin='round';
@@ -506,7 +640,7 @@ function heroDraw(dt){
   // fade cycle
   let alpha=1;const hold=G.total+COOL+3.5;
   if(now>hold)alpha=Math.max(0,1-(now-hold)/1.2);
-  if(now>hold+1.4){cycleStart=T;cc.clearRect(0,0,W,H);strokes.forEach(s=>s.done=false);return}
+  if(now>hold+1.4){cycleStart=T;cc.clearRect(0,0,W,H);gv=(gv+1)%GATES.length;buildGate();setGateLbl();return}
   c.globalAlpha=alpha;c.drawImage(cache,0,0,W,H);
   c.lineCap=c.lineJoin='round';
   strokes.forEach(s=>{if(s.done||now<s.t0)return;
@@ -531,6 +665,7 @@ const hero=document.querySelector('.hero');
 hero.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top;mouse.on=true});
 hero.addEventListener('pointerleave',()=>mouse.on=false);
 hero.addEventListener('pointerdown',e=>{const r=cv.getBoundingClientRect();burst(e.clientX-r.left,e.clientY-r.top,40,1.2)});
+function setGateLbl(){document.getElementById('glbl').textContent='Now forging · '+GATES[gv]+' · '+(gv+1)+' of '+GATES.length}
 resize();
 if(/[?&]shot/.test(location.search))for(let i=0;i<230;i++)heroDraw(30);
 let heroVis=true;new IntersectionObserver(e=>heroVis=e[0].isIntersecting).observe(hero);
@@ -610,6 +745,54 @@ rail.addEventListener('pointermove',e=>{if(!rdn)return;const d=e.clientX-rlast;r
 rail.addEventListener('pointerup',()=>{rdn=false;rail.classList.remove('drag')});
 gsap.ticker.add(()=>{if(!rdn){rx+=rv;rv*=.93}rx=Math.min(0,Math.max(-rmax,rx));rail.style.transform=`translateX(${rx}px)`});
 ScrollTrigger.create({trigger:rail,start:'top bottom',end:'bottom top',onUpdate:s=>{if(!rdn&&Math.abs(rv)<.5)rv-=s.getVelocity()/1400}});
+
+
+/* ---------- heat reader ---------- */
+const HEATS=[[400,'Black heat','Too cold to work. Hit it now and the iron fights back, or cracks.'],[600,'Blood red','Just warm enough for light bending and finishing touches.'],[760,'Cherry red','Good for bending scrolls and putting in twists.'],[950,'Orange','Proper forging heat: drawing out, upsetting, shaping.'],[1080,'Yellow','Hot and soft. Work hard and fast before it drops.'],[1220,'White, sparkling','Welding heat: two pieces of iron hammered into one. Any hotter and it burns.']];
+const hc=document.getElementById('heatc'),hx=hc.getContext('2d'),hr=document.getElementById('hr');let hsp=[],hshake=0,hdent=0;
+function tempH(t){return Math.max(0,Math.min(1,(t-470)/(1300-470)))}
+function heatInfo(t){let r=HEATS[0];HEATS.forEach(h=>{if(t>=h[0])r=h});return r}
+function setTemp(){const t=+hr.value,h=tempH(t),[r,g,b]=heatCol(h),info=heatInfo(t);document.getElementById('tv').textContent=t+'°';document.getElementById('tv').style.color=h<.05?'#8d7a6a':`rgb(${r},${g},${b})`;document.getElementById('hn').textContent=info[1];document.getElementById('hd').textContent=info[2]}
+hr.addEventListener('input',setTemp);setTemp();
+document.getElementById('strike').addEventListener('click',()=>{const t=+hr.value,h=tempH(t);const w=hc.clientWidth,hh=hc.clientHeight;
+  if(h<.12){hshake=1;document.getElementById('hd').textContent='Clang. The hammer bounces off. Put it back in the fire.'}
+  else{hdent=Math.min(1,hdent+.25*h+.05);for(let i=0;i<Math.round(20+h*60);i++){const a=-Math.PI/2+(Math.random()-.5)*3,v=(80+Math.random()*320)*(.4+h);hsp.push({x:w*.56,y:hh*.5,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,d:.5+Math.random()*1.1*h})}}
+  gsap.fromTo('#hammer',{r:-55},{r:0,duration:.12,ease:'power3.in',yoyo:true,repeat:1})});
+const hammer={r:-55};window.hammerO=hammer;gsap.set(hammer,{r:-55});
+function heatDraw(dt){const w=hc.clientWidth,hh=hc.clientHeight;if(hc.width!==w*DPR){hc.width=w*DPR;hc.height=hh*DPR}hx.setTransform(DPR,0,0,DPR,0,0);hx.clearRect(0,0,w,hh);
+  const t=+hr.value,h=tempH(t),[r,g,b]=heatCol(h);let sx=0;if(hshake>0){sx=Math.sin(performance.now()/18)*6*hshake;hshake=Math.max(0,hshake-dt/400)}
+  // anvil
+  hx.fillStyle='#2e2826';hx.beginPath();const ay=hh*.58;hx.moveTo(w*.18,ay);hx.lineTo(w*.86,ay);hx.quadraticCurveTo(w*.95,ay+4,w*.99,ay-6);hx.lineTo(w*.86,ay+30);hx.lineTo(w*.72,ay+34);hx.lineTo(w*.68,hh*.86);hx.lineTo(w*.78,hh*.98);hx.lineTo(w*.3,hh*.98);hx.lineTo(w*.4,hh*.86);hx.lineTo(w*.36,ay+34);hx.lineTo(w*.22,ay+30);hx.closePath();hx.fill();
+  hx.fillStyle='#4a413c';hx.fillRect(w*.18,ay,w*.68,4);
+  // bar
+  const by=ay-16,bx0=w*.06+sx,bx1=w*.8+sx;
+  if(h>.08){const gl=hx.createRadialGradient(w*.5,by,0,w*.5,by,w*.42);gl.addColorStop(0,`rgba(${r},${g*.6|0},20,${.35*h})`);gl.addColorStop(1,'rgba(0,0,0,0)');hx.fillStyle=gl;hx.fillRect(0,0,w,hh)}
+  const grad=hx.createLinearGradient(bx0,0,bx1,0);grad.addColorStop(0,'#3a3330');grad.addColorStop(.28,`rgb(${r},${g},${b})`);grad.addColorStop(1,`rgb(${r},${g},${b})`);
+  hx.fillStyle=grad;hx.beginPath();const d=hdent*7;hx.moveTo(bx0,by-8);hx.lineTo(w*.5+sx,by-8);hx.quadraticCurveTo(w*.56+sx,by-8+d,w*.62+sx,by-8);hx.lineTo(bx1,by-8);hx.arc(bx1,by,8,-Math.PI/2,Math.PI/2);hx.lineTo(bx0,by+8);hx.closePath();hx.fill();
+  // tongs
+  hx.strokeStyle='#1a1512';hx.lineWidth=6;hx.lineCap='round';hx.beginPath();hx.moveTo(bx0+30,by-6);hx.lineTo(bx0-30,by-30);hx.moveTo(bx0+30,by+6);hx.lineTo(bx0-30,by+22);hx.stroke();
+  // hammer
+  hx.save();hx.translate(w*.92,by-28);hx.rotate(hammer.r*Math.PI/180);hx.fillStyle='#5a3d27';hx.fillRect(-w*.36,-5,w*.36,10);hx.fillStyle='#3d3633';hx.fillRect(-w*.4,-24,w*.07,48);hx.restore();
+  hx.globalCompositeOperation='lighter';hsp=hsp.filter(p=>{p.l-=dt/1000/p.d;p.vy+=600*dt/1000;p.x+=p.vx*dt/1000;p.y+=p.vy*dt/1000;if(p.l<=0)return false;const[c1,c2,c3]=heatCol(.45+p.l*.55);hx.strokeStyle=`rgba(${c1},${c2},${c3},${p.l})`;hx.lineWidth=1.8;hx.beginPath();hx.moveTo(p.x,p.y);hx.lineTo(p.x-p.vx*.02,p.y-p.vy*.02);hx.stroke();return true});hx.globalCompositeOperation='source-over';
+  hdent=Math.max(0,hdent-dt/9000)}
+let heatVis=false;new IntersectionObserver(e=>heatVis=e[0].isIntersecting).observe(hc);
+gsap.ticker.add((t,dt)=>{if(heatVis)heatDraw(Math.min(dt,50))});
+window.heatDraw=heatDraw;
+
+/* ---------- monkstown toggle ---------- */
+document.querySelectorAll('#mkt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#mkt button').forEach(x=>x.classList.toggle('on',x===b));document.getElementById('cmpA').src=b.dataset.a;document.getElementById('cmpB').src=b.dataset.b;gsap.fromTo(co,{f:.2},{f:.5,duration:.9,ease:'power2.out',onUpdate:()=>setCmp(co.f)})});
+
+/* ---------- lightbox ---------- */
+const lb=document.getElementById('lb'),lbi=lb.querySelector('img'),lbp=lb.querySelector('p'),tiles=[...document.querySelectorAll('#mosaic button')];let li=0;
+function openLb(i){li=(i+tiles.length)%tiles.length;const b=tiles[li];lbi.src=b.querySelector('img').src;lbi.alt=b.querySelector('img').alt;lbp.innerHTML=b.dataset.c+'<small>'+b.dataset.s+'</small>';lb.classList.add('on');lenis.stop();gsap.fromTo(lbi,{scale:.94,opacity:0},{scale:1,opacity:1,duration:.35})}
+function closeLb(){lb.classList.remove('on');lenis.start()}
+tiles.forEach((b,i)=>b.onclick=()=>openLb(i));
+lb.querySelector('.x').onclick=closeLb;lb.querySelector('.pv').onclick=e=>{e.stopPropagation();openLb(li-1)};lb.querySelector('.nx').onclick=e=>{e.stopPropagation();openLb(li+1)};
+lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')openLb(li-1);if(e.key==='ArrowRight')openLb(li+1)});
+
+/* ---------- chalkboard strike-through ---------- */
+ScrollTrigger.create({trigger:'#chalk',start:'top 70%',once:true,onEnter:()=>gsap.to('#chalk li i',{width:'calc(100% + 12px)',duration:.35,ease:'power1.inOut',stagger:.22,delay:.4})});
 
 /* ---------- form ---------- */
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('fn').value.trim(),t=document.querySelector('[name=t]:checked').value,m=document.getElementById('fm').value.trim();
