@@ -176,7 +176,7 @@ footer b{color:var(--cream)}
 <body>
 
 <header class="hero" id="top">
-  <canvas id="run" aria-label="Animated horse and rider galloping across parkland and jumping cross-country fences"></canvas>
+  <canvas id="run" aria-label="Animated horse and rider galloping and leaping across the parkland"></canvas>
   <nav>
     <a class="logo" href="#top">Clonshire<span>.</span></a>
     <ul>
@@ -197,7 +197,6 @@ footer b{color:var(--cream)}
       <a class="btn" href="tel:+35361396770">Call 061 396 770</a>
     </div>
   </div>
-  <div class="hud" id="hud">Fence <b id="fn">1</b> · <span id="fname">The log pile</span></div>
 </header>
 
 <section class="park" id="park">
@@ -372,7 +371,7 @@ const FENCES=[['The log pile','log'],['The white rails','rail'],['The hedge','br
 let dist=0,frame=0,jump=null,fenceIdx=0,nextF=900,fences=[],clouds=[];
 for(let i=0;i<5;i++)clouds.push({x:Math.random(),y:.06+Math.random()*.16,s:.5+Math.random()*.6});
 function hill(x,a,b,c){return Math.sin(x*a)*b+Math.sin(x*a*2.3+c)*b*.45+Math.sin(x*a*.37+c*2)*b*.8}
-const fn=document.getElementById('fn'),fname=document.getElementById('fname');
+
 let heroOn=true;ScrollTrigger.create({trigger:'.hero',start:'top top',end:'bottom top',onToggle:s=>heroOn=s.isActive});
 function drawFence(type,x,gy,s){
   cx.save();cx.translate(x,gy);
@@ -407,15 +406,15 @@ function heroDraw(dt){
   const hw=FW*s*1.05,hh=FH*s*1.05;
   fences.forEach(f=>{f.x-=sp});fences=fences.filter(f=>f.x>-150);
   const ahead=fences.find(f=>!f.done&&f.x>hx);
-  if(!jump&&ahead&&ahead.x-hx<hw*.62){jump={t:0,f:ahead};ahead.done=true;fn.textContent=ahead.n;fname.textContent=ahead.t[0]}
+  if(!jump&&ahead&&ahead.x-hx<hw*.62){jump={t:0,f:ahead};ahead.done=true}
   let yoff=0,fi;
   if(jump){jump.t+=dt/620;if(jump.t>=1){jump=null}else{yoff=-Math.sin(Math.PI*jump.t)*hh*.42;fi=jump.t<.5?3:7}}
   if(fi===undefined){frame=(frame+dt*.0145)%NF;fi=Math.floor(frame)}
-  fences.forEach(f=>{if(f.x>hx-hw*.1)return;drawFence(f.t[1],f.x,gy,s*1.45)});
+  
   // shadow
   c.fillStyle='rgba(20,40,20,.28)';c.beginPath();c.ellipse(hx+hw*.48,gy+4,hw*.34*(1+yoff/hh*.6),6,0,0,7);c.fill();
   if(tint)c.drawImage(tint,fi*FW,0,FW,FH,hx,gy-hh+yoff+hh*.02,hw,hh);
-  fences.forEach(f=>{if(f.x>hx-hw*.1)drawFence(f.t[1],f.x,gy,s*1.45)});
+  
 }
 gsap.ticker.add((t,dt)=>{if(heroOn)heroDraw(Math.min(dt,50))});
 
