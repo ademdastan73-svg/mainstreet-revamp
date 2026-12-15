@@ -2,18 +2,38 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Foleys Forge · Wrought iron since 1845 · Dunshaughlin, Co. Meath</title>
-<meta name="description" content="Five generations of the Foley family have bent iron on Main Street, Dunshaughlin since 1845. Gates, railings, staircases, restorations and one-off pieces for homes and historic houses across Ireland.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Spectral:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@500&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<meta name="description" content="Five generations of the Foley family have bent iron in Dunshaughlin, Co. Meath since 1845. Gates, railings, staircases, restorations and one-off pieces for homes and historic houses across Ireland.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Foleys Forge · Wrought iron since 1845 · Dunshaughlin, Co. Meath">
+<meta property="og:description" content="Wrought iron gates, railings and staircases from the Foley family forge on Main Street, Dunshaughlin, Co. Meath. Five generations, since 1845.">
+<meta property="og:image" content="https://ademdastan73-svg.github.io/mainstreet-revamp/onizleme/foleys-forge/img/killeen.jpg">
+<meta property="og:image:width" content="951">
+<meta property="og:image:height" content="713">
+<meta property="og:image:alt" content="The wrought iron gates of Killeen Castle, County Meath, made by Foleys Forge">
+<meta property="og:url" content="https://ademdastan73-svg.github.io/mainstreet-revamp/onizleme/foleys-forge/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23140f0c'/%3E%3Cpath d='M10 26h34c0 0-2 8-12 9v7h6l3 8H23l3-8h6v-7c-12-1-20-4-22-9zM44 26h10c-2 4-6 5-10 4' fill='%23ff6a1a'/%3E%3C/svg%3E">
+<link rel="preload" href="vendor/fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Foleys Forge","description":"Family wrought iron forge in Dunshaughlin, Co. Meath, established 1845: gates, railings, staircases, restorations and one-off pieces.","url":"http://www.foleysforge.ie/","image":"https://ademdastan73-svg.github.io/mainstreet-revamp/onizleme/foleys-forge/img/killeen.jpg","telephone":"+35318259100","email":"info@foleysforge.ie","foundingDate":"1845","founder":{"@type":"Person","name":"William Foley"},"address":{"@type":"PostalAddress","streetAddress":"Main Street","addressLocality":"Dunshaughlin","addressRegion":"Co. Meath","addressCountry":"IE"},"areaServed":"Ireland","sameAs":["https://www.instagram.com/foleysforge/"]}
+</script>
 <style>
+@font-face{font-family:"Big Shoulders Display";font-style:normal;font-weight:600 900;font-display:swap;src:url(vendor/fonts/big-shoulders-display-latin.woff2) format("woff2")}
+@font-face{font-family:Spectral;font-style:normal;font-weight:400;font-display:swap;src:url(vendor/fonts/spectral-400-latin.woff2) format("woff2")}
+@font-face{font-family:Spectral;font-style:normal;font-weight:500;font-display:swap;src:url(vendor/fonts/spectral-500-latin.woff2) format("woff2")}
+@font-face{font-family:Spectral;font-style:italic;font-weight:400;font-display:swap;src:url(vendor/fonts/spectral-400-italic-latin.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:500;font-display:swap;src:url(vendor/fonts/jetbrains-mono-latin.woff2) format("woff2")}
+@font-face{font-family:Caveat;font-style:normal;font-weight:500 700;font-display:swap;src:url(vendor/fonts/caveat-latin.woff2) format("woff2")}
 :root{--coal:#140f0c;--iron:#2a2421;--ember:#ff6a1a;--hot:#ffb238;--brass:#c9a24a;--paper:#efe7da;--ink:#211a16;--blue:#1d3a5c}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 body{font-family:Spectral,Georgia,serif;font-size:19px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:hidden}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.vh{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 a{color:inherit}
 h1,h2,h3,.bs{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:900;letter-spacing:.01em;line-height:.95;text-transform:uppercase}
 .wrap{max-width:1240px;margin:0 auto;padding:0 32px}
@@ -25,7 +45,8 @@ h1,h2,h3,.bs{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:9
 .btn.ghost:hover{background:var(--paper);color:var(--coal)}
 
 /* nav */
-nav{position:absolute;top:0;left:0;right:0;z-index:10;padding:26px 0}
+nav{position:absolute;top:0;left:0;right:0;z-index:10;padding:26px 0;pointer-events:none}
+nav a{pointer-events:auto}
 nav .wrap{display:flex;justify-content:space-between;align-items:center}
 .logo{font:900 1.55rem "Big Shoulders Display",sans-serif;letter-spacing:.06em;color:var(--paper);text-decoration:none;text-transform:uppercase}
 .logo span{color:var(--ember)}
@@ -42,16 +63,19 @@ nav ul a:hover{color:var(--hot)}
 .hero h1 em{font-style:normal;color:var(--ember);text-shadow:0 0 40px rgba(255,106,26,.45)}
 .hero p.sub{font-size:clamp(1.05rem,1.5vw,1.3rem);max-width:30em;margin:26px 0 34px;color:#d8c9b7}
 .hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.heropause{position:absolute;left:32px;bottom:24px;z-index:3;display:inline-flex;align-items:center;gap:.5em;font:500 .74rem "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#d8c9b7;background:rgba(20,15,12,.6);border:1px solid #5b4f48;border-radius:2px;padding:.75em 1em;cursor:pointer;min-height:44px}
+@media (hover:hover){.heropause:hover{border-color:var(--hot);color:var(--hot)}}
+.heropause i{font-style:normal;font-size:.9rem}
 .hero .note{position:absolute;right:32px;bottom:26px;text-align:right;line-height:1.9;z-index:2;font:500 .72rem "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#8d7a6a}
 
 /* generations */
 .gens{background:var(--coal);color:var(--paper);padding:130px 0 120px}
 .gens h2{font-size:clamp(2.6rem,5.6vw,5rem);max-width:12em}
 .gens .lead{max-width:36em;color:#cdbca8;margin-top:22px}
-.rod{position:relative;margin:80px 0 50px;height:70px;touch-action:none;cursor:grab}
+.rod{position:relative;margin:80px 0 50px;height:70px;touch-action:pan-y;cursor:grab}
 .rod .bar{position:absolute;left:0;right:0;top:31px;height:8px;border-radius:4px;background:linear-gradient(90deg,#3a3330,#4a413c);box-shadow:inset 0 2px 0 rgba(255,255,255,.08)}
 .rod .heat{position:absolute;left:0;top:31px;height:8px;border-radius:4px;background:linear-gradient(90deg,#7a1a05,#ff6a1a 70%,#ffd27a);box-shadow:0 0 22px rgba(255,120,30,.7);width:0}
-.rod .node{position:absolute;top:0;transform:translateX(-50%);text-align:center;background:none;border:0;color:#9a8878;cursor:pointer;font:800 1.15rem "Big Shoulders Display",sans-serif;letter-spacing:.06em}
+.rod .node{position:absolute;top:0;min-width:44px;min-height:60px;transform:translateX(-50%);text-align:center;background:none;border:0;color:#9a8878;cursor:pointer;font:800 1.15rem "Big Shoulders Display",sans-serif;letter-spacing:.06em}
 .rod .node i{display:block;width:22px;height:22px;margin:24px auto 0;border-radius:50%;background:#3a3330;border:3px solid #5b4f48;transition:.3s}
 .rod .node.on{color:var(--hot)}
 .rod .node.on i{background:var(--hot);border-color:#fff1c8;box-shadow:0 0 20px var(--ember)}
@@ -60,13 +84,14 @@ nav ul a:hover{color:var(--hot)}
 .gen .ph{position:relative;aspect-ratio:4/3;border-radius:4px;overflow:hidden;background:#221a16}
 .gen .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.35) contrast(1.05);opacity:0;transition:opacity .6s}
 .gen .ph img.on{opacity:1}
-.gen .ph .none{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;opacity:0;transition:opacity .6s;color:#8d7a6a;text-align:center;padding:30px}
+.gen .ph .none{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;opacity:0;transition:opacity .6s;color:#a08d7c;text-align:center;padding:30px}
 .gen .ph .none.on{opacity:1}
 .gen .ph .none svg{width:58%;max-width:300px}
 .gen .ph figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 22px 16px;background:linear-gradient(transparent,rgba(0,0,0,.75));font-size:.88rem;font-style:italic;color:#e9dccb;z-index:2}
 .gen .tx h3{font-size:clamp(2rem,3.4vw,3rem);color:var(--paper)}
 .gen .tx .yr{font:500 .85rem "JetBrains Mono",monospace;color:var(--ember);letter-spacing:.14em;margin-bottom:12px}
 .gen .tx p{color:#d3c3b0;margin-top:16px}
+.gen .tx article{display:none}.gen .tx article.on{display:block}
 
 /* christy */
 .christy{background:var(--paper);padding:130px 0}
@@ -79,21 +104,22 @@ nav ul a:hover{color:var(--hot)}
 .road{margin:70px 0 0;position:relative}
 .road svg{width:100%;height:auto;overflow:visible}
 .road .lbl{display:flex;justify-content:space-between;font:800 1.05rem "Big Shoulders Display",sans-serif;letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
-.road .lbl small{display:block;font:500 .7rem "JetBrains Mono",monospace;letter-spacing:.12em;color:#8a7768}
-.road .miles{position:absolute;left:50%;top:-58px;transform:translateX(-50%);font:900 2.4rem "Big Shoulders Display",sans-serif;color:var(--ember)}
+.road .lbl small{display:block;font:500 .75rem "JetBrains Mono",monospace;letter-spacing:.12em;color:#6b5b4f}
+.road .miles{position:absolute;left:50%;top:-58px;transform:translateX(-50%);font:900 2.4rem "Big Shoulders Display",sans-serif;color:#9c3400}
 .pull{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.3;font-style:italic;border-left:4px solid var(--ember);padding-left:26px;margin:40px 0 0;max-width:22em}
 
 /* monkstown */
 .mk{background:#e4dacb;padding:120px 0}
 .mk .top{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:46px}
 .mk h2{font-size:clamp(2.4rem,5vw,4.4rem)}
-.cmp{position:relative;aspect-ratio:4/3;max-height:78vh;width:100%;border-radius:4px;overflow:hidden;touch-action:none;cursor:ew-resize;user-select:none;background:#222}
+.cmp{position:relative;aspect-ratio:4/3;max-height:78vh;width:100%;border-radius:4px;overflow:hidden;touch-action:pan-y;cursor:ew-resize;user-select:none;background:#222}
 .cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .cmp .a{clip-path:inset(0 50% 0 0)}
 .cmp .h{position:absolute;top:0;bottom:0;left:50%;width:4px;margin-left:-2px;background:var(--hot);box-shadow:0 0 18px var(--ember)}
 .cmp .h b{position:absolute;top:50%;left:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:var(--ember);display:flex;align-items:center;justify-content:center;color:#1a0d05;font:900 1.3rem "Big Shoulders Display";box-shadow:0 0 0 6px rgba(255,106,26,.25)}
 .cmp .t{position:absolute;top:18px;font:800 .95rem "Big Shoulders Display";letter-spacing:.14em;text-transform:uppercase;background:rgba(20,15,12,.75);color:var(--paper);padding:.4em .9em;border-radius:2px}
 .cmp .t.l{left:18px}.cmp .t.r{right:18px}
+.cmp:focus-within{outline:3px solid var(--hot);outline-offset:3px}
 .mk .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:40px}
 .mk .facts div{border-top:2px solid var(--ink);padding-top:14px;font-size:.98rem}
 .mk .facts b{display:block;font:900 1.5rem "Big Shoulders Display";text-transform:uppercase}
@@ -106,7 +132,7 @@ nav ul a:hover{color:var(--hot)}
 .bp .lead{max-width:38em;margin-top:20px;color:#bcd0e4}
 .bp .kick{color:#9fd0ff}
 .sheets{display:grid;grid-template-columns:repeat(6,1fr);gap:26px;margin-top:60px}
-.sheet{perspective:1600px;cursor:pointer;min-height:420px}
+.sheet{position:relative;perspective:1600px;cursor:pointer;min-height:420px}
 .sheet.w4{grid-column:span 4}.sheet.w2{grid-column:span 2}.sheet.w3{grid-column:span 3}
 .sheet .in{position:relative;width:100%;height:100%;min-height:420px;transition:transform .9s cubic-bezier(.6,.05,.25,1);transform-style:preserve-3d}
 .sheet.flip .in{transform:rotateY(180deg)}
@@ -116,10 +142,11 @@ nav ul a:hover{color:var(--hot)}
 .sheet .f .ti{position:absolute;left:24px;right:24px;bottom:22px;z-index:2}
 .sheet .f h3{font-size:clamp(1.7rem,2.6vw,2.4rem)}
 .sheet .f small{font:500 .72rem "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#9fd0ff}
-.sheet .f .flipme{position:absolute;top:16px;right:16px;z-index:2;font:500 .68rem "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;background:rgba(8,18,32,.7);padding:.5em .8em;border-radius:2px;border:1px solid rgba(159,208,255,.5)}
+.sheet .flipme{position:absolute;top:14px;right:14px;z-index:5;font:500 .74rem "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#e8f0f8;background:rgba(8,18,32,.78);padding:.7em .9em;min-height:40px;border-radius:2px;border:1px solid rgba(159,208,255,.6);cursor:pointer}
+.sheet .flipme:hover{border-color:#fff}
 .sheet .b{transform:rotateY(180deg);background:#173253;border:1px solid rgba(159,208,255,.55);padding:28px;display:flex;flex-direction:column}
-.sheet .b h3{font-size:1.6rem;margin-bottom:6px}
-.sheet .b .loc{font:500 .72rem "JetBrains Mono",monospace;letter-spacing:.12em;color:#9fd0ff;text-transform:uppercase;margin-bottom:16px}
+.sheet .b h3{font-size:1.6rem;margin-bottom:6px;padding-right:130px}
+.sheet .b .loc{font:500 .75rem "JetBrains Mono",monospace;letter-spacing:.12em;color:#9fd0ff;text-transform:uppercase;margin-bottom:16px}
 .sheet .b dl{display:grid;grid-template-columns:auto 1fr;gap:9px 16px;font-size:.92rem;align-content:start}
 .sheet .b dt{font:500 .74rem "JetBrains Mono",monospace;color:#9fd0ff;padding-top:4px;white-space:nowrap}
 .sheet .b dd{color:#e8f0f8;line-height:1.4}
@@ -141,11 +168,11 @@ nav ul a:hover{color:var(--hot)}
 .wx{margin-top:28px;display:flex;gap:28px;flex-wrap:wrap}
 .wx div{border-top:2px solid var(--ink);padding-top:10px;min-width:120px}
 .wx b{display:block;font:900 2rem "Big Shoulders Display"}
-.wx span{font:500 .7rem "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#7a6658}
+.wx span{font:500 .75rem "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#6b5b4f}
 .figs{display:flex;gap:10px;margin-top:26px;flex-wrap:wrap}
 .figs button{font:800 .95rem "Big Shoulders Display";letter-spacing:.1em;text-transform:uppercase;padding:.6em 1.1em;border:2px solid var(--ink);background:none;border-radius:2px;cursor:pointer;color:var(--ink)}
 .figs button.on{background:var(--ink);color:var(--paper)}
-.wxnote{font-size:.82rem;font-style:italic;color:#7a6658;margin-top:14px}
+.wxnote{font-size:.82rem;font-style:italic;color:#6b5b4f;margin-top:14px}
 
 /* homes */
 .homes{background:var(--coal);color:var(--paper);padding:130px 0 110px;overflow:hidden}
@@ -160,7 +187,9 @@ nav ul a:hover{color:var(--hot)}
 .rail figure:hover img{transform:scale(1.05)}
 .rail figcaption{margin-top:14px;font:800 1.2rem "Big Shoulders Display";letter-spacing:.06em;text-transform:uppercase}
 .rail figcaption small{display:block;font:400 .9rem Spectral,serif;text-transform:none;letter-spacing:0;color:#a8968a;margin-top:2px}
-.railhint{font:500 .72rem "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#8d7a6a;margin-top:26px;padding:0 32px}
+.railhint{display:flex;align-items:center;gap:16px;font:500 .75rem "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#a8968a;margin-top:26px;padding:0 32px}
+.railhint button{width:46px;height:46px;border-radius:50%;border:2px solid #6b5b4f;background:none;color:var(--paper);font-size:1.1rem;cursor:pointer}
+.railhint button:hover{border-color:var(--hot);color:var(--hot)}
 
 /* quote */
 .quote{background:var(--ember);color:#1a0d05;padding:110px 0}
@@ -172,7 +201,8 @@ nav ul a:hover{color:var(--hot)}
 .comm .grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
 .comm h2{font-size:clamp(2.4rem,5vw,4.4rem)}
 .comm dl{display:grid;grid-template-columns:120px 1fr;gap:16px 20px;margin-top:36px;font-size:1.02rem}
-.comm dt{font:500 .74rem "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#7a6658;padding-top:5px}
+.comm dt{font:500 .75rem "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#6b5b4f;padding-top:14px}
+.comm dd a{display:inline-block;padding:10px 0}
 form{background:#fff;border-radius:4px;padding:34px;box-shadow:0 30px 60px -30px rgba(40,20,10,.35)}
 form h3{font-size:1.9rem;margin-bottom:6px}
 form p{font-size:.95rem;color:#6b5b4f;margin-bottom:20px}
@@ -182,13 +212,14 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--ember);border-co
 textarea{min-height:110px;resize:vertical}
 .types{display:flex;flex-wrap:wrap;gap:8px}
 .types label{margin:0;text-transform:none;letter-spacing:0;font:500 .95rem Spectral,serif;color:var(--ink);cursor:pointer}
-.types input{display:none}
-.types span{display:inline-block;padding:.45em .9em;border:1.5px solid #cfc2b1;border-radius:2px}
+.types input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.types input:focus-visible+span{outline:3px solid var(--ember);outline-offset:2px}
+.types span{display:inline-block;padding:.6em .95em;border:1.5px solid #cfc2b1;border-radius:2px}
 .types input:checked+span{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 form .btn{margin-top:24px;width:100%;justify-content:center}
 .shop{margin-top:40px;border-radius:4px;overflow:hidden;position:relative}
 .shop img{aspect-ratio:16/10;object-fit:cover;width:100%}
-footer{background:var(--coal);color:#8d7a6a;padding:50px 0;font-size:.85rem}
+footer{background:var(--coal);color:#a8968a;padding:50px 0;font-size:.85rem}
 footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
 footer b{color:var(--paper);font:900 1.2rem "Big Shoulders Display";letter-spacing:.06em;text-transform:uppercase}
 
@@ -214,7 +245,7 @@ input[type=range].hr{-webkit-appearance:none;appearance:none;width:100%;height:1
 input[type=range].hr::-webkit-slider-thumb{-webkit-appearance:none;width:34px;height:34px;border-radius:50%;background:var(--paper);border:5px solid #140f0c;box-shadow:0 0 0 2px var(--paper),0 6px 14px rgba(0,0,0,.5);cursor:grab}
 input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:var(--paper);border:5px solid #140f0c;cursor:grab}
 .strike{margin-top:18px;color:var(--paper)}
-.scale{display:flex;justify-content:space-between;font:500 .66rem "JetBrains Mono",monospace;color:#7d6b5e;letter-spacing:.08em}
+.scale{display:flex;justify-content:space-between;font:500 .72rem "JetBrains Mono",monospace;color:#a8968a;letter-spacing:.08em}
 
 /* workshop */
 .shop-s{background:var(--paper);padding:120px 0}
@@ -233,7 +264,9 @@ input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;
 .lb p{color:var(--paper);font:800 1.2rem "Big Shoulders Display";letter-spacing:.08em;text-transform:uppercase;margin-top:18px;text-align:center}
 .lb p small{display:block;font:400 .95rem Spectral,serif;text-transform:none;letter-spacing:0;color:#bfae9c;margin-top:4px}
 .lb .x,.lb .pv,.lb .nx{position:absolute;background:none;border:2px solid #6b5b4f;color:var(--paper);width:52px;height:52px;border-radius:50%;font-size:1.3rem;cursor:pointer}
-.lb .x{top:22px;right:22px}.lb .pv{left:22px;top:50%}.lb .nx{right:22px;top:50%}
+.lb .x{top:22px;right:22px}
+.lb .x,.lb .pv,.lb .nx,.railhint button{font-family:inherit;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}.lb .pv{left:22px;top:50%}.lb .nx{right:22px;top:50%}
 
 /* chalkboard */
 .chalk{margin:70px 32px 0;background:#23282a;background-image:radial-gradient(120% 90% at 30% 20%,#2e3537,#1d2123);border:14px solid #5a3d27;border-radius:6px;box-shadow:inset 0 0 60px rgba(0,0,0,.5),0 30px 60px -20px rgba(0,0,0,.6);padding:36px 40px 30px;color:#eceae4;font-family:Caveat,cursive;max-width:1176px}
@@ -246,25 +279,32 @@ input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;
 .mkt{display:flex;gap:10px;margin-bottom:18px}
 .mkt button{font:800 .95rem "Big Shoulders Display";letter-spacing:.1em;text-transform:uppercase;padding:.55em 1.1em;border:2px solid var(--ink);background:none;border-radius:2px;cursor:pointer;color:var(--ink)}
 .mkt button.on{background:var(--ink);color:var(--paper)}
-.rv{opacity:0}
+.js .rv{opacity:0}
+.christy .kick,.mk .kick,.shop-s .kick,.vane .kick,.comm .kick{color:#9c3400}
 @media (max-width:900px){
   body{font-size:17.5px}
   .wrap{padding:0 20px}
   nav ul{display:none}
-  .hero{align-items:flex-start;padding-top:120px}
+  .hero{align-items:flex-start;padding-top:120px;padding-bottom:250px}
   .hero .note{display:none}
+  .heropause{left:auto;right:12px;bottom:auto;top:27px;padding:.6em .5em;border-color:transparent;background:none;font-size:.66rem;color:#bfae9c;min-width:44px;justify-content:center}
+  .heropause i{font-size:.8rem}
   .gen,.christy .grid,.mk .top,.vane .grid,.homes .top,.comm .grid{grid-template-columns:1fr;gap:34px}
   .gen{min-height:0}
   .rod{margin:70px 22px 40px}.rod .node span{font-size:.92rem}
   .sheets{grid-template-columns:1fr}
   .sheet.w4,.sheet.w2,.sheet.w3{grid-column:auto}
-  .sheet,.sheet .in{min-height:460px}
+  .sheet,.sheet .in{min-height:580px}
+  .sheet .b{overflow:auto;padding:24px 22px}
+  .big3{gap:8px}.big3 div{padding:10px 4px;min-width:0}.big3 b{font-size:1.7rem}.big3 span{letter-spacing:.04em}
+  .sheet .b h3{padding-right:0;margin-top:44px}
   .mk .facts{grid-template-columns:1fr}
   .comm dl{grid-template-columns:1fr;gap:4px}
   .comm dd{margin-bottom:12px}
   form{padding:24px}
   .rail{padding:0 20px}
   .railhint{padding:0 20px}
+  .rod .node{min-width:40px}
   .road .miles{font-size:1.8rem}
   .heat-s .grid,.shop-s .top{grid-template-columns:1fr;gap:34px}
   .mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
@@ -274,7 +314,8 @@ input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;
   .chalk li{font-size:1.45rem}
   .lb .pv,.lb .nx{top:auto;bottom:22px}
 }
-@media (prefers-reduced-motion:reduce){.rv{opacity:1!important}}
+@media (max-width:359px){.heropause span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1!important}.sheet .in{transition:none}.rail figure img,.mosaic button img{transition:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -289,11 +330,13 @@ input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;
   <div class="wrap">
     <div class="kick">Main Street · Dunshaughlin · Co. Meath · Est. 1845</div>
     <h1>Bending iron <em>since 1845.</em></h1>
-    <p class="sub">Five generations of Foleys have worked the same forge on Main Street. Gates for castles, railings rescued from the scrapyard, and a new post box for the house down the road.</p>
+    <p class="sub">Wrought iron gates, railings and staircases, hand-forged by five generations of the Foley family in Dunshaughlin, Co. Meath. Gates for castles, railings rescued from the scrapyard, and a new post box for the house down the road.</p>
     <div class="cta"><a class="btn hot" href="#commission">Commission a piece</a><a class="btn ghost" href="tel:+35318259100">Call 01 825 9100</a></div>
   </div>
+  <button class="heropause" id="heropause" type="button" aria-pressed="false"><i aria-hidden="true">❚❚</i><span>Pause the fire</span></button>
   <div class="note"><span id="glbl">Now forging · Georgian spear-top gate</span><br>Move over the iron · it's still hot</div>
 </header>
+<main>
 
 <section class="gens" id="family">
   <div class="wrap">
@@ -309,13 +352,19 @@ input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;
           <svg viewBox="0 0 300 170" fill="none" stroke="#8d7a6a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M40 70h170c0 0-6 22-40 26v18h22l8 22H72l8-22h22V96C70 92 46 84 40 70z"/><path d="M210 70h40c-6 10-20 14-40 12"/><path d="M128 40l-8 22M150 34l-2 24M172 40l6 20" stroke="#ff6a1a"/></svg>
           <span>No camera came to Dunshaughlin in 1845.<br>Just a shed, a forge fire and an anvil.</span>
         </div>
-        <img data-i="1" src="img/christopher.jpg" alt="Christopher Foley, circa 1890" style="object-position:50% 30%">
-        <img data-i="2" src="img/gaa.jpg" alt="Patrick 'The Gaa' Foley with his motorcycle, circa 1920">
-        <img data-i="3" src="img/shoeing.jpg" alt="Young Christy Foley shoeing a horse while his little sister Mary holds the reins">
-        <img data-i="4" src="img/workshop-scroll.jpg" alt="A wrought iron scroll gate in production in the Foleys Forge workshop">
-        <figcaption id="gcap"></figcaption>
+        <img loading="lazy" decoding="async" width="519" height="817" data-i="1" src="img/christopher.webp" alt="Christopher Foley, circa 1890" style="object-position:50% 30%">
+        <img loading="lazy" decoding="async" width="1100" height="776" data-i="2" src="img/gaa.webp" alt="Patrick 'The Gaa' Foley with his motorcycle, circa 1920">
+        <img loading="lazy" decoding="async" width="1100" height="752" data-i="3" src="img/shoeing.webp" alt="Young Christy Foley shoeing a horse while his little sister Mary holds the reins">
+        <img loading="lazy" decoding="async" width="768" height="1024" data-i="4" src="img/workshop-scroll.webp" alt="A wrought iron scroll gate in production in the Foleys Forge workshop">
+        <figcaption id="gcap" style="display:none"></figcaption>
       </figure>
-      <div class="tx"><div class="yr" id="gyr"></div><h3 id="gti"></h3><p id="gtx"></p></div>
+      <div class="tx" id="gtx">
+        <article data-g="0" data-cap="" class="on"><div class="yr">1845</div><h3>William Foley</h3><p>Christy Foley's great-grandfather builds a shed with a forge fire and an anvil. In those days the man who could bend steel was at the centre of village life.</p></article>
+        <article data-g="1" data-cap="Christopher Foley, around 1890."><div class="yr">c. 1890</div><h3>Christopher Foley</h3><p>Horses to shoe, wheels to mend. Christopher keeps the forge busy and hands on a thriving local business at the turn of the century.</p></article>
+        <article data-g="2" data-cap="Patrick “The Gaa” Foley with his prized motorcycle, around 1920."><div class="yr">c. 1920</div><h3>Patrick “The Gaa” Foley</h3><p>Christopher's son takes over at the dawn of the twentieth century, and has a prized motorcycle to show for it.</p></article>
+        <article data-g="3" data-cap="Christy in the early years, shoeing a horse while little sister Mary holds the reins."><div class="yr">c. 1950</div><h3>Christy Foley</h3><p>The Gaa's eldest son trains in decorative wrought ironwork, the start of what became Ireland's most celebrated art metal works, and wins the An Tóstal Shield with a fire screen he made at night.</p></article>
+        <article data-g="4" data-cap="A scroll gate in production at the forge."><div class="yr">1980s →</div><h3>Paul &amp; Mark Foley</h3><p>Christy's sons carry the work forward: castles and churches, period restorations, and gates, railings and one-off pieces for homeowners.</p></article>
+      </div>
     </div>
   </div>
 </section>
@@ -325,7 +374,7 @@ input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;
   <div class="wrap">
     <div class="grid">
       <div>
-        <div class="shield rv"><img src="img/shield.jpg" alt="Christy Foley receives the An Tóstal Shield, with his brother Seamus, circa 1950"></div>
+        <div class="shield rv"><img loading="lazy" decoding="async" width="1024" height="748" src="img/shield.webp" alt="Christy Foley receives the An Tóstal Shield, with his brother Seamus, circa 1950"></div>
         <div class="cap">Christy Foley receives the An Tóstal Shield, with his brother Seamus, around 1950.</div>
       </div>
       <div>
@@ -373,17 +422,18 @@ input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;
       <div><div class="kick rv">Monkstown, Dublin</div><h2 class="rv">Rescued from the scrapyard.</h2></div>
       <p class="rv">Edwardian gates and railings, so badly damaged they were nearly thrown away. Every piece was sandblasted and put back together, and new sections were forged to replace the parts that had rusted through. Drag to see them before and after.</p>
     </div>
-    <div class="mkt rv" id="mkt"><button class="on" data-a="img/mk-after.jpg" data-b="img/mk-before.jpg">The gate</button><button data-a="img/mk-after2.jpg" data-b="img/mk-broken2.jpg">The railings</button></div>
+    <div class="mkt rv" id="mkt"><button class="on" data-a="img/mk-after.webp" data-b="img/mk-before.webp">The gate</button><button data-a="img/mk-after2.webp" data-b="img/mk-broken2.webp">The railings</button></div>
     <div class="cmp rv" id="cmp">
-      <img id="cmpA" src="img/mk-after.jpg" alt="The Monkstown gates and railings restored">
-      <img id="cmpB" class="a" src="img/mk-before.jpg" alt="The Monkstown ironwork before restoration, broken and rusted">
+      <img loading="lazy" decoding="async" width="1000" height="750" id="cmpA" src="img/mk-after.webp" alt="The Monkstown gates and railings restored">
+      <img loading="lazy" decoding="async" width="1000" height="750" id="cmpB" class="a" src="img/mk-before.webp" alt="The Monkstown ironwork before restoration, broken and rusted">
       <div class="h"><b>⇆</b></div>
       <span class="t l">Before</span><span class="t r">After</span>
+      <input class="vh" id="cmpr" type="range" min="0" max="100" value="85" aria-label="Before and after: move to compare the restored ironwork">
     </div>
     <div class="facts">
-      <div class="rv"><b>6 × 2 m</b>Edwardian double gate, now with remote opening, keypad and intercom</div>
+      <div class="rv"><b>Edwardian</b>Double gate and railings, saved from the scrapyard</div>
       <div class="rv"><b>Sandblasted</b>Taken apart, cleaned back to bare iron and reassembled</div>
-      <div class="rv"><b>Powder coated</b>For a long life outdoors, with very little upkeep</div>
+      <div class="rv"><b>Protected for outdoors</b>Galvanised and painted or powder coated, for a long life with little upkeep</div>
     </div>
   </div>
 </section>
@@ -392,33 +442,33 @@ input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;
   <div class="wrap">
     <div class="kick rv">Major projects</div>
     <h2 class="rv">We speak the language of architects.</h2>
-    <p class="lead rv">Georgian, Edwardian or something nobody has drawn before. Send the plans and every piece is made to fit to the millimetre. Tap a sheet to turn it over.</p>
+    <p class="lead rv">Georgian, Edwardian or something nobody has drawn before. For over a hundred years the forge has worked alongside some of Ireland's finest architects and builders. Tap a sheet to turn it over.</p>
     <div class="sheets">
-      <div class="sheet w4 rv"><div class="in">
-        <div class="f"><img src="img/killeen.jpg" alt="Killeen Castle, County Meath"><span class="flipme">Turn over ↻</span><div class="ti"><small>Killeen, Co. Meath</small><h3>Killeen Castle</h3></div></div>
+      <div class="sheet w4 rv"><button class="flipme" type="button" aria-pressed="false">Turn over ↻</button><div class="in">
+        <div class="f"><img loading="lazy" decoding="async" width="951" height="713" src="img/killeen.webp" alt="Killeen Castle, County Meath"><div class="ti"><small>Killeen, Co. Meath</small><h3>Killeen Castle</h3></div></div>
         <div class="b"><h3>Killeen Castle</h3><div class="loc">Killeen Road · Co. Meath</div>
-          <div class="big3"><div><b data-n="18">0</b><span>months</span></div><div><b data-n="2000">0</b><span>hours +</span></div><div><b data-n="120">0</b><span>m of railing</span></div></div>
+          <div class="big3"><div><b data-n="18">18</b><span>months</span></div><div><b data-n="2000">2,000</b><span>hours +</span></div><div><b data-n="120">120</b><span>m of railing</span></div></div>
           <dl><dt>MAIN GATE</dt><dd>6 × 3 m Georgian double gate, remote opening, keypad, intercom</dd><dt>STAIRCASE</dt><dd>1.5 m wide, 6 m high, balustrade picked out in gold leaf</dd><dt>GOLF</dt><dd>Custom tee markers and wrought iron torches</dd></dl>
           <div class="dim">ALL EXTERNAL WORK POWDER COATED</div></div>
       </div></div>
-      <div class="sheet w2 rv"><div class="in">
-        <div class="f"><img src="img/brooch.jpg" alt="The Virginia Brooch sculpture in Virginia, Co. Cavan"><span class="flipme">Turn over ↻</span><div class="ti"><small>Virginia, Co. Cavan</small><h3>The Virginia Brooch</h3></div></div>
+      <div class="sheet w2 rv"><button class="flipme" type="button" aria-pressed="false">Turn over ↻</button><div class="in">
+        <div class="f"><img loading="lazy" decoding="async" width="403" height="716" src="img/brooch.webp" alt="The Virginia Brooch sculpture in Virginia, Co. Cavan"><div class="ti"><small>Virginia, Co. Cavan</small><h3>The Virginia Brooch</h3></div></div>
         <div class="b"><h3>The Virginia Brooch</h3><div class="loc">Unveiled 11 November 2018</div>
-          <p>A giant metal copy of a silver Viking-age brooch from around 900 AD, found on the shore of Lough Ramor. The original is just 19.7 cm long and is kept by the National Museum of Ireland.</p>
+          <p>A giant metal copy of a silver brooch from around 900 AD, found on the shore of Lough Ramor and decorated in the Viking-influenced style of its day. The original is just 19.7 cm long and is kept by the National Museum of Ireland.</p>
           <dl style="margin-top:14px"><dt>FOR</dt><dd>Virginia Development Association, with grant aid from Cavan County Council</dd><dt>METAL</dt><dd>Galvanised mild steel and stainless steel</dd></dl>
           <div class="dim">GUNMETAL GREY + ARCTIC SILVER</div></div>
       </div></div>
-      <div class="sheet w3 rv"><div class="in">
-        <div class="f"><img src="img/spiral.jpg" alt="Wrought iron spiral staircase at a Shrewsbury Road residence" style="object-position:50% 40%"><span class="flipme">Turn over ↻</span><div class="ti"><small>Dublin 4</small><h3>Shrewsbury Road</h3></div></div>
+      <div class="sheet w3 rv"><button class="flipme" type="button" aria-pressed="false">Turn over ↻</button><div class="in">
+        <div class="f"><img loading="lazy" decoding="async" width="1000" height="750" src="img/spiral.webp" alt="Wrought iron spiral staircase at a Shrewsbury Road residence" style="object-position:50% 40%"><div class="ti"><small>Dublin 4</small><h3>Shrewsbury Road</h3></div></div>
         <div class="b"><h3>Shrewsbury Road</h3><div class="loc">A period residence · Dublin</div>
-          <div class="big3"><div><b data-n="23">0</b><span>spiral steps</span></div><div><b data-n="125">0</b><span>wine bottles</span></div><div><b data-n="5">0</b><span>garden arches</span></div></div>
+          <div class="big3"><div><b data-n="23">23</b><span>spiral steps</span></div><div><b data-n="125">125</b><span>wine bottles</span></div><div><b data-n="5">5</b><span>garden arches</span></div></div>
           <dl><dt>GATES</dt><dd>6 × 2 m Edwardian double gate and railings</dd><dt>STAIRS</dt><dd>External spiral, 2 m across and 3 m high, with a locking gate</dd><dt>GARDEN</dt><dd>Pointed arches with built-in planters for climbing flowers</dd></dl></div>
       </div></div>
-      <div class="sheet w3 rv"><div class="in">
-        <div class="f"><img src="img/burke.jpg" alt="Restored arched pedestrian gateway at Burke Place, Dublin"><span class="flipme">Turn over ↻</span><div class="ti"><small>Ceannt Fort, Dublin</small><h3>Burke Place Arch</h3></div></div>
+      <div class="sheet w3 rv"><button class="flipme" type="button" aria-pressed="false">Turn over ↻</button><div class="in">
+        <div class="f"><img loading="lazy" decoding="async" width="864" height="1152" src="img/burke.webp" alt="Restored arched pedestrian gateway at Burke Place, Dublin"><div class="ti"><small>Ceannt Fort, Dublin</small><h3>Burke Place Arch</h3></div></div>
         <div class="b"><h3>Burke Place Arch</h3><div class="loc">Ceannt Fort · Dublin</div>
-          <p>New life for an old walkway entrance: an arched pedestrian gateway, with wrought iron flowers forged one petal at a time.</p>
-          <div class="big3" style="margin-top:18px"><div><b data-n="10">0</b><span>feet wide</span></div><div><b data-n="16">0</b><span>feet high</span></div><div><b>1</b><span>arch</span></div></div>
+          <p>An arched wrought iron pedestrian gateway for Burke Place, at Ceannt Fort in Dublin.</p>
+          <div class="big3" style="margin-top:18px"><div><b data-n="10">10</b><span>feet wide</span></div><div><b data-n="16">16</b><span>feet high</span></div><div><b>1</b><span>arch</span></div></div>
           <div class="dim">ARCHED PEDESTRIAN GATEWAY</div></div>
       </div></div>
     </div>
@@ -432,20 +482,19 @@ input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;
       <p class="rv">Gates laid out on the floor half-finished, a latch being fitted, torches and tee markers for a golf course, scrolls waiting for their bars. Tap any photo to see it larger.</p>
     </div>
     <div class="mosaic" id="mosaic">
-      <button class="t2 rv" data-c="Killeen gates in progress" data-s="Quatrefoil panels laid out before assembly"><img src="img/k-progress.jpg" alt="Killeen Castle gates in progress on the workshop floor"><span>Killeen gates, in progress</span></button>
-      <button class="w2 rv" data-c="The latch" data-s="Killeen Castle main gate"><img src="img/latch.jpg" alt="Wrought iron gate latch at Killeen Castle"><span>The latch</span></button>
-      <button class="t2 rv" data-c="Wrought iron torch" data-s="Made for Killeen Castle"><img src="img/torch.jpg" alt="Wrought iron torch bracket"><span>Torch bracket</span></button>
-      <button class="rv" data-c="Tee markers" data-s="Custom-made for the Killeen Castle golf course"><img src="img/tee.jpg" alt="Custom golf tee markers"><span>Tee markers</span></button>
-      <button class="rv" data-c="Gate detail" data-s="Killeen Castle"><img src="img/killeen-detail.jpg" alt="Detail of the Killeen Castle gate"><span>Gate detail</span></button>
-      <button class="w2 rv" data-c="Railing detail" data-s="Finished, painted and fitted"><img src="img/railing-detail.jpg" alt="Wrought iron railing detail"><span>Railing detail</span></button>
-      <button class="rv" data-c="Culmullen Church" data-s="St Martin of Tours, Co. Meath"><img src="img/culmullen.jpg" alt="Gate at Culmullen church yard"><span>Culmullen Church</span></button>
-      <button class="rv" data-c="Notice board" data-s="Culmullen community notices"><img src="img/notice.jpg" alt="Wrought iron community notice board at Culmullen"><span>Notice board</span></button>
-      <button class="w2 rv" data-c="Scroll gate" data-s="Ready for the paint shop"><img src="img/scroll-gate.jpg" alt="Wrought iron scroll gate"><span>Scroll gate</span></button>
-      <button class="w2 rv" data-c="Arched entrance" data-s="Wrought iron gate in a stone surround"><img src="img/arch-gate.jpg" alt="Arched wrought iron gate in a stone surround"><span>Arched entrance</span></button>
+      <button class="t2 rv" data-c="Killeen gates in progress" data-s="Quatrefoil panels laid out before assembly"><img loading="lazy" decoding="async" width="1000" height="750" src="img/k-progress.webp" alt="Killeen Castle gates in progress on the workshop floor"><span>Killeen gates, in progress</span></button>
+      <button class="w2 rv" data-c="The latch" data-s="Killeen Castle main gate"><img loading="lazy" decoding="async" width="1000" height="750" src="img/latch.webp" alt="Wrought iron gate latch at Killeen Castle"><span>The latch</span></button>
+      <button class="t2 rv" data-c="Wrought iron torch" data-s="Made for Killeen Castle"><img loading="lazy" decoding="async" width="750" height="1000" src="img/torch.webp" alt="Wrought iron torch bracket"><span>Torch bracket</span></button>
+      <button class="rv" data-c="Tee markers" data-s="Custom-made for the Killeen Castle golf course"><img loading="lazy" decoding="async" width="1000" height="750" src="img/tee.webp" alt="Custom golf tee markers"><span>Tee markers</span></button>
+      <button class="rv" data-c="Gate detail" data-s="Killeen Castle"><img loading="lazy" decoding="async" width="600" height="800" src="img/killeen-detail.webp" alt="Detail of the Killeen Castle gate"><span>Gate detail</span></button>
+      <button class="w2 rv" data-c="Railing detail" data-s="Wrought iron railings"><img loading="lazy" decoding="async" width="1000" height="828" src="img/railing-detail.webp" alt="Wrought iron railing detail"><span>Railing detail</span></button>
+      <button class="rv" data-c="Culmullen Church" data-s="St Martin of Tours, Co. Meath"><img loading="lazy" decoding="async" width="1000" height="589" src="img/culmullen.webp" alt="Gate at Culmullen church yard"><span>Culmullen Church</span></button>
+      <button class="rv" data-c="Notice board" data-s="Culmullen community notices"><img loading="lazy" decoding="async" width="682" height="800" src="img/notice.webp" alt="Wrought iron community notice board at Culmullen"><span>Notice board</span></button>
+      <button class="w2 rv" data-c="Scroll gate" data-s="From the workshop"><img loading="lazy" decoding="async" width="1000" height="750" src="img/scroll-gate.webp" alt="Wrought iron scroll gate"><span>Scroll gate</span></button>
+      <button class="w2 rv" data-c="Arched entrance" data-s="Wrought iron gate in a stone surround"><img loading="lazy" decoding="async" width="1000" height="750" src="img/arch-gate.webp" alt="Arched wrought iron gate in a stone surround"><span>Arched entrance</span></button>
     </div>
   </div>
 </section>
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" aria-label="Close">✕</button><button class="pv" aria-label="Previous">←</button><img alt=""><p></p><button class="nx" aria-label="Next">→</button></div>
 
 <section class="vane">
   <div class="wrap"><div class="grid">
@@ -467,7 +516,7 @@ input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;
         <path d="M0 230V-40" stroke="#211a16" stroke-width="9" stroke-linecap="round"/>
         <circle cy="96" r="13" fill="#211a16"/><circle cy="-40" r="11" fill="#211a16"/>
         <g transform="translate(0,-40)"><g id="vane">
-          <g id="v-horse"><image href="img/gallop.png" x="-84" y="-150" width="1844" height="110" style="filter:brightness(0)" clip-path="url(#hclip)"/></g>
+          <g id="v-horse"><image href="img/gallop.webp" x="-84" y="-150" width="1844" height="110" style="filter:brightness(0)" clip-path="url(#hclip)"/></g>
           <g id="v-ship" style="display:none" fill="#211a16"><path d="M-80-40h130l-20 22h-92z" transform="translate(0,-4)"/><path d="M-22-46v-108M22-46v-88" stroke="#211a16" stroke-width="5"/><path d="M-26-146l-50 92h50zM-18-150l38 96h-38zM20-130l38 76h-38z"/><path d="M-22-156l22 7-22 7z" fill="#ff6a1a"/></g>
           <path d="M0-4v-38" stroke="#211a16" stroke-width="6"/>
           <g stroke="#211a16" stroke-width="7" stroke-linecap="round" fill="#211a16"><path d="M-160 0H140"/><path d="M178 0l-40-22v44z" stroke-width="3" stroke-linejoin="round"/><path d="M-160 0l-32-28h28l20 28-20 28h-28z" stroke-width="3" stroke-linejoin="round"/></g>
@@ -481,23 +530,23 @@ input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;
 <section class="homes" id="homes">
   <div class="wrap"><div class="top">
     <div><div class="kick rv">For homes just like yours</div><h2 class="rv">Turn your home into a castle.</h2></div>
-    <p class="rv">Most of what leaves the forge isn't for castles at all. It's a gate for a garden, a fender to keep small children safe from the fire, a staircase, a sign with the family name on it. Thousands of one-off pieces, each made for one house.</p>
+    <p class="rv">Most of what leaves the forge isn't for castles at all. It's a gate for a garden, a child-safe fender for the fire, a feature staircase, a new post box. Thousands of one-off pieces, made for homes just like yours.</p>
   </div></div>
   <div class="rail" id="rail">
-    <figure><div class="im"><img src="img/rose-gate.jpg" alt="Wrought iron rose gate"></div><figcaption>Garden gates<small>Rose scrolls on a side entrance</small></figcaption></figure>
-    <figure><div class="im"><img src="img/stair.jpg" alt="Wrought iron staircase railing with brass knob"></div><figcaption>Staircases<small>Hand-forged balusters, brass newel</small></figcaption></figure>
-    <figure><div class="im"><img src="img/vane.jpg" alt="Weathervane with horse and rider"></div><figcaption>Weathervanes<small>Your silhouette, cut in steel</small></figcaption></figure>
-    <figure><div class="im"><img src="img/candelabra.jpg" alt="Wrought iron candelabra and wine holder"></div><figcaption>Candelabras<small>And the odd wine bottle holder</small></figcaption></figure>
-    <figure><div class="im"><img src="img/flowers.jpg" alt="Forged wrought iron flowers"></div><figcaption>Flowers &amp; leaves<small>Forged petal by petal</small></figcaption></figure>
-    <figure><div class="im"><img src="img/wine.jpg" alt="Wrought iron wine rack"></div><figcaption>Wine racks<small>This one holds 125 bottles</small></figcaption></figure>
-    <figure><div class="im"><img src="img/balustrade.jpg" alt="Wrought iron balustrade on stairs"></div><figcaption>Balconies &amp; balustrades<small>Inside or out</small></figcaption></figure>
-    <figure><div class="im"><img src="img/sign.jpg" alt="Foleys Forge wrought iron sign with horse silhouette"></div><figcaption>Signs &amp; silhouettes<small>Like our own, over the yard</small></figcaption></figure>
-    <figure><div class="im"><img src="img/postbox.jpg" alt="Post box"></div><figcaption>Post boxes<small>Strong, secure and built for rain</small></figcaption></figure>
-    <figure><div class="im"><img src="img/baroque.jpg" alt="Baroque wrought iron gates at a driveway"></div><figcaption>Driveway gates<small>Baroque, Georgian, Art Deco…</small></figcaption></figure>
+    <figure><div class="im"><img loading="lazy" decoding="async" width="607" height="900" src="img/rose-gate.webp" alt="Wrought iron rose gate"></div><figcaption>Garden gates<small>Rose scrolls on a side entrance</small></figcaption></figure>
+    <figure><div class="im"><img loading="lazy" decoding="async" width="673" height="900" src="img/stair.webp" alt="Wrought iron staircase railing with brass knob"></div><figcaption>Staircases<small>Hand-forged balusters, brass newel</small></figcaption></figure>
+    <figure><div class="im"><img loading="lazy" decoding="async" width="900" height="675" src="img/vane.webp" alt="Weathervane with horse and rider"></div><figcaption>Weathervanes<small>Your silhouette, cut in steel</small></figcaption></figure>
+    <figure><div class="im"><img loading="lazy" decoding="async" width="900" height="646" src="img/candelabra.webp" alt="Wrought iron candelabra and wine holder"></div><figcaption>Candelabras<small>And the odd wine bottle holder</small></figcaption></figure>
+    <figure><div class="im"><img loading="lazy" decoding="async" width="723" height="760" src="img/flowers.webp" alt="Forged wrought iron flowers"></div><figcaption>Flowers &amp; leaves<small>In wrought iron</small></figcaption></figure>
+    <figure><div class="im"><img loading="lazy" decoding="async" width="675" height="900" src="img/wine.webp" alt="Wrought iron wine rack"></div><figcaption>Wine racks<small>This one holds 125 bottles</small></figcaption></figure>
+    <figure><div class="im"><img loading="lazy" decoding="async" width="900" height="675" src="img/balustrade.webp" alt="Wrought iron balustrade on stairs"></div><figcaption>Balconies &amp; balustrades<small>Inside or out</small></figcaption></figure>
+    <figure><div class="im"><img loading="lazy" decoding="async" width="900" height="675" src="img/sign.webp" alt="Foleys Forge wrought iron sign with horse silhouette"></div><figcaption>Signs &amp; silhouettes<small>Like the forge's own</small></figcaption></figure>
+    <figure><div class="im"><img loading="lazy" decoding="async" width="900" height="602" src="img/postbox.webp" alt="Post box"></div><figcaption>Post boxes<small>Made to order, like everything else</small></figcaption></figure>
+    <figure><div class="im"><img loading="lazy" decoding="async" width="900" height="675" src="img/baroque.webp" alt="Baroque wrought iron gates at a driveway"></div><figcaption>Driveway gates<small>Baroque, Georgian, Edwardian…</small></figcaption></figure>
   </div>
-  <div class="railhint">← Drag to look around →</div>
+  <div class="railhint"><button type="button" id="railL" aria-label="Show previous photos"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><span>Drag to look around</span><button type="button" id="railR" aria-label="Show more photos"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
   <div class="chalk rv" id="chalk">
-    <h3>Lately out of the forge…</h3>
+    <h3>From the forge's Instagram…</h3>
     <ul><li><span>Baroque gates<i></i></span></li><li><span>Christmas gates 🎄<i></i></span></li><li><span>Dunsany Castle<i></i></span></li><li><span>Large fire irons &amp; tongs<i></i></span></li><li><span>Cast iron bench<i></i></span></li><li><span>Garden pergola &amp; arch<i></i></span></li><li><span>Main St gate<i></i></span></li><li><span>Wrought iron hinges<i></i></span></li><li><span>Garden mirrors<i></i></span></li><li><span>Custom cross<i></i></span></li><li><span>A new sign<i></i></span></li><li><span>Stairs, more stairs<i></i></span></li></ul>
     <div class="by">From the forge's Instagram · <a href="https://www.instagram.com/foleysforge/" target="_blank" rel="noopener">@foleysforge</a></div>
   </div>
@@ -516,12 +565,12 @@ input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;
       <div class="kick rv">Commission a piece</div>
       <h2 class="rv">Come to the yard. The shield's above the gate.</h2>
       <dl class="rv">
-        <dt>Where</dt><dd>Foleys Forge, Main Street<br>Dunshaughlin, Co. Meath</dd>
+        <dt>Where</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Foleys+Forge+Main+Street+Dunshaughlin+Co.+Meath" target="_blank" rel="noopener">Foleys Forge, Main Street<br>Dunshaughlin, Co. Meath<br><small>Get directions on Google Maps ↗</small></a></dd>
         <dt>Phone</dt><dd><a href="tel:+35318259100">+353 1 825 9100</a></dd>
         <dt>Email</dt><dd><a href="mailto:info@foleysforge.ie">info@foleysforge.ie</a></dd>
-        <dt>Instagram</dt><dd><a href="https://www.instagram.com/foleysforge/" target="_blank" rel="noopener">@foleysforge</a> · new work most weeks</dd>
+        <dt>Instagram</dt><dd><a href="https://www.instagram.com/foleysforge/" target="_blank" rel="noopener">@foleysforge</a></dd>
       </dl>
-      <div class="shop rv"><img src="img/archway.jpg" alt="An arched wrought iron gateway by Foleys Forge" style="object-position:50% 35%"></div>
+      <div class="shop rv"><img loading="lazy" decoding="async" width="657" height="1000" src="img/archway.webp" alt="An arched wrought iron gateway by Foleys Forge" style="object-position:50% 35%"></div>
     </div>
     <form id="f" class="rv">
       <h3>Tell us what you need</h3>
@@ -544,20 +593,28 @@ input[type=range].hr::-moz-range-thumb{width:26px;height:26px;border-radius:50%;
   </div></div>
 </section>
 
+</main>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" type="button" aria-label="Close"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button><button class="pv" type="button" aria-label="Previous"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><img alt=""><p></p><button class="nx" type="button" aria-label="Next"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+
 <footer><div class="wrap">
   <div><b>Foleys Forge</b><br>Main Street, Dunshaughlin, Co. Meath · Est. 1845</div>
-  <div>Photos: Foleys Forge. Horse silhouette from Eadweard Muybridge, <i>The Horse in Motion</i> (1878, public domain). Weather: Open-Meteo.<br>Design preview by MainStreet Revamp.</div>
+  <div>Photos: Foleys Forge. Horse silhouette from Eadweard Muybridge, <i>The Horse in Motion</i> (1878, public domain). Weather: Open-Meteo.<br>Design preview by Adem Dastan · <a href="https://ademdastan73-svg.github.io/mainstreet-revamp/" target="_blank" rel="noopener">MainStreet Revamp</a>.</div>
 </div></footer>
 
 <script src="vendor/gsap.min.js"></script>
 <script src="vendor/ScrollTrigger.min.js"></script>
 <script src="vendor/lenis.min.js"></script>
 <script>
+(function(){
+/* gsap/ScrollTrigger yüklenmezse: .js sınıfını kaldır (içerik görünür kalır) ve etkileşim betiğini hiç çalıştırma — konsol hatası olmaz. */
+if(!window.gsap||!window.ScrollTrigger){document.documentElement.classList.remove('js');return;}
 gsap.registerPlugin(ScrollTrigger);
-const lenis=new Lenis({lerp:.11});window.__lenis=lenis;
-lenis.on('scroll',ScrollTrigger.update);
-gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
-document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();lenis.scrollTo(t,{offset:0})}}));
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let lenis=null;
+if(!RM&&window.Lenis){lenis=new Lenis({lerp:.11});window.__lenis=lenis;
+  lenis.on('scroll',ScrollTrigger.update);
+  gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();lenis.scrollTo(t,{offset:0})}}));}
 
 /* ---------- FORGE HERO ---------- */
 const cv=document.getElementById('forge'),c=cv.getContext('2d');
@@ -570,7 +627,7 @@ function heatCol(h){ // h 0..1
 const GATES=['Georgian spear-top gate','Baroque scroll gate','Rose gate'];let gv=0;
 function buildGate(){
   const mob=W<=900;
-  const gh=mob?H*.3:H*.72, gw=Math.min(mob?W*.86:W*.45,gh*1.05);
+  const gh=mob?Math.min(H*.3,210):H*.72, gw=Math.min(mob?W*.86:W*.45,gh*1.05);
   const ox=mob?(W-gw)/2:W*.955-gw, oy=mob?H*.985:H*.9; // bottom-left
   const P=(x,y)=>[ox+x*gw,oy-y*gh];
   const S=[];const add=(pts,w)=>S.push({pts,w:w||gw*.012});
@@ -660,42 +717,49 @@ function heroDraw(dt){
   c.globalCompositeOperation='source-over';
 }
 window.heroDraw=heroDraw;
-addEventListener('resize',()=>{clearTimeout(window._rz);window._rz=setTimeout(resize,150)});
+addEventListener('resize',()=>{clearTimeout(window._rz);window._rz=setTimeout(()=>{resize();if(heroPaused)heroFinish()},150)});
 const hero=document.querySelector('.hero');
 hero.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top;mouse.on=true});
 hero.addEventListener('pointerleave',()=>mouse.on=false);
 hero.addEventListener('pointerdown',e=>{const r=cv.getBoundingClientRect();burst(e.clientX-r.left,e.clientY-r.top,40,1.2)});
 function setGateLbl(){document.getElementById('glbl').textContent='Now forging · '+GATES[gv]+' · '+(gv+1)+' of '+GATES.length}
+// finished, cooled gate drawn once (reduced motion / paused after resize)
+function heroFinish(){let g=0;while(T-cycleStart<G.total+COOL+.3&&g++<4000)heroDraw(30);sparks=[];heroDraw(0)}
+let heroPaused=RM;
 resize();
-if(/[?&]shot/.test(location.search))for(let i=0;i<230;i++)heroDraw(30);
+if(RM)heroFinish();
+else if(/[?&]shot/.test(location.search))for(let i=0;i<230;i++)heroDraw(30);
+const hpb=document.getElementById('heropause');
+function setPauseUI(){hpb.setAttribute('aria-pressed',heroPaused);hpb.querySelector('span').textContent=heroPaused?'Light the fire':'Pause the fire';hpb.querySelector('i').textContent=heroPaused?'▶':'❚❚'}
+hpb.addEventListener('click',()=>{heroPaused=!heroPaused;setPauseUI()});setPauseUI();
 let heroVis=true;new IntersectionObserver(e=>heroVis=e[0].isIntersecting).observe(hero);
-gsap.ticker.add((t,dt)=>{if(heroVis)heroDraw(Math.min(dt,50))});
+gsap.ticker.add((t,dt)=>{if(heroVis&&!heroPaused)heroDraw(Math.min(dt,50))});
 
 /* ---------- reveals ---------- */
-gsap.utils.toArray('.rv').forEach(el=>gsap.fromTo(el,{opacity:0,y:34},{opacity:1,y:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+if(!RM)gsap.utils.toArray('.rv').forEach(el=>gsap.fromTo(el,{opacity:0,y:34},{opacity:1,y:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
 
 /* ---------- generations rod ---------- */
-const GENS=[
- {y:'1845',ti:'William Foley',tx:"Christy Foley's great-grandfather builds a shed with a forge fire and an anvil. In those days the man who could bend steel was at the centre of village life.",cap:''},
- {y:'c. 1890',ti:'Christopher Foley',tx:'Horses to shoe, wheels to mend. Christopher keeps the forge busy and hands on a thriving local business at the turn of the century.',cap:'Christopher Foley, around 1890.'},
- {y:'c. 1920',ti:'Patrick “The Gaa” Foley',tx:"Christopher's son takes over at the dawn of the twentieth century, and has a prized motorcycle to show for it.",cap:'Patrick “The Gaa” Foley with his prized motorcycle, around 1920.'},
- {y:'c. 1950',ti:'Christy Foley',tx:'The Gaa\'s eldest son turns a farrier\'s forge into Ireland\'s most celebrated art metal works, and wins the An Tóstal Shield with a fire screen he made at night.',cap:'Christy in the early years, shoeing a horse while little sister Mary holds the reins.'},
- {y:'1980s →',ti:'Paul & Mark Foley',tx:"Christy's sons carry the work forward: castles and churches, period restorations, and hundreds of gates for homes all over Ireland.",cap:'A scroll gate in production at the forge.'}];
+const GENS=[...document.querySelectorAll('#gtx article')].map(a=>({y:a.querySelector('.yr').textContent,cap:a.dataset.cap}));
 const rod=document.getElementById('rod'),heat=document.getElementById('heat');
-GENS.forEach((g,i)=>{const b=document.createElement('button');b.className='node';b.style.left=(i/(GENS.length-1)*100)+'%';b.innerHTML=`<span>${g.y}</span><i></i>`;b.onclick=()=>setGen(i,true);rod.appendChild(b)});
+GENS.forEach((g,i)=>{const b=document.createElement('button');b.className='node';b.type='button';b.setAttribute('aria-label','Generation: '+g.y);b.style.left=(i/(GENS.length-1)*100)+'%';b.innerHTML=`<span>${g.y}</span><i></i>`;b.onclick=()=>setGen(i,true);rod.appendChild(b)});
 let gi=-1;
 function setGen(i,anim){if(i===gi)return;gi=i;rod.querySelectorAll('.node').forEach((n,k)=>n.classList.toggle('on',k<=i));
-  gsap.to(heat,{width:(i/(GENS.length-1)*100)+'%',duration:anim?.6:0,ease:'power2.out'});
+  gsap.to(heat,{width:(i/(GENS.length-1)*100)+'%',duration:anim&&!RM?.6:0,ease:'power2.out'});
+  rod.querySelectorAll('.node').forEach((n,k)=>n.setAttribute('aria-pressed',k===i));
   document.querySelectorAll('#gph [data-i]').forEach(el=>el.classList.toggle('on',+el.dataset.i===i));
   const g=GENS[i];document.getElementById('gcap').textContent=g.cap;document.getElementById('gcap').style.display=g.cap?'':'none';
-  gsap.fromTo('.gen .tx',{opacity:0,x:20},{opacity:1,x:0,duration:.5});
-  document.getElementById('gyr').textContent=g.y;document.getElementById('gti').textContent=g.ti;document.getElementById('gtx').textContent=g.tx}
+  document.querySelectorAll('#gtx article').forEach((a,k)=>a.classList.toggle('on',k===i));
+  if(anim&&!RM)gsap.fromTo('.gen .tx',{opacity:0,x:20},{opacity:1,x:0,duration:.5})}
 setGen(0,false);
 let rodDrag=false;const rodPick=e=>{const r=rod.getBoundingClientRect();const f=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width));heat.style.width=f*100+'%';setGen(Math.round(f*(GENS.length-1)),false)};
-rod.addEventListener('pointerdown',e=>{if(e.target.closest('.node'))return;rodDrag=true;rod.setPointerCapture(e.pointerId);rodPick(e)});
-rod.addEventListener('pointermove',e=>{if(rodDrag)rodPick(e)});
-rod.addEventListener('pointerup',()=>{if(rodDrag){rodDrag=false;gsap.to(heat,{width:(gi/(GENS.length-1)*100)+'%',duration:.3})}});
-ScrollTrigger.create({trigger:'.gens',start:'top 40%',once:true,onEnter:()=>{let k=0;const iv=setInterval(()=>{if(gi!==k||k===0){}setGen(k,true);if(++k>=GENS.length)clearInterval(iv)},900);rod.addEventListener('pointerdown',()=>clearInterval(iv),{once:true})}});
+// touch: page scrolls vertically (touch-action:pan-y); horizontal drag still heats the rod
+const rodEnd=()=>{if(rodDrag){rodDrag=false;gsap.to(heat,{width:(gi/(GENS.length-1)*100)+'%',duration:RM?0:.3})}};
+// on touch, only a clearly sideways move counts as a drag
+let t0x=0,t0y=0,tOK=false;const sideways=e=>{if(e.pointerType!=='touch'||tOK)return true;const dx=Math.abs(e.clientX-t0x),dy=Math.abs(e.clientY-t0y);if(dx>8&&dx>dy*1.3)tOK=true;return tOK};
+rod.addEventListener('pointerdown',e=>{rodDrag=true;t0x=e.clientX;t0y=e.clientY;tOK=false;if(e.pointerType!=='touch'){rod.setPointerCapture(e.pointerId);rodPick(e)}});
+rod.addEventListener('pointermove',e=>{if(rodDrag&&sideways(e))rodPick(e)});
+rod.addEventListener('pointerup',rodEnd);rod.addEventListener('pointercancel',rodEnd);
+if(!RM)ScrollTrigger.create({trigger:'.gens',start:'top 40%',once:true,onEnter:()=>{let k=0;const iv=setInterval(()=>{if(gi!==k||k===0){}setGen(k,true);if(++k>=GENS.length)clearInterval(iv)},900);rod.addEventListener('pointerdown',()=>clearInterval(iv),{once:true})}});
 
 /* ---------- road ---------- */
 const rp=document.getElementById('roadh'),RL=rp.getTotalLength(),bike=document.getElementById('bike'),miles=document.getElementById('miles');
@@ -703,30 +767,43 @@ rp.style.strokeDasharray=RL;rp.style.strokeDashoffset=RL;
 const roadO={p:0};
 function setRoad(p){rp.style.strokeDashoffset=RL*(1-p);const pt=rp.getPointAtLength(RL*p),pt2=rp.getPointAtLength(Math.min(RL,RL*p+2));const a=Math.atan2(pt2.y-pt.y,pt2.x-pt.x)*180/Math.PI;bike.setAttribute('transform',`translate(${pt.x},${pt.y-6}) rotate(${a})`);miles.textContent=Math.round(p*20)+' mi';
   bike.querySelectorAll('.wh').forEach(w=>w.style.strokeDasharray=p<1?'50 13':'')}
-setRoad(0);
-gsap.to(roadO,{p:1,ease:'none',onUpdate:()=>setRoad(roadO.p),scrollTrigger:{trigger:'#road',start:'top 90%',end:'top 35%',scrub:.6}});
+setRoad(RM?1:0);
+if(!RM)gsap.to(roadO,{p:1,ease:'none',onUpdate:()=>setRoad(roadO.p),scrollTrigger:{trigger:'#road',start:'top 90%',end:'top 35%',scrub:.6}});
 
 /* ---------- compare ---------- */
 const cmp=document.getElementById('cmp'),ca=cmp.querySelector('.a'),ch=cmp.querySelector('.h');
-function setCmp(f){f=Math.max(0,Math.min(1,f));ca.style.clipPath=`inset(0 ${(1-f)*100}% 0 0)`;ch.style.left=f*100+'%'}
+function setCmp(f){f=Math.max(0,Math.min(1,f));ca.style.clipPath=`inset(0 ${(1-f)*100}% 0 0)`;ch.style.left=f*100+'%';const rg=document.getElementById('cmpr');if(rg&&document.activeElement!==rg)rg.value=Math.round(f*100)}
+const cmpr=document.getElementById('cmpr');
 let cd=false;const cpick=e=>{const r=cmp.getBoundingClientRect();setCmp((e.clientX-r.left)/r.width)};
-cmp.addEventListener('pointerdown',e=>{cd=true;cmp.setPointerCapture(e.pointerId);cpick(e)});
-cmp.addEventListener('pointermove',e=>{if(cd)cpick(e)});cmp.addEventListener('pointerup',()=>cd=false);
-const co={f:.82};ScrollTrigger.create({trigger:cmp,start:'top 70%',once:true,onEnter:()=>gsap.fromTo(co,{f:.85},{f:.35,duration:1.8,ease:'power2.inOut',yoyo:true,repeat:1,onUpdate:()=>setCmp(co.f),onComplete:()=>gsap.to(co,{f:.5,duration:.8,onUpdate:()=>setCmp(co.f)})})});
-setCmp(.85);
+// touch: vertical swipe scrolls the page (pointercancel), horizontal swipe moves the handle
+cmp.addEventListener('pointerdown',e=>{cd=true;t0x=e.clientX;t0y=e.clientY;tOK=false;if(e.pointerType!=='touch'){cmp.setPointerCapture(e.pointerId);cpick(e)}});
+cmp.addEventListener('pointermove',e=>{if(cd&&sideways(e))cpick(e)});
+const cEnd=()=>cd=false;cmp.addEventListener('pointerup',cEnd);cmp.addEventListener('pointercancel',cEnd);
+cmpr.addEventListener('input',()=>setCmp(cmpr.value/100));
+const co={f:.82};if(!RM)ScrollTrigger.create({trigger:cmp,start:'top 70%',once:true,onEnter:()=>gsap.fromTo(co,{f:.85},{f:.35,duration:1.8,ease:'power2.inOut',yoyo:true,repeat:1,onUpdate:()=>setCmp(co.f),onComplete:()=>gsap.to(co,{f:.5,duration:.8,onUpdate:()=>setCmp(co.f)})})});
+setCmp(RM?.5:.85);
 
 /* ---------- sheets ---------- */
-document.querySelectorAll('.sheet').forEach(s=>s.addEventListener('click',()=>{s.classList.toggle('flip');
-  if(s.classList.contains('flip'))s.querySelectorAll('[data-n]').forEach(b=>{const o={v:0};gsap.to(o,{v:+b.dataset.n,duration:1.4,delay:.35,ease:'power2.out',onUpdate:()=>b.textContent=Math.round(o.v).toLocaleString('en-IE')})})}));
-ScrollTrigger.create({trigger:'.sheets',start:'top 55%',once:true,onEnter:()=>{const s=document.querySelector('.sheet');setTimeout(()=>{s.click();setTimeout(()=>s.classList.remove('flip'),2600)},500)}});
+// real numbers stay in the HTML; the count-up is visual only
+let sheetUser=false,sheetT=[];const sheetStop=()=>{sheetUser=true;sheetT.forEach(clearTimeout);sheetT=[];document.querySelectorAll('.sheet').forEach(x=>x._demo=false)};
+const sheetsEl=document.querySelector('.sheets');sheetsEl.addEventListener('pointerdown',sheetStop,true);sheetsEl.addEventListener('keydown',sheetStop,true);
+const countUp=s=>{if(!RM)s.querySelectorAll('[data-n]').forEach(b=>{const o={v:0};gsap.to(o,{v:+b.dataset.n,duration:1.4,delay:.35,ease:'power2.out',onUpdate:()=>b.textContent=Math.round(o.v).toLocaleString('en-IE'),onComplete:()=>b.textContent=(+b.dataset.n).toLocaleString('en-IE')})})};
+document.querySelectorAll('.sheet').forEach(s=>{const fb=s.querySelector('.flipme'),nm=s.querySelector('.f h3').textContent;
+  const ui=()=>{const on=s.classList.contains('flip');fb.setAttribute('aria-pressed',on);fb.textContent=on?'Turn back ↺':'Turn over ↻';fb.setAttribute('aria-label',(on?'Turn back to the photo of ':'Turn over for the details of ')+nm)};ui();
+  s.addEventListener('click',()=>{sheetStop();s.classList.toggle('flip');ui();if(s.classList.contains('flip'))countUp(s)});
+  s._ui=ui});
+// demo: turn the first sheet once, but only if the visitor has not touched the sheets yet, and only undo our own turn
+if(!RM)ScrollTrigger.create({trigger:'.sheets',start:'top 55%',once:true,onEnter:()=>{if(sheetUser)return;const s=document.querySelector('.sheet');
+  sheetT.push(setTimeout(()=>{if(sheetUser||s.classList.contains('flip'))return;s._demo=true;s.classList.add('flip');s._ui();countUp(s);
+    sheetT.push(setTimeout(()=>{if(s._demo&&!sheetUser){s.classList.remove('flip');s._ui()}s._demo=false},2600))},500))}});
 
 /* ---------- weathervane ---------- */
 const vane=document.getElementById('vane');let vAng=225,vTarget=225,vSpeed=12;
 const DIRS=['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'];
 // side view: arrow points to where the wind comes from; its sideways length is sin(direction)
 let hframe=0;const himg=vane.querySelector('image');
-gsap.ticker.add((t,dt)=>{const gust=Math.sin(t*.9)*4+Math.sin(t*2.3)*2*(vSpeed/20);let d=((vTarget+gust-vAng+540)%360)-180;vAng+=d*Math.min(1,dt/600);const sx=Math.sin(vAng*Math.PI/180);vane.setAttribute('transform',`scale(${(Math.abs(sx)<.06?.06*Math.sign(sx||1):sx).toFixed(3)},1)`);
-  if(vSpeed>3){hframe=(hframe+dt*.004*Math.min(2,vSpeed/12))%11}himg.setAttribute('x',-84-167.6*Math.floor(hframe))});
+gsap.ticker.add((t,dt)=>{const gust=RM?0:Math.sin(t*.9)*4+Math.sin(t*2.3)*2*(vSpeed/20);let d=((vTarget+gust-vAng+540)%360)-180;vAng+=RM?d:d*Math.min(1,dt/600);const sx=Math.sin(vAng*Math.PI/180);vane.setAttribute('transform',`scale(${(Math.abs(sx)<.06?.06*Math.sign(sx||1):sx).toFixed(3)},1)`);
+  if(vSpeed>3&&!RM){hframe=(hframe+dt*.004*Math.min(2,vSpeed/12))%11}himg.setAttribute('x',-84-167.6*Math.floor(hframe))});
 // horse sprite: frames are 341 wide in a 3756 sheet → scaled to 1222 → 111 per frame
 fetch('https://api.open-meteo.com/v1/forecast?latitude=53.513&longitude=-6.54&current=temperature_2m,wind_speed_10m,wind_direction_10m&timezone=Europe%2FDublin')
  .then(r=>r.json()).then(j=>{const cu=j.current;vTarget=cu.wind_direction_10m;vSpeed=cu.wind_speed_10m;
@@ -742,23 +819,25 @@ const rail=document.getElementById('rail');let rx=0,rv=0,rdn=false,rlast=0,rmax=
 const rcalc=()=>{rmax=Math.max(0,rail.scrollWidth-innerWidth+40)};rcalc();addEventListener('resize',rcalc);addEventListener('load',rcalc);
 rail.addEventListener('pointerdown',e=>{rdn=true;rlast=e.clientX;rv=0;rail.classList.add('drag');rail.setPointerCapture(e.pointerId)});
 rail.addEventListener('pointermove',e=>{if(!rdn)return;const d=e.clientX-rlast;rlast=e.clientX;rx+=d;rv=d});
-rail.addEventListener('pointerup',()=>{rdn=false;rail.classList.remove('drag')});
+const rEnd=()=>{rdn=false;rail.classList.remove('drag')};rail.addEventListener('pointerup',rEnd);rail.addEventListener('pointercancel',rEnd);
+const rstep=d=>{const step=Math.min(innerWidth*.8,720)*d;if(RM){rv=0;rx=Math.min(0,Math.max(-rmax,rx+step))}else rv=step*.07};
+document.getElementById('railL').onclick=()=>rstep(1);document.getElementById('railR').onclick=()=>rstep(-1);
 gsap.ticker.add(()=>{if(!rdn){rx+=rv;rv*=.93}rx=Math.min(0,Math.max(-rmax,rx));rail.style.transform=`translateX(${rx}px)`});
-ScrollTrigger.create({trigger:rail,start:'top bottom',end:'bottom top',onUpdate:s=>{if(!rdn&&Math.abs(rv)<.5)rv-=s.getVelocity()/1400}});
+
 
 
 /* ---------- heat reader ---------- */
-const HEATS=[[400,'Black heat','Too cold to work. Hit it now and the iron fights back, or cracks.'],[600,'Blood red','Just warm enough for light bending and finishing touches.'],[760,'Cherry red','Good for bending scrolls and putting in twists.'],[950,'Orange','Proper forging heat: drawing out, upsetting, shaping.'],[1080,'Yellow','Hot and soft. Work hard and fast before it drops.'],[1220,'White, sparkling','Welding heat: two pieces of iron hammered into one. Any hotter and it burns.']];
+const HEATS=[[400,'Black heat','Too cold to work. Hit it now and the iron fights back, or cracks.','Clang. Too cold: the iron fights back. Put it back in the fire.'],[600,'Blood red','Just warm enough for light bending and finishing touches.','A light blow. Warm enough for a gentle bend or a finishing touch, no more.'],[760,'Cherry red','Good for bending scrolls and putting in twists.','The bar gives. Right for bending a scroll or putting in a twist.'],[950,'Orange','Proper forging heat: drawing out, upsetting, shaping.','Proper forging heat. The iron draws out and takes its shape.'],[1080,'Yellow','Hot and soft. Work hard and fast before it drops.','Hot and soft: it moves under the hammer. Keep working before it drops.'],[1220,'White, sparkling','Welding heat: two pieces of iron hammered into one. Any hotter and it burns.','Welding heat. Two pieces hammered now become one. Any hotter and it burns.']];
 const hc=document.getElementById('heatc'),hx=hc.getContext('2d'),hr=document.getElementById('hr');let hsp=[],hshake=0,hdent=0;
 function tempH(t){return Math.max(0,Math.min(1,(t-470)/(1300-470)))}
 function heatInfo(t){let r=HEATS[0];HEATS.forEach(h=>{if(t>=h[0])r=h});return r}
 function setTemp(){const t=+hr.value,h=tempH(t),[r,g,b]=heatCol(h),info=heatInfo(t);document.getElementById('tv').textContent=t+'°';document.getElementById('tv').style.color=h<.05?'#8d7a6a':`rgb(${r},${g},${b})`;document.getElementById('hn').textContent=info[1];document.getElementById('hd').textContent=info[2]}
 hr.addEventListener('input',setTemp);setTemp();
+const hammer={r:-55};window.hammerO=hammer;
 document.getElementById('strike').addEventListener('click',()=>{const t=+hr.value,h=tempH(t);const w=hc.clientWidth,hh=hc.clientHeight;
   if(h<.12){hshake=1;document.getElementById('hd').textContent='Clang. The hammer bounces off. Put it back in the fire.'}
-  else{hdent=Math.min(1,hdent+.25*h+.05);for(let i=0;i<Math.round(20+h*60);i++){const a=-Math.PI/2+(Math.random()-.5)*3,v=(80+Math.random()*320)*(.4+h);hsp.push({x:w*.56,y:hh*.5,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,d:.5+Math.random()*1.1*h})}}
-  gsap.fromTo('#hammer',{r:-55},{r:0,duration:.12,ease:'power3.in',yoyo:true,repeat:1})});
-const hammer={r:-55};window.hammerO=hammer;gsap.set(hammer,{r:-55});
+  else{document.getElementById('hd').textContent=heatInfo(t)[3];hdent=Math.min(1,hdent+.25*h+.05);for(let i=0;i<Math.round(20+h*60);i++){const a=-Math.PI/2+(Math.random()-.5)*3,v=(80+Math.random()*320)*(.4+h);hsp.push({x:w*.56,y:hh*.5,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,d:.5+Math.random()*1.1*h})}}
+  gsap.fromTo(hammer,{r:-55},{r:0,duration:.12,ease:'power3.in',yoyo:true,repeat:1})});
 function heatDraw(dt){const w=hc.clientWidth,hh=hc.clientHeight;if(hc.width!==w*DPR){hc.width=w*DPR;hc.height=hh*DPR}hx.setTransform(DPR,0,0,DPR,0,0);hx.clearRect(0,0,w,hh);
   const t=+hr.value,h=tempH(t),[r,g,b]=heatCol(h);let sx=0;if(hshake>0){sx=Math.sin(performance.now()/18)*6*hshake;hshake=Math.max(0,hshake-dt/400)}
   // anvil
@@ -780,23 +859,26 @@ gsap.ticker.add((t,dt)=>{if(heatVis)heatDraw(Math.min(dt,50))});
 window.heatDraw=heatDraw;
 
 /* ---------- monkstown toggle ---------- */
-document.querySelectorAll('#mkt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#mkt button').forEach(x=>x.classList.toggle('on',x===b));document.getElementById('cmpA').src=b.dataset.a;document.getElementById('cmpB').src=b.dataset.b;gsap.fromTo(co,{f:.2},{f:.5,duration:.9,ease:'power2.out',onUpdate:()=>setCmp(co.f)})});
+document.querySelectorAll('#mkt button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#mkt button').forEach(x=>x.classList.toggle('on',x===b));document.getElementById('cmpA').src=b.dataset.a;document.getElementById('cmpB').src=b.dataset.b;if(RM)setCmp(.5);else gsap.fromTo(co,{f:.2},{f:.5,duration:.9,ease:'power2.out',onUpdate:()=>setCmp(co.f)})});
 
 /* ---------- lightbox ---------- */
+/* everything outside the dialog is made inert while it is open */
+let lbOff=[];function lbInert(on){if(on){lbOff=[];let n=lb;while(n&&n!==document.body){[...n.parentElement.children].forEach(c=>{if(c!==n&&!c.inert&&!/^(SCRIPT|STYLE)$/.test(c.tagName)){c.inert=true;lbOff.push(c)}});n=n.parentElement}}else{lbOff.forEach(c=>c.inert=false);lbOff=[]}}
 const lb=document.getElementById('lb'),lbi=lb.querySelector('img'),lbp=lb.querySelector('p'),tiles=[...document.querySelectorAll('#mosaic button')];let li=0;
-function openLb(i){li=(i+tiles.length)%tiles.length;const b=tiles[li];lbi.src=b.querySelector('img').src;lbi.alt=b.querySelector('img').alt;lbp.innerHTML=b.dataset.c+'<small>'+b.dataset.s+'</small>';lb.classList.add('on');lenis.stop();gsap.fromTo(lbi,{scale:.94,opacity:0},{scale:1,opacity:1,duration:.35})}
-function closeLb(){lb.classList.remove('on');lenis.start()}
-tiles.forEach((b,i)=>b.onclick=()=>openLb(i));
+function openLb(i){li=(i+tiles.length)%tiles.length;const b=tiles[li];lbi.src=b.querySelector('img').src;lbi.alt=b.querySelector('img').alt;lbp.innerHTML=b.dataset.c+'<small>'+b.dataset.s+'</small>';if(!lb.classList.contains('on'))lbInert(true);lb.classList.add('on');lenis?.stop();if(!RM)gsap.fromTo(lbi,{scale:.94,opacity:0},{scale:1,opacity:1,duration:.35});lb.querySelector('.x').focus()}
+let lbFrom=null;function closeLb(){lbInert(false);lb.classList.remove('on');lenis?.start();lbFrom?.focus()}
+tiles.forEach((b,i)=>b.onclick=()=>{lbFrom=b;openLb(i)});
 lb.querySelector('.x').onclick=closeLb;lb.querySelector('.pv').onclick=e=>{e.stopPropagation();openLb(li-1)};lb.querySelector('.nx').onclick=e=>{e.stopPropagation();openLb(li+1)};
 lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});
-addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')openLb(li-1);if(e.key==='ArrowRight')openLb(li+1)});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')closeLb();if(e.key==='Tab'){const f=[...lb.querySelectorAll('button')],a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}else if(!lb.contains(document.activeElement)){e.preventDefault();a.focus()}}if(e.key==='ArrowLeft')openLb(li-1);if(e.key==='ArrowRight')openLb(li+1)});
 
 /* ---------- chalkboard strike-through ---------- */
-ScrollTrigger.create({trigger:'#chalk',start:'top 70%',once:true,onEnter:()=>gsap.to('#chalk li i',{width:'calc(100% + 12px)',duration:.35,ease:'power1.inOut',stagger:.22,delay:.4})});
+if(RM)gsap.set('#chalk li i',{width:'calc(100% + 12px)'});else ScrollTrigger.create({trigger:'#chalk',start:'top 70%',once:true,onEnter:()=>gsap.to('#chalk li i',{width:'calc(100% + 12px)',duration:.35,ease:'power1.inOut',stagger:.22,delay:.4})});
 
 /* ---------- form ---------- */
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('fn').value.trim(),t=document.querySelector('[name=t]:checked').value,m=document.getElementById('fm').value.trim();
   location.href='mailto:info@foleysforge.ie?subject='+encodeURIComponent('Enquiry: '+t)+'&body='+encodeURIComponent(`Hello,\n\nI'm interested in: ${t}\n\n${m}\n\nThanks,\n${n}`)});
+})();
 </script>
 </body>
 </html>
