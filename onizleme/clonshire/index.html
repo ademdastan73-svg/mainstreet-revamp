@@ -4,10 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Clonshire Equestrian Centre · Adare, Co. Limerick · Ride the Golden Vale</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Cpath d=%27M18 52V30a14 14 0 0 1 28 0v22%27 fill=%27none%27 stroke=%27%2317402d%27 stroke-width=%278%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
 <meta name="description" content="120 acres of Golden Vale parkland in Adare, Co. Limerick. Riding lessons from age 8, residential summer camps, adult riding holidays, BHS career training and livery – run by Dan & Sue Foley.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
+<link rel="preload" href="vendor/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"Clonshire Equestrian Centre","description":"Equestrian centre on 120 acres of Golden Vale parkland near Adare: riding lessons from age 8, residential summer camps, adult riding holidays, BHS training and livery.","url":"https://www.clonshire.com/","telephone":"+35361396770","email":"info@clonshire.com","address":{"@type":"PostalAddress","streetAddress":"Clonshire Beg","addressLocality":"Adare","addressRegion":"Co. Limerick","addressCountry":"IE"},"areaServed":"Ireland"}</script>
 <style>
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:500 800;font-display:swap;src:url(vendor/fonts/bricolage-latin.woff2) format("woff2")}
+@font-face{font-family:Newsreader;font-style:normal;font-weight:400 500;font-display:swap;src:url(vendor/fonts/newsreader-latin.woff2) format("woff2")}
+@font-face{font-family:Newsreader;font-style:italic;font-weight:400 500;font-display:swap;src:url(vendor/fonts/newsreader-italic-latin.woff2) format("woff2")}
 :root{--green:#17402d;--green2:#235a3f;--meadow:#4f7a48;--gold:#f2b950;--sun:#ffd98a;--cream:#f7f1e3;--cream2:#ece3cc;--tan:#a0612e;--ink:#15241b;--red:#b8392b}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--green)}
@@ -28,6 +32,7 @@ h1,h2,h3,.sans{font-family:"Bricolage Grotesque",system-ui,sans-serif;letter-spa
 .hero nav{position:relative;z-index:3;display:flex;justify-content:space-between;align-items:center;padding:22px 34px;font:600 .92rem "Bricolage Grotesque",sans-serif}
 .hero nav .logo{font-weight:800;font-size:1.25rem;text-decoration:none;color:var(--green)}
 .hero nav .logo span{color:var(--tan)}
+.hero nav .logo{display:inline-flex;align-items:center}.hero nav .logo .mark{width:1.25em;height:1.25em;margin-right:.4em}
 .hero nav ul{display:flex;gap:24px;list-style:none}
 .hero nav ul a{text-decoration:none;color:var(--green)}
 .hero nav ul a:hover{color:var(--tan)}
@@ -36,6 +41,11 @@ h1,h2,h3,.sans{font-family:"Bricolage Grotesque",system-ui,sans-serif;letter-spa
 .hero h1 em{font-family:"Newsreader",serif;font-weight:400;font-style:italic;letter-spacing:-.03em;color:var(--tan)}
 .hero p.sub{font-size:clamp(1.05rem,1.55vw,1.3rem);max-width:560px;color:#22311f;text-shadow:0 0 14px #f6e2b8,0 0 6px #f6e2b8,0 0 2px #f6e2b8}
 .hero .ctas{display:flex;gap:12px;margin-top:1.4rem;flex-wrap:wrap}
+.heroph{position:absolute;z-index:3;right:40px;top:110px;width:320px;background:#fff;padding:10px 10px 8px;border-radius:6px;box-shadow:0 18px 40px rgba(21,36,27,.25);transform:rotate(2deg)}
+.heroph img{width:100%;height:auto;border-radius:3px}
+.heroph figcaption{font:600 .78rem "Bricolage Grotesque",sans-serif;color:var(--green);padding-top:6px;text-align:center}
+.menubtn{display:none}
+.hero .btn:not(.f){background:var(--cream);border-color:var(--green);color:var(--green)}
 .hud{position:absolute;right:28px;bottom:24px;z-index:3;font:700 .85rem "Bricolage Grotesque",sans-serif;color:var(--cream);background:rgba(21,36,27,.55);padding:.55em 1.1em;border-radius:999px;backdrop-filter:blur(4px)}
 .hud b{color:var(--gold)}
 
@@ -111,7 +121,7 @@ h1,h2,h3,.sans{font-family:"Bricolage Grotesque",system-ui,sans-serif;letter-spa
 .people .kick{color:var(--gold)}
 .people p{opacity:.9;margin-bottom:1em}
 .olympic{display:flex;gap:16px;align-items:center;background:rgba(247,241,227,.08);border:1px solid rgba(247,241,227,.18);border-radius:16px;padding:16px 20px;margin:22px 0}
-.olympic .rings{flex:none;width:64px}
+.olympic .rings{flex:none;width:48px}
 .olympic b{font-family:"Bricolage Grotesque",sans-serif;color:var(--gold)}
 .crew{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:70px}
 .crew div{border-top:2px solid var(--gold);padding-top:12px}
@@ -154,7 +164,13 @@ footer b{color:var(--cream)}
 
 @media (max-width:900px){
   body{font-size:18px}
-  .hero nav ul{display:none}
+  .hero nav ul{display:none;position:absolute;top:100%;right:20px;left:20px;flex-direction:column;gap:0;background:var(--cream);border-radius:16px;padding:8px 0;box-shadow:0 18px 40px rgba(21,36,27,.25)}
+  .hero nav.open ul{display:flex}
+  .hero nav ul a{display:block;padding:12px 22px;font-size:1.05rem}
+  .menubtn{display:inline-flex;align-items:center;gap:.45em;min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--green);background:rgba(247,241,227,.7);color:var(--green);font:700 .95rem "Bricolage Grotesque",sans-serif;cursor:pointer}
+  .hero{height:auto;min-height:100svh;padding-bottom:240px}
+  .heroph{position:relative;z-index:3;right:auto;top:auto;margin:22px 20px 0 auto;width:46%;max-width:210px;padding:6px 6px 4px}
+  .heroph figcaption{font-size:.66rem}
   .hero nav{padding:18px 20px}
   .hero .copy{padding:2vh 20px 0}
   .hud{right:auto;left:20px;bottom:18px}
@@ -177,9 +193,10 @@ footer b{color:var(--cream)}
 
 <header class="hero" id="top">
   <canvas id="run" aria-label="Animated horse and rider galloping and leaping across the parkland"></canvas>
-  <nav>
-    <a class="logo" href="#top">Clonshire<span>.</span></a>
-    <ul>
+  <nav aria-label="Main">
+    <a class="logo" href="#top"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 52V30a14 14 0 0 1 28 0v22" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"/><path d="M11 54h14M39 54h14" stroke="#a0612e" stroke-width="5" stroke-linecap="round"/></svg>Clonshire<span>.</span></a>
+    <button class="menubtn" type="button" aria-expanded="false" aria-controls="menu"><span aria-hidden="true">☰</span> Menu</button>
+    <ul id="menu">
       <li><a href="#park">The parkland</a></li>
       <li><a href="#find">Find your ride</a></li>
       <li><a href="#haven">Summer camp</a></li>
@@ -197,6 +214,7 @@ footer b{color:var(--cream)}
       <a class="btn" href="tel:+35361396770">Call 061 396 770</a>
     </div>
   </div>
+  <figure class="heroph"><img src="img/hero-xc.webp" srcset="img/hero-xc-480.webp 480w, img/hero-xc.webp 960w" sizes="(max-width:900px) 40vw, 320px" width="960" height="640" fetchpriority="high" alt="Horse and rider clearing a log fence on a cross-country course"><figcaption>Cross-country, the real thing</figcaption></figure>
 </header>
 
 <section class="park" id="park">
@@ -245,7 +263,7 @@ footer b{color:var(--cream)}
       <div class="kick">Summer in Horse Haven · ages 12–19</div>
       <h2>A whole summer day, from breakfast to the last pony.</h2>
       <p>Our residential camp lodge sits in the forest right beside the stables. Katrina, our House Mother, lives there all year round, meals are cooked at the lodge, and the only thing we have to remind campers is to ring home. Drag the sun to walk through a day.</p>
-      <div class="weeks" id="weeks"></div>
+      <div class="weeks" id="weeks"><div class="wk">20 Jun <small>· 12 spaces</small><i style="--w:100.0%"></i></div><div class="wk">27 Jun <small>· 12 spaces</small><i style="--w:100.0%"></i></div><div class="wk">4 Jul <small>· 12 spaces</small><i style="--w:100.0%"></i></div><div class="wk">11 Jul <small>· 12 spaces</small><i style="--w:100.0%"></i></div><div class="wk">18 Jul <small>· 12 spaces</small><i style="--w:100.0%"></i></div><div class="wk">25 Jul <small>· 9 spaces</small><i style="--w:75.0%"></i></div><div class="wk">1 Aug <small>· 9 spaces</small><i style="--w:75.0%"></i></div><div class="wk">8 Aug <small>· 12 spaces</small><i style="--w:100.0%"></i></div><div class="wk">15 Aug <small>· 12 spaces</small><i style="--w:100.0%"></i></div></div>
       <p style="margin-top:14px;font-size:.95rem;opacity:.75">Summer 2027 weeks, Sunday to Saturday. Spaces as listed by the centre – email to book.</p>
     </div>
     <div class="rv">
@@ -270,7 +288,7 @@ footer b{color:var(--cream)}
     <div class="kick rv">The yard</div>
     <h2 class="rv">Open a stable door.</h2>
     <p class="rv">Every corner of Clonshire, one door at a time. Hover – or tap on your phone.</p>
-    <div class="doors" id="doors"></div>
+    <div class="doors" id="doors"><div class="stall" tabindex="0"><div class="in"><img src="img/aerial-2.jpg" alt="The arenas in the parkland" loading="lazy"></div><div class="cap">The arenas in the parkland</div><div class="half t"></div><div class="half b"></div><div class="plate">From above</div></div><div class="stall" tabindex="0"><div class="in"><img src="img/outdoor.jpg" alt="Showjumping under open skies" loading="lazy"></div><div class="cap">Showjumping under open skies</div><div class="half t"></div><div class="half b"></div><div class="plate">Outdoor arena</div></div><div class="stall" tabindex="0"><div class="in"><img src="img/indoor.jpg" alt="Two indoor arenas for Irish weather" loading="lazy"></div><div class="cap">Two indoor arenas for Irish weather</div><div class="half t"></div><div class="half b"></div><div class="plate">Big indoor</div></div><div class="stall" tabindex="0"><div class="in"><img src="img/woods.jpg" alt="Forest trails for hacking" loading="lazy"></div><div class="cap">Forest trails for hacking</div><div class="half t"></div><div class="half b"></div><div class="plate">The woods</div></div><div class="stall" tabindex="0"><div class="in"><img src="img/xc-4.jpg" alt="A long track of fences" loading="lazy"></div><div class="cap">A long track of fences</div><div class="half t"></div><div class="half b"></div><div class="plate">Cross-country</div></div><div class="stall" tabindex="0"><div class="in"><img src="img/dressage.jpg" alt="A dedicated dressage arena" loading="lazy"></div><div class="cap">A dedicated dressage arena</div><div class="half t"></div><div class="half b"></div><div class="plate">Dressage</div></div><div class="stall" tabindex="0"><div class="in"><img src="img/caitlin-luigi.jpg" alt="70 of them, each with a friend inside" loading="lazy"></div><div class="cap">70 of them, each with a friend inside</div><div class="half t"></div><div class="half b"></div><div class="plate">The stables</div></div><div class="stall" tabindex="0"><div class="in"><img src="img/showjump-wide.jpg" alt="Competitions all year round" loading="lazy"></div><div class="cap">Competitions all year round</div><div class="half t"></div><div class="half b"></div><div class="plate">Show days</div></div></div>
   </div>
 </section>
 
@@ -284,7 +302,7 @@ footer b{color:var(--cream)}
         <p><b>Sue Foley</b> (BHSII, Level 2 Coach) is one of the best-qualified instructors in the country – whether you're passing career exams, tackling a difficult jump or simply learning to enjoy a gentle hack. In winter you'll find her hunting with the County Limerick Foxhounds.</p>
         <p><b>Dan Foley</b> competes nationally and internationally in showjumping and eventing, and is a renowned producer of event horses.</p>
         <div class="olympic">
-          <svg class="rings" viewBox="0 0 64 30" aria-hidden="true"><g fill="none" stroke-width="2.6"><circle cx="11" cy="11" r="8" stroke="#3a8fd9"/><circle cx="32" cy="11" r="8" stroke="#f7f1e3"/><circle cx="53" cy="11" r="8" stroke="#e5484d"/><circle cx="21.5" cy="19" r="8" stroke="#f2b950"/><circle cx="42.5" cy="19" r="8" stroke="#3fae6a"/></g></svg>
+          <svg class="rings" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 52V30a14 14 0 0 1 28 0v22" fill="none" stroke="#f2b950" stroke-width="7" stroke-linecap="round"/><g fill="#17402d"><circle cx="18" cy="44" r="1.8"/><circle cx="18" cy="34" r="1.8"/><circle cx="46" cy="44" r="1.8"/><circle cx="46" cy="34" r="1.8"/><circle cx="25" cy="21" r="1.8"/><circle cx="39" cy="21" r="1.8"/></g><path d="M12 54h12M40 54h12" stroke="#f2b950" stroke-width="4" stroke-linecap="round"/></svg>
           <div>Dan produced <b>Master Carouseo</b>, who represented Ireland at the London 2012 Olympics – and has sold horses to riders like Mark Todd and Karen Dixon.</div>
         </div>
       </div>
@@ -360,6 +378,10 @@ lenis.on('scroll',ScrollTrigger.update);
 gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0);
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();lenis.scrollTo(t)}}));
 
+const nav=document.querySelector('.hero nav'),mb=nav.querySelector('.menubtn');
+mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+nav.querySelectorAll('ul a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');mb.setAttribute('aria-expanded','false')}));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
 /* ================= HERO: CROSS-COUNTRY RUN ================= */
 const cv=document.getElementById('run'),cx=cv.getContext('2d');
 const spr=new Image();spr.src='img/gallop.png';const FW=341,FH=224,NF=11;
@@ -368,7 +390,7 @@ rs();addEventListener('resize',rs);
 // tinted sprite
 let tint=null;spr.onload=()=>{const c=document.createElement('canvas');c.width=spr.width;c.height=spr.height;const g=c.getContext('2d');g.drawImage(spr,0,0);g.globalCompositeOperation='source-in';g.fillStyle='#1b2a20';g.fillRect(0,0,c.width,c.height);tint=c};
 const FENCES=[['The log pile','log'],['The white rails','rail'],['The hedge','brush'],['The Clonshire tables','table'],['The ditch & rails','rail'],['The big brush','brush']];
-let dist=0,frame=0,jump=null,fenceIdx=0,nextF=900,fences=[],clouds=[];
+let dist=0,frame=0,jump=null,fenceIdx=0,nextF=0,fences=[],clouds=[];
 for(let i=0;i<5;i++)clouds.push({x:Math.random(),y:.06+Math.random()*.16,s:.5+Math.random()*.6});
 function hill(x,a,b,c){return Math.sin(x*a)*b+Math.sin(x*a*2.3+c)*b*.45+Math.sin(x*a*.37+c*2)*b*.8}
 
@@ -400,7 +422,7 @@ function heroDraw(dt){
   c.fillStyle='#3f6b3a';c.fillRect(0,gy,W,H-gy);c.fillStyle='#4c7b44';c.fillRect(0,gy,W,5);
   c.strokeStyle='rgba(30,60,30,.55)';c.lineWidth=2;const off=dist%38;for(let x=-off;x<W;x+=38){c.beginPath();c.moveTo(x,gy+14+((x*7)%9));c.lineTo(x+4,gy+6+((x*7)%9));c.stroke()}
   // fences
-  const hx=W*(W<700?.22:.35),s=Math.min(1.25,Math.max(.62,H/760))*(W<700?.8:1);
+  let s=Math.min(1.25,Math.max(.62,H/760))*(W<700?.8:1);if(W<700)s=Math.min(s,W*.62/(FW*1.05));const hx=W*(W<700?.06:.35);
   if(dist>nextF){fences.push({x:W+80*s,t:FENCES[fenceIdx%FENCES.length],n:fenceIdx+1});fenceIdx++;nextF=dist+W*(.95+Math.random()*.35)}
   // horse
   const hw=FW*s*1.05,hh=FH*s*1.05;
@@ -408,9 +430,10 @@ function heroDraw(dt){
   const ahead=fences.find(f=>!f.done&&f.x>hx);
   if(!jump&&ahead&&ahead.x-hx<hw*.62){jump={t:0,f:ahead};ahead.done=true}
   let yoff=0,fi;
-  if(jump){jump.t+=dt/620;if(jump.t>=1){jump=null}else{yoff=-Math.sin(Math.PI*jump.t)*hh*.42;fi=jump.t<.5?3:7}}
+  if(jump){jump.t+=dt/Math.min(1100,Math.max(450,hw*.75/(W*.34)*1000));if(jump.t>=1){jump=null}else{yoff=-Math.sin(Math.PI*jump.t)*hh*.42;fi=jump.t<.5?3:7}}
   if(fi===undefined){frame=(frame+dt*.0145)%NF;fi=Math.floor(frame)}
   
+  fences.forEach(f=>drawFence(f.t[1],f.x,gy,s));window.__fencesDrawn=(window.__fencesDrawn||0)+fences.length;
   // shadow
   c.fillStyle='rgba(20,40,20,.28)';c.beginPath();c.ellipse(hx+hw*.48,gy+4,hw*.34*(1+yoff/hh*.6),6,0,0,7);c.fill();
   if(tint)c.drawImage(tint,fi*FW,0,FW,FH,hx,gy-hh+yoff+hh*.02,hw,hh);
