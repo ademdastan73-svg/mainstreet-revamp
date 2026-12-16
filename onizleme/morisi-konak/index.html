@@ -512,7 +512,7 @@ Giriş: …  Çıkış: …  Kişi: …</output>
         <div class="fis-sag">
           <div>
             <span class="fis-no" data-en="Slip · Morisi Konak">Fiş · Morisi Konak</span>
-            <p class="fis-ozet" id="ozet">— gece<small id="ozet-alt">Tarihleri seçin</small></p>
+            <p class="fis-ozet" id="ozet">Kaç gece?<small id="ozet-alt">Giriş ve çıkış tarihini seçin</small></p>
           </div>
           <div>
           <a class="dugme dugme-ana" id="gonder" href="https://wa.me/905322137150?text=Merhaba%2C%20Morisi%20Konak%20i%C3%A7in%20yer%20ay%C4%B1rtmak%20istiyorum.%20Giri%C5%9F%3A%20%E2%80%A6%20%C3%87%C4%B1k%C4%B1%C5%9F%3A%20%E2%80%A6%20Ki%C5%9Fi%3A%20%E2%80%A6" rel="noopener">
@@ -584,8 +584,8 @@ Giriş: …  Çıkış: …  Kişi: …</output>
 
   /* rezervasyon fişi */
   var TEL='905322137150', DIL='tr';
-  var M={tr:{selam:'Merhaba, Morisi Konak için yer ayırtmak istiyorum.',oda:'Oda: ',gir:'Giriş: ',cik:'Çıkış: ',gece:' gece',kisi:'Kişi: ',kisi2:' kişi',sec:'Tarihleri seçin'},
-         en:{selam:"Hello, I'd like to book a room at Morisi Konak.",oda:'Room: ',gir:'Check-in: ',cik:'Check-out: ',gece:' nights',kisi:'Guests: ',kisi2:' guests',sec:'Choose your dates'}};
+  var M={tr:{selam:'Merhaba, Morisi Konak için yer ayırtmak istiyorum.',oda:'Oda: ',gir:'Giriş: ',cik:'Çıkış: ',gece:' gece',kisi:'Kişi: ',kisi2:' kişi',sec:'Giriş ve çıkış tarihini seçin',bos:'Kaç gece?'},
+         en:{selam:"Hello, I'd like to book a room at Morisi Konak.",oda:'Room: ',gir:'Check-in: ',cik:'Check-out: ',gece:' nights',kisi:'Guests: ',kisi2:' guests',sec:'Choose check-in and check-out',bos:'How many nights?'}};
   function dilKur(d){
     DIL=d;document.documentElement.lang=d;
     document.querySelectorAll('[data-en]').forEach(function(e){if(e.dataset.tr===undefined)e.dataset.tr=e.innerHTML;e.innerHTML=d==='en'?e.dataset.en:e.dataset.tr});
@@ -610,7 +610,7 @@ Giriş: …  Çıkış: …  Kişi: …</output>
     satirlar.push(t.kisi+k);
     var m=satirlar.join('\n');
     mesaj.textContent=m;
-    ozet.firstChild.nodeValue=(gece||'—')+t.gece;
+    ozet.firstChild.nodeValue=gece?(gece+t.gece):t.bos;
     document.getElementById('ozet-alt').textContent=gece?(k+t.kisi2):t.sec;
     gonder.href='https://wa.me/'+TEL+'?text='+encodeURIComponent(m);
   }
