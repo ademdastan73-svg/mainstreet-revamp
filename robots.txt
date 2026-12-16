@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ademdastan73-svg.github.io/mainstreet-revamp/sitemap.xml
