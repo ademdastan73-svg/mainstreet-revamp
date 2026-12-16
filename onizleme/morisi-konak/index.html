@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morisi Konak · Alaçatı butik otel · Doğrudan rezervasyon</title>
+<meta name="description" content="Alaçatı'nın merkezinde, havuzlu bahçeli taş konak. Rezervasyon fişini doldurun, WhatsApp'tan doğrudan otele yazın.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1e1a17">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%231e1a17%22/%3E%3Ctext x=%2216%22 y=%2224%22 text-anchor=%22middle%22 font-family=%22serif%22 font-style=%22italic%22 font-size=%2222%22 fill=%22%23f3ece0%22%3EM%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="vendor/fonts/source-serif-4-roman-tr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/hero-konak-dikey-600.webp" imagesrcset="img/hero-konak-dikey-600.webp 600w, img/hero-konak-dikey-900.webp 900w" imagesizes="100vw" media="(max-width:700px)">
+<link rel="preload" as="image" href="img/hero-konak-1200.webp" imagesrcset="img/hero-konak-800.webp 800w, img/hero-konak-1200.webp 1200w, img/hero-konak-1600.webp 1600w" imagesizes="100vw" media="(min-width:701px)">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+@font-face{font-family:"Source Serif";font-style:normal;font-weight:400 700;font-display:swap;src:url(vendor/fonts/source-serif-4-roman-tr.woff2) format("woff2")}
+@font-face{font-family:"Source Serif";font-style:italic;font-weight:400;font-display:swap;src:url(vendor/fonts/source-serif-4-italic-tr.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:200 800;font-display:swap;src:url(vendor/fonts/manrope-latin-wght.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:200 800;font-display:swap;src:url(vendor/fonts/manrope-latin-ext-wght.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+A720-A7FF}
+
+/* TS-PRO #11: tek kaynaklı değişkenler */
+:root{
+  --renk-kagit:#f3ece0;       /* 60 */
+  --renk-kagit-2:#e9dfcf;
+  --renk-murekkep:#1e1a17;    /* 30 */
+  --renk-soluk:#5d534a;
+  --renk-vurgu:#1d5a80;       /* 10: CTA ve tek vurgu satırı */
+  --renk-vurgu-koyu:#144662;
+  --renk-kiremit:#9a3e23;     /* yalnız Avlu bölümü */
+  --renk-cizgi:rgba(30,26,23,.16);
+  --bosluk-1:.5rem;--bosluk-2:1rem;--bosluk-3:1.5rem;--bosluk-4:2.5rem;--bosluk-5:4rem;--bosluk-6:7rem;
+  --tip-dev:clamp(4.6rem,1rem + 17vw,15rem);
+  --tip-h2:clamp(2.4rem,1.2rem + 4.4vw,5rem);
+  --tip-h3:clamp(1.4rem,1.1rem + 1vw,2rem);
+  --tip-govde:clamp(1rem,.96rem + .2vw,1.125rem);
+  --tip-etiket:.74rem;
+  --serif:"Source Serif",Georgia,"Times New Roman",serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --egri:cubic-bezier(.2,.7,.2,1);
+  --genislik:78rem;
+  --ust-h:4rem;
+  --cumba:polygon(0 0,100% 0,100% 84%,86% 100%,14% 100%,0 84%);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--ust-h) + 1rem)}
+body{margin:0;font-family:var(--sans);font-size:var(--tip-govde);line-height:1.62;color:var(--renk-murekkep);background:var(--renk-kagit);overflow-x:hidden;
+  /* TS-PRO #5: sıcak kâğıt + gürültü */
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E")}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--renk-vurgu);outline-offset:3px;border-radius:4px}
+.sar{width:min(100% - 2.5rem,var(--genislik));margin-inline:auto}
+.etiket{font-size:var(--tip-etiket);font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.serif{font-family:var(--serif)}
+.atla{position:absolute;left:-999px;top:0;background:var(--renk-murekkep);color:#fff;padding:.6rem 1rem;z-index:30}
+.atla:focus{left:1rem;top:1rem}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.02em;line-height:1;margin:0}
+em{font-style:italic}
+.not-onizleme{display:inline-flex;gap:.5rem;align-items:baseline;font-size:.82rem;line-height:1.45;padding:.55rem .8rem;border:1px dashed currentColor;border-radius:8px;opacity:.85}
+.not-onizleme b{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+
+/* üst çubuk */
+.ust{position:sticky;top:0;z-index:20;height:var(--ust-h);background:rgba(243,236,224,.94);border-bottom:1px solid var(--renk-cizgi)}
+@supports (backdrop-filter:blur(8px)){.ust{background:rgba(243,236,224,.8);backdrop-filter:blur(12px)}}
+.ust .sar{display:flex;align-items:center;gap:var(--bosluk-3);height:100%}
+.marka{font-family:var(--serif);font-size:1.55rem;font-weight:600;text-decoration:none;letter-spacing:-.02em;margin-right:auto;line-height:1}
+.marka em{font-weight:400;font-size:1rem;color:var(--renk-soluk);margin-left:.2rem}
+.menu{display:flex;gap:var(--bosluk-3);font-size:.92rem;font-weight:600}
+.menu a{text-decoration:none;padding:.6rem 0}
+.menu a:hover{color:var(--renk-vurgu)}
+.dugme{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:2.9rem;padding:.75rem 1.35rem;border-radius:99px;font-family:var(--sans);font-weight:700;font-size:.98rem;text-decoration:none;border:0;cursor:pointer;transition:background .25s var(--egri),color .25s,transform .25s var(--egri)}
+.dugme svg{width:1.15rem;height:1.15rem;flex:none}
+.dugme-ana{background:var(--renk-vurgu);color:#fff}
+.dugme-ana:hover{background:var(--renk-vurgu-koyu);transform:translateY(-1px)}
+.dugme-cizgi{box-shadow:inset 0 0 0 1.5px currentColor;background:transparent;color:inherit}
+.dugme-cizgi:hover{background:var(--renk-murekkep);color:var(--renk-kagit)}
+.ust .dugme{min-height:2.75rem;padding:.5rem 1.05rem;font-size:.9rem}
+.ara{gap:.4rem}
+.mmenu{display:none;position:relative}
+.ara-menu{display:block}
+.mmenu summary{list-style:none;cursor:pointer;min-height:2.75rem;min-width:2.75rem;display:flex;align-items:center;justify-content:center;gap:.4rem;font-weight:700;font-size:.9rem;padding:0 .8rem;border-radius:99px;box-shadow:inset 0 0 0 1.5px var(--renk-murekkep)}
+.mmenu summary::-webkit-details-marker{display:none}
+.mmenu nav{position:absolute;right:0;top:calc(100% + .6rem);width:min(16rem,80vw);background:var(--renk-kagit);border:1px solid var(--renk-cizgi);border-radius:14px;padding:.4rem;box-shadow:0 20px 40px -20px rgba(0,0,0,.35)}
+.mmenu nav a{display:flex;align-items:center;min-height:2.9rem;padding:0 .9rem;border-radius:8px;text-decoration:none;font-weight:600}
+.mmenu nav a:hover{background:var(--renk-kagit-2)}
+
+/* açılış: TS-PRO #7 (fotoğraf + perde) #1 (logo boyu başlık) #2 (tek italik vurgu) #8 (cam kart) #9 (≤1,2 sn) */
+.acilis{position:relative;min-height:calc(100svh - var(--ust-h));display:flex;align-items:flex-end;color:#fff;isolation:isolate;overflow:hidden}
+.acilis picture,.acilis picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.acilis picture img{object-position:50% 50%}
+.acilis::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,16,13,.72) 0%,rgba(20,16,13,.45) 38%,rgba(20,16,13,0) 65%),linear-gradient(180deg,rgba(20,16,13,.15) 0%,rgba(20,16,13,.2) 40%,rgba(20,16,13,.88) 100%)}
+.acilis .giris{text-shadow:0 1px 12px rgba(0,0,0,.45)}
+.acilis .sar{padding:var(--bosluk-5) 0 var(--bosluk-4);display:grid;grid-template-columns:1fr auto;gap:var(--bosluk-4);align-items:end}
+.acilis .etiket{color:#efe6d8}
+.dev{font-size:var(--tip-dev);font-weight:500;line-height:.82;letter-spacing:-.045em;margin:.6rem 0 .2rem;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+.dev .vurgu{display:block;font-style:italic;font-weight:400;font-size:.42em;letter-spacing:-.02em;line-height:1;margin-top:.12em;color:#cfe4f2}
+.acilis .giris{max-width:33rem;font-size:1.12rem;color:#f1ebe2;margin:var(--bosluk-3) 0 var(--bosluk-3)}
+.acilis .eylem{display:flex;flex-wrap:wrap;gap:.8rem}
+.acilis .dugme-cizgi{color:#fff}
+.acilis .dugme-cizgi:hover{background:#fff;color:var(--renk-murekkep)}
+.cam{display:block;text-decoration:none;max-width:15rem;padding:1rem 1.15rem;border-radius:18px;color:var(--renk-murekkep);background:rgba(243,236,224,.95);border:1px solid rgba(255,255,255,.6);font-size:.86rem;line-height:1.45}
+@supports (backdrop-filter:blur(16px)){.cam{background:rgba(243,236,224,.7);backdrop-filter:blur(16px)}}
+.cam strong{font-family:var(--serif);font-size:2.2rem;font-weight:600;line-height:1;display:block}
+.puanlar{display:flex;gap:1.2rem;margin:.3rem 0}
+.puanlar a{text-decoration:none;font-weight:700}
+.puanlar a:hover strong{color:var(--renk-vurgu)}
+.cam-alt{display:block;font-size:.78rem;color:var(--renk-soluk)}
+.cam .yildiz{color:#9a6b12;letter-spacing:.1em}
+.cam u{text-underline-offset:3px}
+.foto-not{position:absolute;right:1rem;top:1rem;font-size:.7rem;color:rgba(255,255,255,.8);letter-spacing:.06em}
+@keyframes yuksel{from{opacity:0;transform:translateY(.25em)}to{opacity:1;transform:none}}
+.dev,.acilis .giris,.acilis .eylem{animation:yuksel 1s var(--egri) both}
+.acilis .giris{animation-delay:.12s}.acilis .eylem{animation-delay:.2s}
+
+/* iki otel: künye */
+.kunye{padding:var(--bosluk-6) 0 var(--bosluk-5)}
+.kunye-bas{display:grid;grid-template-columns:auto 1fr;gap:var(--bosluk-4);align-items:end;border-bottom:1px solid var(--renk-murekkep);padding-bottom:var(--bosluk-3);margin-bottom:var(--bosluk-4)}
+.kunye-bas h2{font-size:var(--tip-h2)}
+.kunye-bas p{margin:0;max-width:30rem;color:var(--renk-soluk);justify-self:end}
+.oteller{display:grid;grid-template-columns:1.1fr .9fr;gap:var(--bosluk-4)}
+.otel{position:relative;display:grid;text-decoration:none;border-radius:4px}
+.otel-no{font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--renk-soluk)}
+.otel h3{font-size:clamp(2rem,1.3rem + 2.4vw,3.4rem);margin:.3rem 0 .5rem}
+.otel p{margin:0 0 var(--bosluk-2);color:var(--renk-soluk);max-width:28rem}
+.otel .ok{font-weight:700;font-size:.95rem;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px}
+.otel-konak{grid-template-columns:.9fr 1.1fr;gap:var(--bosluk-3);align-items:end}
+.otel-konak .cumba{clip-path:var(--cumba);aspect-ratio:21/20;overflow:hidden}
+.otel-konak .cumba img{width:100%;height:100%;object-fit:cover}
+.otel-avlu{background:var(--renk-kiremit);color:#fbf1e9;padding:var(--bosluk-4);align-content:end;min-height:24rem;overflow:hidden}
+.otel-avlu .otel-no,.otel-avlu p{color:#f6dfd2}
+.otel-avlu{grid-template-columns:.75fr 1fr;gap:var(--bosluk-3);align-items:end}
+.kemer-kucuk{border-radius:999px 999px 0 0;overflow:hidden;aspect-ratio:3/4;position:relative}
+.kemer-kucuk img{width:100%;height:100%;object-fit:cover}
+.otel-avlu .harf{position:absolute;right:-.06em;top:-.18em;font-family:var(--serif);font-style:italic;font-size:clamp(10rem,6rem + 12vw,19rem);line-height:1;color:rgba(255,255,255,.1);pointer-events:none}
+
+/* bölüm başı */
+.bolum{padding:var(--bosluk-6) 0}
+.bolum-bas{display:grid;grid-template-columns:auto 1fr;gap:0 var(--bosluk-4);align-items:start;margin-bottom:var(--bosluk-5)}
+.bolum-no{font-family:var(--serif);font-size:clamp(4rem,2rem + 7vw,9rem);line-height:.8;font-weight:400;color:transparent;-webkit-text-stroke:1.5px var(--renk-murekkep)}
+.bolum-bas h2{font-size:var(--tip-h2)}
+.bolum-bas h2 em{display:block;font-weight:400;color:var(--renk-vurgu)}
+.bolum-bas .lead{grid-column:2;max-width:38rem;font-size:1.15rem;color:var(--renk-soluk);margin:var(--bosluk-3) 0 0}
+.kaynak{font-size:.8rem;color:var(--renk-soluk)}
+
+/* fotoğraf sistemi: tek ölçü dili, tek köşe, tek yazı stili */
+.foto{margin:0;position:relative;overflow:hidden;border-radius:14px;aspect-ratio:4/5;background:#d9cfc0}
+.foto.genis{aspect-ratio:21/9}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s var(--egri)}
+.foto:hover img{transform:scale(1.04)}
+.foto figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.4rem 1rem .85rem;color:#fff;font-size:.85rem;line-height:1.35;background:linear-gradient(180deg,transparent,rgba(20,16,13,.7))}
+.izgara{display:grid;gap:14px;grid-template-columns:repeat(4,1fr)}
+.izgara-3{grid-template-columns:repeat(3,1fr)}
+.izgara .genis{grid-column:1/-1}
+.bahce,.kahvalti2{padding:var(--bosluk-6) 0}
+.kahvalti2{background:#efe6d8}
+.ic{overflow:hidden}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .kolaj .ic img{animation:yakinlas linear both;animation-timeline:view();animation-range:entry 0% cover 60%}
+    @keyframes yakinlas{from{transform:scale(1.12)}to{transform:scale(1)}}
+  }
+}
+
+/* odalar: tipografik liste + fişe ekle */
+.odalar{margin-top:var(--bosluk-6);border-top:1px solid var(--renk-murekkep)}
+.odalar-bas{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:var(--bosluk-2) 0}
+.oda{display:grid;grid-template-columns:3rem 1fr auto;gap:var(--bosluk-3);align-items:center;padding:var(--bosluk-3) 0;border-top:1px solid var(--renk-cizgi)}
+.oda .sira{font-family:var(--serif);font-style:italic;color:var(--renk-soluk)}
+.oda h3{font-size:var(--tip-h3);font-weight:500}
+.oda .dugme{min-height:2.75rem;padding:.5rem 1rem;font-size:.88rem}
+
+/* yorum */
+.alinti{margin:var(--bosluk-6) 0 0;display:grid;grid-template-columns:1.4fr 1fr;gap:var(--bosluk-5);align-items:end}
+.alinti blockquote{margin:0}
+.buyuk p.asil{font-family:var(--serif);font-style:italic;font-size:clamp(1.9rem,1.2rem + 2.6vw,3.5rem);line-height:1.08;letter-spacing:-.02em;margin:0}
+.buyuk p.asil::before{content:"“";display:block;font-size:1.8em;line-height:.5;color:var(--renk-vurgu)}
+.ceviri{color:var(--renk-soluk);font-size:.95rem;margin:var(--bosluk-2) 0 0}
+.ceviri i{font-style:normal;font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--renk-cizgi);border-radius:4px;padding:.05rem .35rem;margin-right:.45rem}
+cite{display:block;font-style:normal;font-weight:700;font-size:.88rem;margin-top:var(--bosluk-2)}
+cite span{font-weight:500;color:var(--renk-soluk)}
+.dar{padding:var(--bosluk-3) 0;border-top:1px solid var(--renk-cizgi)}
+.dar p.asil{font-family:var(--serif);font-size:1.35rem;line-height:1.3;margin:0}
+.puan{grid-column:1/-1;font-size:.85rem;color:var(--renk-soluk);margin:0}
+.puan a{font-weight:700}
+
+a.harita-daire{display:block;cursor:pointer;transition:transform .3s}a.harita-daire:hover{transform:scale(1.02)}a.harita-daire:focus-visible{outline:3px solid #1d5a80;outline-offset:4px}
+.hak-foto{max-width:420px;width:100%}
+.dil-dugme{font:inherit;background:none;border:1.5px solid currentColor;border-radius:999px;padding:.2rem .7rem;cursor:pointer;color:inherit;letter-spacing:.04em}
+.onizleme-rozet{position:fixed;left:12px;bottom:12px;z-index:60;font:600 .68rem/1 Manrope,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(20,16,13,.72);padding:.5rem .7rem;border-radius:999px;pointer-events:none;backdrop-filter:blur(4px)}
+/* kiremit doku (Profesör: turuncuyu koru) */
+.hakkimizda.avlu h2 em{color:#ffd9c4}.hakkimizda.avlu p{color:#fbf1e9}.hakkimizda.avlu .not-onizleme{border-color:rgba(255,255,255,.5);color:#fbf1e9}
+.avlu{background:var(--renk-kiremit);color:#fbf1e9}
+.avlu .bolum-no{-webkit-text-stroke-color:#fbf1e9}
+.avlu .bolum-bas h2 em{color:#ffd9c4}
+.avlu .bolum-bas .lead,.avlu .kaynak{color:#f6dfd2}
+.avlu .kolaj figcaption,.avlu .puan,.avlu .odalar .kaynak{color:#f6dfd2}
+.avlu .kolaj figcaption b,.avlu .oda .sira{color:#fff}
+.avlu .odalar,.avlu .oda{border-color:rgba(255,255,255,.3)}
+.avlu .odalar{border-top-color:#fbf1e9}
+.avlu .etiket{color:#fbf1e9}
+.oda h3 small{display:block;font-family:var(--sans);font-size:.85rem;font-weight:500;letter-spacing:0;margin-top:.3rem}
+.a1{grid-column:1/8;grid-row:1/3}.a1 .ic{aspect-ratio:3/2}
+.a2{grid-column:8/10;grid-row:1}.a2 .ic{aspect-ratio:1;border-radius:50%}
+.a3{grid-column:10/13;grid-row:1}.a3 .ic{aspect-ratio:1}
+.a4{grid-column:8/13;grid-row:2}.a4 .ic{aspect-ratio:3/2}
+.a5{grid-column:1/5;grid-row:3;margin-top:var(--bosluk-3)}.a5 .ic{aspect-ratio:3/2}
+.a6{grid-column:5/10;grid-row:3/5;margin-top:calc(var(--bosluk-5)*1.2)}.a6 .ic{aspect-ratio:3/2}
+.a7{grid-column:10/13;grid-row:3;margin-top:var(--bosluk-3)}.a7 .ic{aspect-ratio:2/3}
+.a8{grid-column:2/5;grid-row:4}.a8 .ic{aspect-ratio:1}
+.kahvalti{position:relative;color:#fff;isolation:isolate;min-height:clamp(26rem,60vw,40rem);display:flex;align-items:flex-end;overflow:hidden}
+.kahvalti>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.kahvalti::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,16,13,.88) 0%,rgba(20,16,13,.55) 38%,rgba(20,16,13,0) 70%)}
+.kah-yazi{max-width:30rem;padding:var(--bosluk-5) 0}
+.kah-yazi h2{font-size:var(--tip-h2);margin:.5rem 0 var(--bosluk-3)}
+.kah-yazi h2 em{display:block;font-weight:400;color:#ffd9c4}
+.kah-yazi p{color:#efe6d8}
+.kah-yazi .kaynak{color:#d9cfc2}
+.avlu .dugme-ana{background:#fbf1e9;color:var(--renk-kiremit)}
+.avlu .dugme-ana:hover{background:#fff}
+
+/* rezervasyon fişi: imza etkileşimi */
+.fis-bolum{background:var(--renk-murekkep);color:var(--renk-kagit)}
+.fis-bolum .bolum-no{-webkit-text-stroke-color:var(--renk-kagit)}
+.fis-bolum .bolum-bas h2 em{color:#9ec7e2}
+.fis-bolum .bolum-bas .lead{color:#cfc5b8}
+.fis{display:grid;grid-template-columns:1fr 15rem;background:var(--renk-kagit);color:var(--renk-murekkep);border-radius:18px;position:relative;
+  -webkit-mask:radial-gradient(circle 14px at calc(100% - 15rem) 0,transparent 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 14px at calc(100% - 15rem) 100%,transparent 98%,#000) bottom/100% 51% no-repeat;
+          mask:radial-gradient(circle 14px at calc(100% - 15rem) 0,transparent 98%,#000) top/100% 51% no-repeat,radial-gradient(circle 14px at calc(100% - 15rem) 100%,transparent 98%,#000) bottom/100% 51% no-repeat}
+.fis-sol{padding:var(--bosluk-4);display:grid;gap:var(--bosluk-3)}
+.fis-sag{padding:var(--bosluk-4) var(--bosluk-3);border-left:2px dashed var(--renk-cizgi);display:flex;flex-direction:column;justify-content:space-between;gap:var(--bosluk-3)}
+.fis fieldset{border:0;margin:0;padding:0;min-width:0}
+.fis legend,.alanlar label>span,.fis-etiket{display:block;font-size:var(--tip-etiket);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--renk-soluk);margin-bottom:.5rem}
+.secim{display:flex;flex-wrap:wrap;gap:.5rem}
+.secim label{position:relative}
+.secim input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.secim span{display:inline-flex;align-items:center;min-height:2.9rem;padding:0 1.2rem;border-radius:99px;box-shadow:inset 0 0 0 1.5px var(--renk-cizgi);font-family:var(--serif);font-size:1.15rem;font-weight:500}
+.secim input:checked+span{background:var(--renk-murekkep);color:var(--renk-kagit);box-shadow:none}
+.secim input:focus-visible+span{outline:3px solid var(--renk-vurgu);outline-offset:3px}
+.alanlar{display:grid;grid-template-columns:1.3fr 1fr 1fr .8fr;gap:var(--bosluk-2)}
+.fis select,.fis input[type=date],.fis input[type=number]{width:100%;min-height:2.9rem;font:inherit;font-size:1rem;color:inherit;background:#fffaf2;border:1.5px solid var(--renk-cizgi);border-radius:10px;padding:.45rem .7rem}
+.fis-mesaj{display:block;font-family:var(--serif);font-size:1.05rem;line-height:1.45;white-space:pre-line;margin:0;padding:var(--bosluk-2);background:var(--renk-kagit-2);border-radius:10px;min-height:7rem}
+.fis-no{font-family:var(--serif);font-style:italic;font-size:1rem;color:var(--renk-soluk)}
+.fis-ozet{font-family:var(--serif);font-size:2.6rem;line-height:1;margin:.3rem 0 0}
+.fis-ozet small{display:block;font-family:var(--sans);font-size:.85rem;color:var(--renk-soluk);margin-top:.4rem}
+.fis-sag .dugme{width:100%}
+.fis-sag>div:last-child{display:grid;gap:.7rem}
+.fis-kime{font-size:.82rem;color:var(--renk-soluk);margin:0}
+.fis-kime span{font-size:.75rem}
+.js .fis-kime span{display:none}
+.fis-alt{font-size:.82rem;color:#cfc5b8;margin:var(--bosluk-3) 0 0;max-width:44rem}
+
+/* hakkımızda */
+.hakkimizda .sar{display:grid;grid-template-columns:.8fr 1.2fr;gap:var(--bosluk-5);align-items:center}
+.kemer{border-radius:999px 999px 0 0;overflow:hidden;aspect-ratio:22/17}
+.kemer img{width:100%;height:100%;object-fit:cover}
+.hakkimizda h2{font-size:var(--tip-h2);margin:.5rem 0 var(--bosluk-3)}
+.hakkimizda p{max-width:36rem}
+
+/* konum */
+.konum{background:var(--renk-kagit-2)}
+.konum .sar{display:grid;grid-template-columns:1fr 1fr;gap:var(--bosluk-5);align-items:center}
+.konum h2{font-size:var(--tip-h2);margin:.5rem 0 var(--bosluk-3)}
+.adres{font-style:normal;font-family:var(--serif);font-size:1.45rem;line-height:1.35;margin-bottom:var(--bosluk-3)}
+.liste{list-style:none;padding:0;margin:0 0 var(--bosluk-3)}
+.liste li{border-bottom:1px solid var(--renk-cizgi)}
+.liste a,.liste span{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:3rem;text-decoration:none;font-weight:600}
+.liste a::after{content:"→";color:var(--renk-vurgu)}
+.harita{margin:0;justify-self:center;width:100%;max-width:27rem;text-align:center}
+.harita-daire{position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 10px var(--renk-kagit),0 24px 50px -28px rgba(30,26,23,.55)}
+.harita-daire img{width:100%;height:100%;object-fit:cover;filter:sepia(.25) saturate(.9)}
+.pin{position:absolute;left:50%;top:50%;width:44px;height:55px;transform:translate(-50%,-100%);filter:drop-shadow(0 4px 6px rgba(0,0,0,.3))}
+.harita-ad{position:absolute;left:50%;top:calc(50% + .6rem);transform:translateX(-50%);background:var(--renk-murekkep);color:#fff;font-size:.75rem;font-weight:700;letter-spacing:.06em;padding:.25rem .6rem;border-radius:99px;white-space:nowrap}
+.harita figcaption{font-size:.8rem;color:var(--renk-soluk);margin-top:1.2rem}
+
+/* EN */
+
+.alt{padding:var(--bosluk-5) 0;font-size:.84rem;color:var(--renk-soluk)}
+.alt .sar{display:grid;grid-template-columns:auto 1fr;gap:var(--bosluk-4);align-items:start}
+.alt .marka{font-size:2.4rem}
+.alt p{margin:0 0 .5rem;max-width:48rem}
+
+/* belirme: yalnız JS varken gizler */
+.js .belir{opacity:0;transform:translateY(22px);transition:opacity .9s var(--egri),transform .9s var(--egri)}
+.js .belir.gorundu{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .js .belir{opacity:1;transform:none;transition:none}
+  .dev,.acilis .giris,.acilis .eylem{animation:none}
+  .dugme{transition:none}
+}
+
+@media (max-width:1000px){
+  .menu,.ust .dugme-ana{display:none}
+  .mmenu{display:block}
+  .oteller,.hakkimizda .sar,.konum .sar,.alinti{grid-template-columns:1fr}
+  .fis{grid-template-columns:1fr;-webkit-mask:none;mask:none}
+  .fis-sag{border-left:0;border-top:2px dashed var(--renk-cizgi)}
+  .alanlar{grid-template-columns:1fr 1fr}
+}
+@media (max-width:700px){
+  :root{--bosluk-6:4.5rem}
+  .acilis .sar{grid-template-columns:1fr;padding-bottom:var(--bosluk-3)}
+  .acilis::before{background:linear-gradient(180deg,rgba(20,16,13,.1) 0%,rgba(20,16,13,.35) 38%,rgba(20,16,13,.93) 100%)}
+  .cam{max-width:none;display:flex;align-items:center;gap:.9rem;padding:.7rem .9rem}
+  .cam strong{font-size:1.7rem}
+  .cam .yildiz{display:none}
+  .acilis .eylem .dugme{flex:1 1 auto}
+  .kunye-bas{grid-template-columns:1fr}
+  .kunye-bas p{justify-self:start}
+  .otel-konak{grid-template-columns:1fr}
+  .otel-avlu{min-height:20rem;padding:var(--bosluk-3)}
+  .bolum-bas{grid-template-columns:1fr}
+  .bolum-bas .lead{grid-column:1}
+  .bolum-no{font-size:4rem;margin-bottom:.6rem}
+  .izgara,.izgara-3{grid-template-columns:repeat(2,1fr);gap:10px}
+  .foto.genis{aspect-ratio:16/10}
+  .foto figcaption{font-size:.78rem;padding:2rem .7rem .6rem}
+  .a1,.a4,.a6{grid-column:1/7;grid-row:auto;margin:0}
+  .a2{grid-column:1/3;grid-row:auto;align-self:center}.a3{grid-column:3/7;grid-row:auto}
+  .a5{grid-column:1/7;grid-row:auto;margin:0}.a7{grid-column:1/4;grid-row:auto;margin:0}.a8{grid-column:4/7;grid-row:auto;align-self:end}
+  .otel-avlu{grid-template-columns:.8fr 1fr}
+  .kahvalti{min-height:34rem}
+  .kahvalti>img{object-position:30% 50%}
+  .kahvalti::before{background:linear-gradient(180deg,rgba(20,16,13,0) 20%,rgba(20,16,13,.85) 75%)}
+  .oda{grid-template-columns:2rem 1fr;gap:.4rem 1rem}
+  .oda .dugme{grid-column:2;justify-self:start}
+  .alanlar{grid-template-columns:1fr}
+  .fis-sol,.fis-sag{padding:var(--bosluk-3)}
+  .alt .sar{grid-template-columns:1fr}
+}
+@media (max-width:380px){
+  .ust .sar{gap:.5rem}
+  .marka{font-size:1.35rem}
+  .marka em{display:none}
+  .ust .ara span{display:none}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {"@type":"Hotel","@id":"#konak","name":"Morisi Konak","url":"https://morisikonak.com/","telephone":"+90 532 213 71 50",
+     "image":"img/hero-konak-1200.webp",
+     "address":{"@type":"PostalAddress","streetAddress":"Alaçatı Mahallesi, 11088 Sokak No: 27","addressLocality":"Çeşme","addressRegion":"İzmir","addressCountry":"TR"},
+     "sameAs":["https://www.instagram.com/morisikonak/"]}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<div class="onizleme-rozet" aria-hidden="true">MainStreet Revamp · önizleme</div>
+
+<header class="ust" id="ust">
+  <div class="sar">
+    <a class="marka" href="#">Morisi<em>Konak</em></a>
+    <nav class="menu" aria-label="Sayfa içi">
+      <a href="#konak" data-en="Rooms">Odalar</a>
+      <a href="#bahce" data-en="Garden">Bahçe</a>
+      <a href="#kahvalti" data-en="Breakfast">Kahvaltı</a>
+      <a href="#fis" data-en="Booking">Rezervasyon</a>
+      <a href="#hakkimizda" data-en="About">Hakkımızda</a>
+      <a href="#konum" data-en="Location">Konum</a>
+      <button type="button" class="dil-dugme" data-dil aria-label="Switch to English" lang="en">EN</button>
+    </nav>
+    <a class="ara" href="tel:+905322137150" aria-label="Ara: 0532 213 71 50"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" width="18" height="18"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></svg><span>Ara</span></a>
+    <a class="dugme dugme-ana" href="#fis" data-en="Book now">Yer ayırt</a>
+    <details class="mmenu" id="mmenu">
+      <summary data-en="Menu">Menü</summary>
+      <nav aria-label="Telefon menüsü">
+        <a href="#konak" data-en="Rooms">Odalar</a>
+        <a href="#bahce" data-en="Garden &amp;amp; pool">Bahçe ve havuz</a>
+        <a href="#kahvalti" data-en="Breakfast">Kahvaltı</a>
+        <a href="#fis" data-en="Booking slip">Rezervasyon fişi</a>
+        <a href="#hakkimizda" data-en="About">Hakkımızda</a>
+        <a href="#konum" data-en="Location &amp;amp; contact">Konum ve iletişim</a>
+        <button type="button" class="dil-dugme" data-dil lang="en">English</button>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="icerik">
+  <section class="acilis" aria-labelledby="baslik">
+    <picture>
+      <source media="(max-width:700px)" srcset="img/hero-konak-dikey-600.webp 600w, img/hero-konak-dikey-900.webp 900w" sizes="100vw">
+      <img src="img/hero-konak-1200.webp" srcset="img/hero-konak-800.webp 800w, img/hero-konak-1200.webp 1200w, img/hero-konak-1600.webp 1600w" sizes="100vw" width="1200" height="900" alt="Morisi Konak: taş cephe, beyaz cumba, havuz ve hasır şemsiyeli bahçe" fetchpriority="high">
+    </picture>
+    <div class="sar">
+      <div>
+        <p class="etiket" data-en="Alaçatı · boutique hotel">Alaçatı · butik otel</p>
+        <h1 class="dev" id="baslik">Morisi <span class="vurgu">Konak</span></h1>
+        <p class="giris" data-en="Stone walls, white bay-window rooms and a pool garden, right in the heart of Alaçatı yet away from the noise. Fill in the slip and your message comes straight to us.">Alaçatı'nın tam kalbinde, gürültüden uzak taş konağımızda beyaz cumbalı odalar ve havuzlu bir bahçe sizi bekliyor. Fişi doldurun, mesajınız doğrudan bize gelsin.</p>
+        <div class="eylem">
+          <a class="dugme dugme-ana" href="#fis" data-en="Booking slip">Rezervasyon fişi</a>
+          <a class="dugme dugme-cizgi" href="tel:+905322137150" data-en="Call: +90 532 213 71 50">Ara: 0532 213 71 50</a>
+        </div>
+      </div>
+      <div class="cam">
+        <span class="yildiz" aria-hidden="true">★★★★★</span>
+        <span class="puanlar"><a href="https://www.google.com/maps/search/?api=1&amp;query=Morisi%20Konak%20Ala%C3%A7at%C4%B1" rel="noopener"><strong>4,9</strong>Konak</a></span>
+        <span class="cam-alt" data-en="Google rating · December 2026">Google puanı · Aralık 2026</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="konak" aria-labelledby="konak-b">
+    <div class="sar">
+      <div class="bolum-bas belir">
+        <span class="bolum-no" aria-hidden="true">01</span>
+        <h2 id="konak-b" data-en="Morisi Konak &lt;em&gt;Stone, wood, kilim.&lt;/em&gt;">Morisi Konak <em>Taş, ahşap, kilim.</em></h2>
+        <p class="lead" data-en="In the heart of Alaçatı, away from the noise; a place where you wake up to birdsong. Breakfast in the morning, the pool in the afternoon.">Alaçatı'nın tam kalbinde, gürültüden uzak; kuş sesleriyle güne merhaba diyeceğiniz bir adres. Sabah kahvaltı, öğleden sonra havuz başı.</p>
+      </div>
+      <div class="izgara belir">
+        <figure class="foto"><img src="img/ig-oda-a-1000.webp" srcset="img/ig-oda-a-600.webp 600w, img/ig-oda-a-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Taş duvarlı odada ahşap başlıklı çift kişilik yatak ve çiçekli perdeler" loading="lazy" decoding="async"><figcaption data-en="Stone wall, wooden bed">Taş duvar, ahşap yatak</figcaption></figure>
+        <figure class="foto"><img src="img/ig-oda-b-1000.webp" srcset="img/ig-oda-b-600.webp 600w, img/ig-oda-b-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Beyaz ferforje karyola, taş duvarda nişler ve renkli kilim" loading="lazy" decoding="async"><figcaption data-en="Wrought-iron bed, kilim">Ferforje karyola, kilim</figcaption></figure>
+        <figure class="foto"><img src="img/ig-oda-c-1000.webp" srcset="img/ig-oda-c-600.webp 600w, img/ig-oda-c-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Aplik ışığında taş duvar ve ferforje karyola" loading="lazy" decoding="async"><figcaption data-en="In the evening light">Akşam ışığında</figcaption></figure>
+        <figure class="foto"><img src="img/ig-merdiven-1000.webp" srcset="img/ig-merdiven-600.webp 600w, img/ig-merdiven-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Ferforje korkuluklu merdiven ve eski ahşap çerçeveli ayna" loading="lazy" decoding="async"><figcaption data-en="The staircase">Konağın merdiveni</figcaption></figure>
+      </div>
+
+      <div class="odalar belir">
+        <div class="odalar-bas"><p class="etiket" data-en="Our rooms">Konak'ın odaları</p></div>
+        <div class="oda"><span class="sira">a.</span><h3 data-en="Standard Room">Standart Oda</h3><a class="dugme dugme-cizgi fise" href="#fis" data-otel="konak" data-oda="Standart Oda" data-oda-en="Standard Room" data-en="Add to slip">Fişe ekle</a></div>
+        <div class="oda"><span class="sira">b.</span><h3 data-en="Triple Standard Room">Üç Kişilik Standart Oda</h3><a class="dugme dugme-cizgi fise" href="#fis" data-otel="konak" data-oda="Üç Kişilik Standart Oda" data-oda-en="Triple Standard Room" data-en="Add to slip">Fişe ekle</a></div>
+        <div class="oda"><span class="sira">c.</span><h3 data-en="Deluxe Room with Bay Window">Cumbalı Delux Oda</h3><a class="dugme dugme-cizgi fise" href="#fis" data-otel="konak" data-oda="Cumbalı Delux Oda" data-oda-en="Deluxe Room with Bay Window" data-en="Add to slip">Fişe ekle</a></div>
+      </div>
+
+      <div class="alinti" id="yorumlar">
+        <blockquote class="buyuk belir" lang="en">
+          <p class="asil">The owners are the nicest, most helpful souls you can meet.</p>
+          <p class="ceviri" lang="tr"><i data-en="Translation">Çeviri</i>Sahipleri tanıyabileceğiniz en nazik, en yardımsever insanlar.</p>
+          <cite>Majd A. <span>· Google · 28.07.2025</span></cite>
+        </blockquote>
+        <div class="belir">
+          <blockquote class="dar" lang="en">
+            <p class="asil">"close to the center of Alaçatı yet away from the noise"</p>
+            <p class="ceviri" lang="tr"><i data-en="Translation">Çeviri</i>Alaçatı'nın merkezine yakın ama gürültüden uzak.</p>
+            <cite>Amin J. <span>· Google · 30.08.2025</span></cite>
+          </blockquote>
+          <blockquote class="dar" lang="en">
+            <p class="asil">"The rooms were bright, spotless, and charming."</p>
+            <p class="ceviri" lang="tr"><i data-en="Translation">Çeviri</i>Odalar aydınlık, tertemiz ve çok şirindi.</p>
+            <cite>Didi B. <span>· Google · 26.06.2025</span></cite>
+          </blockquote>
+        </div>
+        <p class="puan" data-en="Morisi Konak, rated 4.9 on Google (December 2026) · &lt;a href=&quot;https://www.google.com/maps/search/?api=1&amp;amp;query=Morisi%20Konak%20Ala%C3%A7at%C4%B1&quot; rel=&quot;noopener&quot;&gt;Google reviews&lt;/a&gt;">Morisi Konak, Google'da 4,9 (Aralık 2026) · <a href="https://www.google.com/maps/search/?api=1&amp;query=Morisi%20Konak%20Ala%C3%A7at%C4%B1" rel="noopener">Google'daki yorumlar</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bahce" id="bahce" aria-labelledby="bahce-b">
+    <div class="sar">
+      <div class="bolum-bas belir">
+        <span class="bolum-no" aria-hidden="true">02</span>
+        <h2 id="bahce-b" data-en="A green courtyard &lt;em&gt;behind stone walls.&lt;/em&gt;">Taş konağın <em>yeşil avlusu.</em></h2>
+        <p class="lead" data-en="Sun loungers by the pool, the shade of an olive tree, a table under the bougainvillea. The garden is yours all day.">Havuz başında şezlonglar, zeytin ağacının gölgesi, begonvillerin altında bir masa. Gün boyu bahçe sizin.</p>
+      </div>
+      <div class="izgara izgara-3 belir">
+        <figure class="foto genis"><img src="img/ig-kus-bakisi-1000.webp" srcset="img/ig-kus-bakisi-600.webp 600w, img/ig-kus-bakisi-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Yukarıdan Morisi Konak: kiremit çatı, havuz, şemsiyeler ve yeşil bahçe" loading="lazy" decoding="async"><figcaption data-en="Morisi Konak from above">Morisi Konak, yukarıdan</figcaption></figure>
+        <figure class="foto"><img src="img/ig-havuz-1000.webp" srcset="img/ig-havuz-600.webp 600w, img/ig-havuz-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Mavi havuz, hasır şemsiyeler ve begonviller" loading="lazy" decoding="async"><figcaption data-en="The pool">Havuz</figcaption></figure>
+        <figure class="foto"><img src="img/ig-zeytin-1000.webp" srcset="img/ig-zeytin-600.webp 600w, img/ig-zeytin-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Asırlık zeytin ağacı ve altında çiçekli bisiklet" loading="lazy" decoding="async"><figcaption data-en="Under the olive tree">Zeytin ağacının altı</figcaption></figure>
+        <figure class="foto"><img src="img/ig-bahce-masa-1000.webp" srcset="img/ig-bahce-masa-600.webp 600w, img/ig-bahce-masa-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Begonvillerin altında ahşap masa ve bankolar" loading="lazy" decoding="async"><figcaption data-en="A table in the garden">Bahçede bir masa</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="kahvalti2" id="kahvalti" aria-labelledby="kahvalti-b">
+    <div class="sar">
+      <div class="bolum-bas belir">
+        <span class="bolum-no" aria-hidden="true">03</span>
+        <h2 id="kahvalti-b" data-en="Village breakfast &lt;em&gt;in the garden.&lt;/em&gt;">Bahçede <em>serpme kahvaltı.</em></h2>
+        <p class="lead" data-en="We start the day with a long breakfast: cheeses, olives, meze, warm pastries and fresh tea. In the garden, under the pergola or by the pool.">Güne uzun bir kahvaltıyla başlıyoruz: peynirler, zeytinler, mezeler, sıcak börekler ve demli çay. Bahçede, çardak altında ya da havuz kenarında.</p>
+      </div>
+      <div class="izgara izgara-3 belir">
+        <figure class="foto"><img src="img/ig-kahvalti-serpme-1000.webp" srcset="img/ig-kahvalti-serpme-600.webp 600w, img/ig-kahvalti-serpme-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Bahçede kurulmuş serpme kahvaltı sofrası" loading="lazy" decoding="async"><figcaption data-en="Village breakfast">Serpme kahvaltı</figcaption></figure>
+        <figure class="foto"><img src="img/ig-kahvalti-meze-1000.webp" srcset="img/ig-kahvalti-meze-600.webp 600w, img/ig-kahvalti-meze-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Peynir tabağı, zeytinler ve mezeler" loading="lazy" decoding="async"><figcaption data-en="Cheeses and meze">Peynirler ve mezeler</figcaption></figure>
+        <figure class="foto"><img src="img/ig-kahvalti-cardak-1000.webp" srcset="img/ig-kahvalti-cardak-600.webp 600w, img/ig-kahvalti-cardak-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Çardak altında kahvaltı masası" loading="lazy" decoding="async"><figcaption data-en="Under the pergola">Çardak altında</figcaption></figure>
+        <figure class="foto"><img src="img/ig-kahvalti-masa-1000.webp" srcset="img/ig-kahvalti-masa-600.webp 600w, img/ig-kahvalti-masa-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Havuz kenarında uzun kahvaltı masası" loading="lazy" decoding="async"><figcaption data-en="By the pool">Havuz kenarında</figcaption></figure>
+        <figure class="foto"><img src="img/ig-kahvalti-borek-1000.webp" srcset="img/ig-kahvalti-borek-600.webp 600w, img/ig-kahvalti-borek-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Tabakta sıcak börekler ve Türk kahvesi" loading="lazy" decoding="async"><figcaption data-en="Warm pastries">Sıcak börekler</figcaption></figure>
+        <figure class="foto"><img src="img/ig-kahvalti-havuz-1000.webp" srcset="img/ig-kahvalti-havuz-600.webp 600w, img/ig-kahvalti-havuz-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Havuza bakan masada kahve ve meyve" loading="lazy" decoding="async"><figcaption data-en="Coffee by the pool">Havuza karşı bir kahve</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum fis-bolum" id="fis" aria-labelledby="fis-b">
+    <div class="sar">
+      <div class="bolum-bas belir">
+        <span class="bolum-no" aria-hidden="true">04</span>
+        <h2 id="fis-b" data-en="Booking slip &lt;em&gt;No middleman.&lt;/em&gt;">Rezervasyon fişi <em>Arada kimse yok.</em></h2>
+        <p class="lead" data-en="Choose your dates and room, and your WhatsApp message is ready. We reply to you directly.">Tarihlerinizi ve odanızı seçin, WhatsApp mesajınız hazır gelsin. Size doğrudan biz yanıt veriyoruz.</p>
+      </div>
+      <form class="fis belir" id="fisForm" onsubmit="return false" aria-describedby="fis-alt">
+        <div class="fis-sol">
+          <div class="alanlar">
+            <label><span data-en="Room">Oda</span>
+              <select name="oda" id="oda">
+                <option value="" data-en="Any room">Fark etmez</option>
+                <option data-en="Standard Room">Standart Oda</option>
+                <option data-en="Triple Standard Room">Üç Kişilik Standart Oda</option>
+                <option data-en="Deluxe Room with Bay Window">Cumbalı Delux Oda</option>
+              </select>
+            </label>
+            <label><span data-en="Check-in">Giriş</span><input type="date" name="giris" id="giris"></label>
+            <label><span data-en="Check-out">Çıkış</span><input type="date" name="cikis" id="cikis"></label>
+            <label><span data-en="Guests">Kişi</span><input type="number" name="kisi" id="kisi" min="1" max="6" value="2" inputmode="numeric"></label>
+          </div>
+          <div>
+            <span class="fis-etiket" data-en="Your message">Gidecek mesaj</span>
+            <output class="fis-mesaj" id="mesaj" for="oda giris cikis kisi" aria-live="polite">Merhaba, Morisi Konak için yer ayırtmak istiyorum.
+Giriş: …  Çıkış: …  Kişi: …</output>
+          </div>
+        </div>
+        <div class="fis-sag">
+          <div>
+            <span class="fis-no" data-en="Slip · Morisi Konak">Fiş · Morisi Konak</span>
+            <p class="fis-ozet" id="ozet">— gece<small id="ozet-alt">Tarihleri seçin</small></p>
+          </div>
+          <div>
+          <a class="dugme dugme-ana" id="gonder" href="https://wa.me/905322137150?text=Merhaba%2C%20Morisi%20Konak%20i%C3%A7in%20yer%20ay%C4%B1rtmak%20istiyorum.%20Giri%C5%9F%3A%20%E2%80%A6%20%C3%87%C4%B1k%C4%B1%C5%9F%3A%20%E2%80%A6%20Ki%C5%9Fi%3A%20%E2%80%A6" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg>
+            WhatsApp'ta gönder
+          </a>
+          <p class="fis-kime" data-en="Sent to: &lt;b id=&quot;fis-tel&quot;&gt;+90 532 213 71 50&lt;/b&gt;&lt;br&gt;&lt;span&gt;WhatsApp and phone: +90 532 213 71 50&lt;/span&gt;">Gideceği numara: <b id="fis-tel">0532 213 71 50</b><br><span>WhatsApp ve telefon: 0532 213 71 50</span></p>
+          </div>
+        </div>
+      </form>
+      <p class="fis-alt" id="fis-alt" data-en="We share prices and availability in our reply. Nothing is sent until you press &quot;Send&quot;.">Fiyat ve müsaitliği yanıtımızda bildiriyoruz. Mesajınız siz "Gönder"e basana kadar hiçbir yere gitmez.</p>
+    </div>
+  </section>
+
+  <section class="bolum hakkimizda avlu" id="hakkimizda" aria-labelledby="hak-b">
+    <div class="sar">
+      <figure class="foto hak-foto belir"><img src="img/ig-gece-fener-1000.webp" srcset="img/ig-gece-fener-600.webp 600w, img/ig-gece-fener-1000.webp 1000w" sizes="(max-width:700px) 46vw, 24vw" alt="Akşam fener ışığında taş duvar, eski ahşap kapı ve oturma köşesi" loading="lazy" decoding="async"></figure>
+      <div class="belir">
+        <p class="etiket" data-en="About us">Hakkımızda</p>
+        <h2 id="hak-b" data-en="Small hotel, &lt;em&gt;big welcome.&lt;/em&gt;">Küçük otel, <em>büyük ilgi.</em></h2>
+        <p data-en="Morisi Konak is a small boutique hotel in Alaçatı. We host our guests as if they were in our own home, from morning breakfast to evening conversation.">Morisi Konak, Alaçatı'da küçük bir butik otel. Misafirlerimizi kendi evimizde ağırlar gibi ağırlıyoruz; sabah kahvaltısından akşam sohbetine kadar.</p>
+        <p class="not-onizleme" data-en="&lt;b&gt;Preview note&lt;/b&gt;This section will be updated in your own words."><b>Önizleme notu</b>Bu bölüm sizin anlatımınızla güncellenecek.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum konum" id="konum" aria-labelledby="konum-b">
+    <div class="sar">
+      <div class="belir">
+        <p class="etiket" style="color:var(--renk-soluk)" data-en="Location &amp;amp; contact">Konum ve iletişim</p>
+        <h2 id="konum-b" data-en="How to &lt;em&gt;find us&lt;/em&gt;">Nasıl <em>bulunur?</em></h2>
+        <address class="adres">Morisi Konak<br>Alaçatı Mahallesi, 11088 Sokak No: 27<br>Alaçatı / Çeşme / İzmir</address>
+        <ul class="liste">
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Morisi%20Konak%2C%2011088%20Sokak%20No%3A%2027%2C%20Ala%C3%A7at%C4%B1%2C%20%C3%87e%C5%9Fme%2C%20%C4%B0zmir" rel="noopener" data-en="Open in Maps">Haritada aç</a></li>
+          <li><a href="tel:+905322137150" data-en="Phone &amp;amp; WhatsApp: +90 532 213 71 50">Telefon ve WhatsApp: 0532 213 71 50</a></li>
+          <li><a href="https://www.instagram.com/morisikonak/" rel="noopener">Instagram: @morisikonak</a></li>
+        </ul>
+      </div>
+      <figure class="harita belir">
+        <a class="harita-daire" href="https://www.google.com/maps/search/?api=1&amp;query=Morisi%20Konak%2C%2011088%20Sokak%20No%3A%2027%2C%20Ala%C3%A7at%C4%B1%2C%20%C3%87e%C5%9Fme%2C%20%C4%B0zmir" rel="noopener" aria-label="Morisi Konak'ı Haritalar uygulamasında aç">
+          <img src="img/harita-osm.webp" width="512" height="512" alt="Morisi Konak çevresinin haritası, Alaçatı merkez; konak ortadaki işaretin ucunda" loading="lazy" decoding="async">
+          <svg class="pin" viewBox="0 0 56 70" aria-hidden="true"><path d="M28 2C14 2 4 12.5 4 25.5 4 43 28 68 28 68s24-25 24-42.5C52 12.5 42 2 28 2Z" fill="#1d5a80" stroke="#fff" stroke-width="3"/><circle cx="28" cy="25" r="9" fill="#f3ece0"/></svg>
+          <span class="harita-ad" data-en="Morisi Konak · Open in Maps ↗">Morisi Konak · Haritada aç ↗</span>
+        </a>
+        <figcaption data-en="Central Alaçatı · Map data: © &lt;a href=&quot;https://www.openstreetmap.org/copyright&quot; rel=&quot;noopener&quot;&gt;OpenStreetMap contributors&lt;/a&gt;">Alaçatı merkez · Harita verisi: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap katkıcıları</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="alt">
+  <div class="sar">
+    <span class="marka">Morisi<em>Konak</em></span>
+    <div>
+      <p>Morisi Konak · Alaçatı Mahallesi, 11088 Sokak No: 27, Alaçatı / Çeşme / İzmir · <a href="tel:+905322137150">0532 213 71 50</a></p>
+      <p data-en="This page is a preview prepared by MainStreet Revamp and is not live. Photos are from morisikonak.com and the @morisikonak Instagram account; originals will be requested from the hotel. Map © OpenStreetMap contributors.">Bu sayfa MainStreet Revamp'ın hazırladığı bir önizlemedir, yayında değildir. Fotoğraflar morisikonak.com ve @morisikonak Instagram hesabından alınmıştır; satın alınırsa orijinalleri otelden istenecektir. Harita © OpenStreetMap katkıcıları.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var ust=document.getElementById('ust');
+  var dd=document.querySelectorAll('details.mmenu');
+  dd.forEach(function(d){d.addEventListener('click',function(e){if(e.target.tagName==='A')d.removeAttribute('open')});d.addEventListener('toggle',function(){if(d.open)dd.forEach(function(o){if(o!==d)o.removeAttribute('open')})})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')dd.forEach(function(d){d.removeAttribute('open')})});
+  document.addEventListener('click',function(e){dd.forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});
+
+  /* rezervasyon fişi */
+  var TEL='905322137150', DIL='tr';
+  var M={tr:{selam:'Merhaba, Morisi Konak için yer ayırtmak istiyorum.',oda:'Oda: ',gir:'Giriş: ',cik:'Çıkış: ',gece:' gece',kisi:'Kişi: ',kisi2:' kişi',sec:'Tarihleri seçin'},
+         en:{selam:"Hello, I'd like to book a room at Morisi Konak.",oda:'Room: ',gir:'Check-in: ',cik:'Check-out: ',gece:' nights',kisi:'Guests: ',kisi2:' guests',sec:'Choose your dates'}};
+  function dilKur(d){
+    DIL=d;document.documentElement.lang=d;
+    document.querySelectorAll('[data-en]').forEach(function(e){if(e.dataset.tr===undefined)e.dataset.tr=e.innerHTML;e.innerHTML=d==='en'?e.dataset.en:e.dataset.tr});
+    document.querySelectorAll('[data-dil]').forEach(function(b){var m=!!b.closest('.mmenu');b.textContent=d==='en'?(m?'Türkçe':'TR'):(m?'English':'EN');b.lang=d==='en'?'tr':'en';b.setAttribute('aria-label',d==='en'?'Türkçeye geç':'Switch to English')});
+    document.title=d==='en'?'Morisi Konak · Boutique hotel in Alaçatı · Book direct':'Morisi Konak · Alaçatı butik otel · Doğrudan rezervasyon';
+    try{localStorage.setItem('dil',d)}catch(e){}
+    guncelle();
+  }
+  document.querySelectorAll('[data-dil]').forEach(function(b){b.addEventListener('click',function(){dilKur(DIL==='en'?'tr':'en')})});
+  var f=document.getElementById('fisForm'), oda=document.getElementById('oda'), gir=document.getElementById('giris'), cik=document.getElementById('cikis'), kisi=document.getElementById('kisi');
+  var mesaj=document.getElementById('mesaj'), ozet=document.getElementById('ozet'), gonder=document.getElementById('gonder');
+  function bugun(g){var d=new Date();d.setDate(d.getDate()+(g||0));return d.toISOString().slice(0,10)}
+  function tr(s){if(!s)return '…';var p=s.split('-');return p[2]+'.'+p[1]+'.'+p[0]}
+  gir.min=bugun(0);cik.min=bugun(1);
+  function guncelle(){
+    if(gir.value){var d=new Date(gir.value);d.setDate(d.getDate()+1);cik.min=d.toISOString().slice(0,10);if(cik.value&&cik.value<=gir.value)cik.value='';}
+    var gece=(gir.value&&cik.value)?Math.round((new Date(cik.value)-new Date(gir.value))/864e5):0;
+    var k=Math.max(1,Math.min(6,parseInt(kisi.value,10)||1));
+    var t=M[DIL];var satirlar=[t.selam];
+    if(oda.value)satirlar.push(t.oda+oda.value);
+    satirlar.push(t.gir+tr(gir.value)+'  '+t.cik+tr(cik.value)+(gece?' ('+gece+t.gece+')':''));
+    satirlar.push(t.kisi+k);
+    var m=satirlar.join('\n');
+    mesaj.textContent=m;
+    ozet.firstChild.nodeValue=(gece||'—')+t.gece;
+    document.getElementById('ozet-alt').textContent=gece?(k+t.kisi2):t.sec;
+    gonder.href='https://wa.me/'+TEL+'?text='+encodeURIComponent(m);
+  }
+  f.addEventListener('change',guncelle);
+  f.addEventListener('input',guncelle);
+  [].forEach.call(document.querySelectorAll('.fise'),function(a){a.addEventListener('click',function(){
+    if(a.dataset.oda)oda.value=DIL==='en'?a.dataset.odaEn:a.dataset.oda;guncelle();
+    setTimeout(function(){gir.focus({preventScroll:true})},450);
+  })});
+  guncelle();
+  try{if(localStorage.getItem('dil')==='en')dilKur('en')}catch(e){}
+
+  /* belirme */
+  var el=document.querySelectorAll('.belir');
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){el.forEach(function(e){e.classList.add('gorundu')});return}
+  var io=new IntersectionObserver(function(g){g.forEach(function(x){if(x.isIntersecting){x.target.classList.add('gorundu');io.unobserve(x.target)}})},{rootMargin:'0px 0px -6% 0px'});
+  el.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
