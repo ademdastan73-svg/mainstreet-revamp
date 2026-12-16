@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Beige Rooms &amp; Cafe · Otel, Kafe &amp; Bahçe · Urla</title>
+<meta name="description" content="Urla Sanat Sokağı'nın kalbinde, yemyeşil bir avlunun içinde küçük bir otel ve kafe. Bahçede kahvaltı, sakin odalar, patili dostlara açık kapı.">
+<meta name="theme-color" content="#efe7da">
+<link rel="preload" as="font" type="font/woff2" href="vendor/fonts/fraunces-normal-latin.woff2" crossorigin>
+<link rel="preload" as="image" href="img/bahce-giris-1440.webp" imagesrcset="img/bahce-giris-800.webp 800w, img/bahce-giris-1440.webp 1440w" imagesizes="(max-width:860px) 100vw, 50vw">
+<style>
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(vendor/fonts/dm-sans-normal-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'DM Sans';font-style:normal;font-weight:400 700;font-display:swap;src:url(vendor/fonts/dm-sans-normal-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:300 600;font-display:swap;src:url(vendor/fonts/fraunces-normal-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:300 600;font-display:swap;src:url(vendor/fonts/fraunces-normal-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Fraunces';font-style:italic;font-weight:300 600;font-display:swap;src:url(vendor/fonts/fraunces-italic-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Fraunces';font-style:italic;font-weight:300 600;font-display:swap;src:url(vendor/fonts/fraunces-italic-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  --kagit:#efe7da;--kagit2:#e5d9c6;--krem:#f8f3ea;
+  --pas:#a64f25;--pas-koyu:#7a3717;--pas-acik:#d9895c;
+  --yaprak:#26402c;--yaprak2:#34553b;--filiz:#9db586;
+  --murekkep:#2a221d;--soluk:#6e6157;--cizgi:rgba(42,34,29,.14);
+  --serif:'Fraunces',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif;
+  --r:14px;--genis:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--murekkep);background:var(--kagit);line-height:1.6;font-size:1rem;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacing:-.01em;font-variation-settings:"SOFT" 100,"WONK" 1}
+h1 em,h2 em,h3 em{font-style:italic;color:var(--pas)}
+.ic{max-width:var(--genis);margin:0 auto;padding:0 clamp(1.1rem,4vw,2.5rem)}
+.ust-yazi{font-size:.76rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--pas)}
+.dugme{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;font:600 .95rem/1 var(--sans);padding:1rem 1.5rem;border-radius:999px;text-decoration:none;border:1.5px solid transparent;transition:transform .2s,background .2s,color .2s;cursor:pointer}
+.dugme:hover{transform:translateY(-2px)}
+.dugme-pas{background:var(--pas);color:#fff}
+.dugme-pas:hover{background:var(--pas-koyu)}
+.dugme-cizgi{border-color:var(--murekkep);color:var(--murekkep)}
+.dugme-cizgi:hover{background:var(--murekkep);color:var(--kagit)}
+.foto{border-radius:var(--r);overflow:hidden;background:var(--kagit2);position:relative}
+.foto img{width:100%;height:100%;object-fit:cover}
+.foto figcaption{position:absolute;left:.8rem;bottom:.7rem;font-size:.78rem;font-weight:600;color:#fff;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+:focus-visible{outline:3px solid var(--pas-acik);outline-offset:3px}
+
+/* üst bar */
+.bar{position:sticky;top:0;z-index:50;background:rgba(239,231,218,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--cizgi)}
+.bar .ic{display:flex;align-items:center;justify-content:space-between;height:72px;max-width:none}
+.tabela{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;text-decoration:none;background:linear-gradient(140deg,#b85c2c,#8e3f1b 70%,#7a3717);color:#f6dcc6;padding:.42rem .8rem .38rem;border-radius:3px;position:relative;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 6px 14px -8px rgba(122,55,23,.8)}
+.tabela::before,.tabela::after{content:"";position:absolute;top:4px;width:3px;height:3px;border-radius:50%;background:rgba(0,0,0,.35)}
+.tabela::before{left:4px}.tabela::after{right:4px}
+.tabela b{font:700 1.2rem/1 var(--sans);letter-spacing:.02em;text-transform:lowercase}
+.tabela small{font:700 .44rem/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;margin-top:.22rem;opacity:.85}
+.menu{display:flex;align-items:center;gap:1.6rem}
+.menu a{text-decoration:none;font-size:.93rem;font-weight:500}
+.menu a:not(.dugme):hover{color:var(--pas)}
+.dil{font:700 .78rem/1 var(--sans);letter-spacing:.06em;background:none;border:1.5px solid var(--murekkep);color:var(--murekkep);border-radius:999px;padding:.55rem .75rem;cursor:pointer}
+.menu .dugme{padding:.75rem 1.15rem}
+.mmenu{display:none;position:relative}
+.mmenu summary{list-style:none;cursor:pointer;font-weight:600;font-size:.9rem;border:1.5px solid var(--murekkep);border-radius:999px;padding:.55rem 1rem}
+.mmenu summary::-webkit-details-marker{display:none}
+.mmenu nav{position:absolute;right:0;top:calc(100% + .6rem);background:var(--krem);border-radius:var(--r);box-shadow:0 20px 50px -20px rgba(0,0,0,.35);padding:.6rem;display:grid;min-width:210px}
+.mmenu nav a,.mmenu nav button{padding:.75rem .9rem;text-decoration:none;font:500 1rem var(--sans);text-align:left;background:none;border:0;color:inherit;border-radius:8px;cursor:pointer}
+.mmenu nav a:hover,.mmenu nav button:hover{background:var(--kagit)}
+
+/* açılış */
+.acilis{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100svh - 72px)}
+.acilis-yazi{display:flex;flex-direction:column;justify-content:center;padding:clamp(2.5rem,6vw,5rem) clamp(1.2rem,5vw,4.5rem);position:relative}
+.acilis h1{font-size:clamp(3.2rem,1.6rem + 5vw,6.4rem);margin:1.1rem 0 1.3rem;font-weight:350}
+.acilis h1 em{display:block}
+.acilis-p{font-size:1.12rem;color:var(--soluk);max-width:31rem}
+.eylem{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.rakamlar{display:flex;gap:clamp(1.2rem,3vw,2.6rem);margin-top:2.8rem;padding-top:1.6rem;border-top:1px solid var(--cizgi);flex-wrap:wrap}
+.rakamlar div{font-size:.82rem;color:var(--soluk);line-height:1.35}
+.rakamlar strong{display:block;font-family:var(--serif);font-size:1.7rem;font-weight:400;color:var(--murekkep)}
+.acilis-foto{position:relative;overflow:hidden}
+.acilis-foto>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:yakin 18s ease-out both}
+@keyframes yakin{from{transform:scale(1.08)}to{transform:scale(1)}}
+.acilis-foto .foto.kucuk{position:absolute;left:-1px;bottom:clamp(1.5rem,4vw,3rem);width:clamp(120px,13vw,190px);aspect-ratio:4/5;border-radius:0 var(--r) var(--r) 0;box-shadow:0 24px 50px -20px rgba(0,0,0,.5);border:5px solid var(--kagit);border-left:0}
+.etiket-yuvarlak{position:absolute;right:clamp(1rem,3vw,2rem);top:clamp(1rem,3vw,2rem);width:118px;height:118px;color:#fff;animation:don 30s linear infinite}
+@keyframes don{to{transform:rotate(360deg)}}
+.etiket-yuvarlak text{font:700 10.5px var(--sans);letter-spacing:.28em;text-transform:uppercase;fill:#fff}
+
+/* şerit */
+.serit{background:var(--yaprak);color:var(--kagit);overflow:hidden;padding:1.05rem 0}
+.serit-ic{display:flex;gap:2.6rem;width:max-content;animation:kay 38s linear infinite;font-family:var(--serif);font-size:1.25rem;font-style:italic}
+.serit-ic span{display:inline-flex;align-items:center;gap:2.6rem;white-space:nowrap}
+.serit-ic span::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--pas-acik)}
+@keyframes kay{to{transform:translateX(-50%)}}
+
+.bolum{padding:clamp(4.5rem,9vw,7.5rem) 0}
+.bas{max-width:44rem}
+.bas h2{font-size:clamp(2.3rem,1.4rem + 3vw,3.9rem);margin:.9rem 0 1.1rem}
+.bas p{color:var(--soluk);font-size:1.08rem}
+.bas.orta{margin:0 auto;text-align:center}
+
+/* hikâye */
+.hikaye{display:grid;grid-template-columns:5fr 7fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.hikaye-foto{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.hikaye-foto .foto{aspect-ratio:4/5}
+.hikaye-foto .foto:nth-child(2){margin-top:3.5rem}
+.hikaye h2{font-size:clamp(2.3rem,1.4rem + 3vw,3.9rem);margin:.9rem 0 1.1rem}
+.hikaye p:not(.ust-yazi):not(.alinti){color:var(--soluk);font-size:1.08rem}
+.alinti{font-family:var(--serif);font-style:italic;font-size:1.45rem;line-height:1.35;color:var(--yaprak);border-left:3px solid var(--pas);padding-left:1.2rem;margin-top:2rem}
+
+/* avluda bir gün */
+.gun{background:var(--kagit2)}
+.gun-ust{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}
+.oklar{display:flex;gap:.6rem}
+.oklar button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--murekkep);background:none;cursor:pointer;font-size:1.2rem;color:var(--murekkep);transition:background .2s,color .2s}
+.oklar button:hover{background:var(--murekkep);color:var(--kagit)}
+.saatler{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(250px,26vw,330px);gap:1.2rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:2.6rem clamp(1.1rem,4vw,2.5rem) 1rem;scrollbar-width:none;max-width:calc(var(--genis) + 5rem);margin:0 auto}
+.saatler::-webkit-scrollbar{display:none}
+.saat{scroll-snap-align:start}
+.saat .foto{aspect-ratio:4/5}
+.saat-zaman{display:flex;align-items:center;gap:.7rem;margin:1rem 0 .3rem;font:700 .78rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--pas)}
+.saat-zaman::before{content:"";width:22px;height:1.5px;background:currentColor}
+.saat h3{font-size:1.35rem}
+.saat p{font-size:.93rem;color:var(--soluk);margin-top:.3rem}
+
+/* odalar */
+.odalar{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:3rem}
+.oda .foto{aspect-ratio:4/5}
+.oda h3{font-size:1.5rem;margin-top:1.1rem}
+.oda p{color:var(--soluk);font-size:.96rem;margin-top:.35rem}
+.oda-not{display:inline-block;margin-top:.7rem;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--yaprak2);background:rgba(157,181,134,.28);padding:.35rem .65rem;border-radius:999px}
+.olanak{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--cizgi);border:1px solid var(--cizgi);border-radius:var(--r);overflow:hidden;margin-top:3.2rem}
+.olanak div{background:var(--kagit);padding:1.3rem 1rem;text-align:center;font-size:.88rem;color:var(--soluk)}
+.olanak svg{width:26px;height:26px;margin:0 auto .55rem;display:block;color:var(--pas)}
+.olanak strong{display:block;color:var(--murekkep);font-weight:600;font-size:.95rem}
+
+/* kafe */
+.kafe{background:var(--yaprak);color:var(--kagit);position:relative;overflow:hidden}
+.kafe .ust-yazi{color:var(--pas-acik)}
+.kafe h2 em{color:var(--pas-acik)}
+.kafe .bas p{color:#cdd6c6}
+.kafe-izgara{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:1.2rem;margin-top:3rem;align-items:start}
+.kafe-izgara .foto{aspect-ratio:4/5}
+.kafe-izgara .foto:nth-child(2){margin-top:4rem}
+.kafe-izgara .foto:nth-child(3){margin-top:2rem}
+.cipler{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+.cipler span{border:1px solid rgba(239,231,218,.35);padding:.5rem .95rem;border-radius:999px;font-size:.88rem}
+.kafe-not{margin-top:2.4rem;font-family:var(--serif);font-style:italic;font-size:1.3rem;color:var(--filiz)}
+
+/* teras + dostlar */
+.ikili{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.ikili-foto{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.ikili-foto .foto{aspect-ratio:4/5}
+.ikili-foto .foto:nth-child(2){transform:translateY(2.5rem)}
+.dostlar{background:var(--krem)}
+.dostlar .ikili{direction:rtl}
+.dostlar .ikili>*{direction:ltr}
+.pati{display:inline-flex;align-items:center;gap:.55rem;margin-top:1.5rem;font-weight:600;color:var(--yaprak2)}
+.pati svg{width:22px;height:22px}
+
+/* fiş */
+.fis-bolum{background:var(--kagit2)}
+.fis{display:grid;grid-template-columns:1.25fr 1fr;gap:0;margin-top:3rem;background:var(--krem);border-radius:calc(var(--r) * 1.4);overflow:hidden;box-shadow:0 30px 70px -40px rgba(42,34,29,.5)}
+.fis-sol{padding:clamp(1.5rem,4vw,2.8rem);display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1rem;align-content:start}
+.alan{display:grid;gap:.4rem}
+.alan.tam{grid-column:1/-1}
+.alan label,.fis-etiket{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--soluk)}
+.alan input,.alan select{font:500 1rem var(--sans);padding:.85rem .9rem;border:1.5px solid var(--cizgi);border-radius:10px;background:#fff;color:var(--murekkep);width:100%;min-height:50px}
+.alan input:focus,.alan select:focus{border-color:var(--pas);outline:none}
+.secim{grid-column:1/-1;display:flex;align-items:center;gap:.65rem;font-size:.98rem;cursor:pointer}
+.secim input{width:20px;height:20px;accent-color:var(--pas)}
+.fis-mesaj{display:block;grid-column:1/-1;white-space:pre-line;font-size:.9rem;color:var(--soluk);background:var(--kagit);border-radius:10px;padding:1rem;margin-top:.3rem;border:1px dashed rgba(42,34,29,.25)}
+.fis-sag{background:var(--pas);color:#fff;padding:clamp(1.5rem,4vw,2.8rem);display:flex;flex-direction:column;justify-content:space-between;gap:2rem;position:relative}
+.fis-sag::before{content:"";position:absolute;left:-9px;top:0;bottom:0;width:18px;background:radial-gradient(circle at 9px 12px,var(--krem) 6px,transparent 6.5px) 0 0/18px 24px repeat-y}
+.fis-no{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.fis-ozet{font-family:var(--serif);font-size:clamp(2.2rem,1.5rem + 2vw,3.2rem);line-height:1;margin-top:.8rem}
+.fis-ozet small{display:block;font-family:var(--sans);font-size:.95rem;margin-top:.7rem;opacity:.9}
+.fis-sag .dugme{background:#fff;color:var(--pas-koyu);width:100%}
+.fis-alt{font-size:.85rem;opacity:.9}
+.fis-alt a{color:#fff}
+
+/* konum */
+.konum{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.harita{display:block;width:min(100%,440px);aspect-ratio:1;border-radius:50%;overflow:hidden;margin:0 auto;position:relative;box-shadow:0 0 0 10px var(--kagit),0 0 0 12px var(--pas),0 30px 60px -30px rgba(0,0,0,.5)}
+.harita img{width:100%;height:100%;object-fit:cover;filter:sepia(.25) saturate(.9)}
+.harita::after{content:"";position:absolute;left:50%;top:50%;width:26px;height:26px;margin:-26px 0 0 -13px;background:var(--pas);border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 6px 14px rgba(0,0,0,.35)}
+.harita span{position:absolute;left:50%;bottom:14%;transform:translateX(-50%);background:var(--murekkep);color:#fff;font-size:.8rem;font-weight:600;padding:.45rem .8rem;border-radius:999px;white-space:nowrap}
+.adres{font-style:normal;margin-top:1.6rem;display:grid;gap:.9rem}
+.adres div{display:grid;grid-template-columns:7.5rem 1fr;gap:1rem;padding-bottom:.9rem;border-bottom:1px solid var(--cizgi);font-size:.98rem}
+.adres dt,.adres .k{font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--soluk);padding-top:.15rem}
+.adres a{text-decoration:none;font-weight:600}
+.adres a:hover{color:var(--pas)}
+
+footer{background:var(--murekkep);color:#d8cfc3;padding:3.5rem 0 4.5rem;font-size:.92rem}
+footer .ic{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;align-items:center}
+footer a{text-decoration:none}
+footer .tabela{transform:scale(1.15);transform-origin:left center}
+
+.onizleme-rozet{position:fixed;right:12px;bottom:12px;z-index:60;font:600 .68rem/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(38,64,44,.85);padding:.5rem .7rem;border-radius:999px;pointer-events:none}
+
+.belir{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform .9s ease}
+.belir.gorundu{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.belir{opacity:1;transform:none}}
+
+@media (max-width:1020px){
+  .menu a:not(.dugme){display:none}
+  .olanak{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:860px){
+  .menu{display:none}.mmenu{display:block}
+  .acilis{grid-template-columns:1fr;min-height:0}
+  .acilis-foto{order:-1;aspect-ratio:4/5;max-height:78svh}
+  .acilis-yazi{padding:2.2rem 1.2rem 3rem}
+  .etiket-yuvarlak{width:92px;height:92px}
+  .hikaye,.ikili,.konum{grid-template-columns:1fr}
+  .dostlar .ikili{direction:ltr}
+  .odalar{grid-template-columns:1fr;gap:2.2rem}
+  .kafe-izgara{grid-template-columns:1fr 1fr}
+  .kafe-izgara .foto:first-child{grid-column:1/-1;aspect-ratio:4/3}
+  .kafe-izgara .foto:nth-child(2),.kafe-izgara .foto:nth-child(3){margin-top:0}
+  .fis{grid-template-columns:1fr}
+  .fis-sag::before{left:0;right:0;top:-9px;bottom:auto;width:auto;height:18px;background:radial-gradient(circle at 12px 9px,var(--krem) 6px,transparent 6.5px) 0 0/24px 18px repeat-x}
+  .ikili-foto .foto:nth-child(2){transform:translateY(1.5rem)}
+}
+@media (max-width:520px){
+  .fis-sol{grid-template-columns:1fr}
+  .olanak{grid-template-columns:repeat(2,1fr)}
+  .rakamlar{gap:1.1rem}
+  .rakamlar strong{font-size:1.4rem}
+  .acilis-foto .foto.kucuk{width:104px}
+  .adres div{grid-template-columns:1fr;gap:.2rem}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Hotel","name":"Beige Rooms & Cafe","description":"Urla Sanat Sokağı'nın kalbinde otel, kafe ve bahçe.","telephone":"+90 532 374 32 16","image":"img/bahce-giris-1440.webp","address":{"@type":"PostalAddress","streetAddress":"Yeni Mah., Erinç Sk. No:5","postalCode":"35430","addressLocality":"Urla","addressRegion":"İzmir","addressCountry":"TR"},"geo":{"@type":"GeoCoordinates","latitude":38.321397,"longitude":26.763925},"checkinTime":"14:00","checkoutTime":"12:00","petsAllowed":true,"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"78"},"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Ücretsiz kahvaltı","value":true},{"@type":"LocationFeatureSpecification","name":"Ücretsiz Wi-Fi","value":true},{"@type":"LocationFeatureSpecification","name":"Ücretsiz otopark","value":true},{"@type":"LocationFeatureSpecification","name":"Klima","value":true}]}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-kahve" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c0 1.5 1 1.5 1 3M12 3c0 1.5 1 1.5 1 3"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.8 16a4.8 4.8 0 0 1 6.4 0"/><circle cx="12" cy="19.3" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-park" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M9.5 17V7.5h3.2a2.8 2.8 0 0 1 0 5.6H9.5"/></symbol>
+  <symbol id="i-kar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2.5v19M3.8 7.2l16.4 9.6M3.8 16.8l16.4-9.6M9.5 4.5 12 7l2.5-2.5M9.5 19.5 12 17l2.5 2.5"/></symbol>
+  <symbol id="i-saat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-pati" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="6" cy="10" rx="2" ry="2.6"/><ellipse cx="10" cy="6.2" rx="2" ry="2.6"/><ellipse cx="14.5" cy="6.2" rx="2" ry="2.6"/><ellipse cx="18.4" cy="10" rx="2" ry="2.6"/><path d="M12.2 11.5c2.6 0 5.3 3.6 5.3 5.9 0 2-1.6 2.6-3 2.2-1-.3-1.6-.6-2.3-.6s-1.3.3-2.3.6c-1.4.4-3-.2-3-2.2 0-2.3 2.7-5.9 5.3-5.9Z"/></symbol>
+</svg>
+<div class="onizleme-rozet" aria-hidden="true" lang="en">MainStreet Revamp · önizleme</div>
+
+<header class="bar">
+  <div class="ic">
+    <a class="tabela" href="#" aria-label="Beige Rooms &amp; Cafe, başa dön"><b>beige</b><small>Rooms &amp; Cafe</small></a>
+    <nav class="menu" aria-label="Ana menü">
+      <a href="#avlu" data-en="Courtyard">Avlu</a>
+      <a href="#odalar" data-en="Rooms">Odalar</a>
+      <a href="#kafe" data-en="Café">Kafe</a>
+      <a href="#dostlar" data-en="Pets">Patili dostlar</a>
+      <a href="#konum" data-en="Location">Konum</a>
+      <button class="dil" type="button" data-dil lang="en" aria-label="Switch to English">EN</button>
+      <a class="dugme dugme-pas" href="#fis" data-en="Book">Yer ayırt</a>
+    </nav>
+    <details class="mmenu">
+      <summary data-en="Menu">Menü</summary>
+      <nav aria-label="Mobil menü">
+        <a href="#avlu" data-en="Courtyard">Avlu</a>
+        <a href="#odalar" data-en="Rooms">Odalar</a>
+        <a href="#kafe" data-en="Café">Kafe</a>
+        <a href="#dostlar" data-en="Pets">Patili dostlar</a>
+        <a href="#konum" data-en="Location">Konum</a>
+        <a href="#fis" data-en="Book a room">Yer ayırt</a>
+        <button type="button" data-dil lang="en" aria-label="Switch to English">English</button>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main>
+  <section class="acilis" aria-labelledby="baslik">
+    <div class="acilis-yazi">
+      <p class="ust-yazi" data-en="Hotel · Café · Garden · Urla">Otel · Kafe · Bahçe · Urla</p>
+      <h1 id="baslik" data-en="Pause life <em>for a moment.</em>">Hayatı bir an <em>durdurun.</em></h1>
+      <p class="acilis-p" data-en="A small hotel and café inside a leafy courtyard, in the heart of Urla's Art Street. Breakfast in the garden, quiet rooms, evenings under the lights.">Urla Sanat Sokağı'nın kalbinde, yemyeşil bir avlunun içinde küçük bir otel ve kafe. Bahçede kahvaltı, sakin odalar, ışıklar altında akşamlar.</p>
+      <div class="eylem">
+        <a class="dugme dugme-pas" href="#fis" data-en="Booking slip">Rezervasyon fişi</a>
+        <a class="dugme dugme-cizgi" href="tel:+905323743216" data-en="Call: 0532 374 32 16">Ara: 0532 374 32 16</a>
+      </div>
+      <div class="rakamlar">
+        <div><strong>4,9 ★</strong><span data-en="78 Google reviews">Google'da 78 yorum</span></div>
+        <div><strong data-en="Free">Ücretsiz</strong><span data-en="breakfast">kahvaltı</span></div>
+        <div><strong data-en="Pets">Patili</strong><span data-en="friends welcome">dostlar hoş gelir</span></div>
+      </div>
+    </div>
+    <div class="acilis-foto">
+      <img src="img/bahce-giris-1440.webp" srcset="img/bahce-giris-800.webp 800w, img/bahce-giris-1440.webp 1440w" sizes="(max-width:860px) 100vw, 50vw" width="1440" height="1799" alt="Beige Rooms avlusu: muz yaprakları altında hasır koltuklar, renkli kilim ve taş duvar" fetchpriority="high">
+      <svg class="etiket-yuvarlak" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="cember" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#cember">beige · rooms · cafe · garden ·</textPath></text><circle cx="60" cy="60" r="5" fill="#fff"/></svg>
+      <figure class="foto kucuk"><img src="img/tabela-600.webp" width="600" height="600" alt="Paslı demirden beige rooms &amp; cafe tabelası, mavi gökyüzü"></figure>
+    </div>
+  </section>
+
+  <div class="serit" aria-hidden="true">
+    <div class="serit-ic">
+      <span data-en="Breakfast in the garden">Bahçede kahvaltı</span><span data-en="Stone walls">Taş duvarlar</span><span data-en="Bougainvillea">Begonviller</span><span data-en="Urla Art Street">Urla Sanat Sokağı</span><span data-en="Pet friendly">Patili dostlar</span><span data-en="Evening lights">Akşam ışıkları</span>
+      <span data-en="Breakfast in the garden">Bahçede kahvaltı</span><span data-en="Stone walls">Taş duvarlar</span><span data-en="Bougainvillea">Begonviller</span><span data-en="Urla Art Street">Urla Sanat Sokağı</span><span data-en="Pet friendly">Patili dostlar</span><span data-en="Evening lights">Akşam ışıkları</span>
+    </div>
+  </div>
+
+  <section class="bolum" id="hikaye" aria-labelledby="hikaye-b">
+    <div class="ic hikaye">
+      <div class="belir">
+        <p class="ust-yazi" data-en="A hotel, a café">Bir otel, bir kafe</p>
+        <h2 id="hikaye-b" data-en="Feel the old soul <em>of Urla.</em>">Urla'nın eski ruhunu <em>hissedin.</em></h2>
+        <p data-en="Old stone walls, round mirrors, banana leaves and bougainvillea. Beige Rooms is a small hotel set around a courtyard garden; downstairs the café, upstairs the rooms and a sunny terrace. Galleries, cafés and the colourful streets of Urla are right outside the door.">Eski taş duvarlar, yuvarlak aynalar, muz yaprakları ve begonviller. Beige Rooms bir avlu bahçesinin etrafında kurulmuş küçük bir otel; altta kafe, üstte odalar ve güneşli bir teras. Galeriler, kafeler ve Urla'nın renkli sokakları kapının hemen önünde.</p>
+        <p class="alinti" data-en="“Pause life for a moment with Beige Rooms.”">“Beige Rooms'ta hayatı bir an durdurun.”</p>
+      </div>
+      <div class="hikaye-foto belir">
+        <figure class="foto"><img src="img/bahce-agac-600.webp" srcset="img/bahce-agac-600.webp 600w, img/bahce-agac-1100.webp 1100w" sizes="(max-width:860px) 46vw, 27vw" width="600" height="750" loading="lazy" alt="Mavi gökyüzü altında avlu, ağaç ve örgülü beyaz perde"></figure>
+        <figure class="foto"><img src="img/begonvil-600.webp" srcset="img/begonvil-600.webp 600w, img/begonvil-1100.webp 1100w" sizes="(max-width:860px) 46vw, 27vw" width="600" height="750" loading="lazy" alt="Begonvillerle kaplı köşede beyaz ferforje masa ve sandalyeler"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum gun" id="avlu" aria-labelledby="avlu-b">
+    <div class="ic gun-ust">
+      <div class="bas belir">
+        <p class="ust-yazi" data-en="A day in the courtyard">Avluda bir gün</p>
+        <h2 id="avlu-b" data-en="From morning coffee <em>to night lights.</em>">Sabah kahvesinden <em>gece ışıklarına.</em></h2>
+      </div>
+      <div class="oklar">
+        <button type="button" data-ok="-1" aria-label="Önceki" data-en-label="Previous">←</button>
+        <button type="button" data-ok="1" aria-label="Sonraki" data-en-label="Next">→</button>
+      </div>
+    </div>
+    <div class="saatler" id="saatler" tabindex="0" aria-label="Avluda bir gün fotoğrafları">
+      <article class="saat"><figure class="foto"><img src="img/begonvil-masa-600.webp" width="600" height="750" loading="lazy" alt="Ahşap masada begonvil dolu kova ve yuvarlak aynalı duvar"></figure><p class="saat-zaman" data-en="08:30 · Morning">08:30 · Sabah</p><h3 data-en="First light">İlk ışık</h3><p data-en="The sun climbs over the stone walls, the bougainvillea wakes up.">Güneş taş duvarların üstünden süzülür, begonviller uyanır.</p></article>
+      <article class="saat"><figure class="foto"><img src="img/kahvalti-600.webp" width="600" height="750" loading="lazy" alt="Avluda serpme kahvaltı tabakları, meyve ve peynirler"></figure><p class="saat-zaman" data-en="09:30 · Breakfast">09:30 · Kahvaltı</p><h3 data-en="Breakfast in the garden">Bahçede kahvaltı</h3><p data-en="Free for our guests, served under the trees.">Misafirlerimize ücretsiz, ağaçların altında.</p></article>
+      <article class="saat"><figure class="foto"><img src="img/bahce-kose-600.webp" width="600" height="750" loading="lazy" alt="Gölgeli avluda hasır koltuklar, ahşap kanepe ve çizgili kilim"></figure><p class="saat-zaman" data-en="13:00 · Noon">13:00 · Öğle</p><h3 data-en="In the shade">Gölgede</h3><p data-en="A book, a cold drink, banana leaves overhead.">Bir kitap, soğuk bir içecek, tepede muz yaprakları.</p></article>
+      <article class="saat"><figure class="foto"><img src="img/bahce-yesil-600.webp" width="600" height="750" loading="lazy" alt="Sarmaşıklı duvar önünde beyaz ferforje masa"></figure><p class="saat-zaman" data-en="16:00 · Afternoon">16:00 · İkindi</p><h3 data-en="The green corner">Yeşil köşe</h3><p data-en="Ivy, plants and a quiet table for two.">Sarmaşıklar, saksılar ve iki kişilik sakin bir masa.</p></article>
+      <article class="saat"><figure class="foto"><img src="img/bahce-aksam-600.webp" width="600" height="750" loading="lazy" alt="Akşam ışığında avlu, hasır koltuklar ve yerde uyuyan köpek"></figure><p class="saat-zaman" data-en="19:30 · Evening">19:30 · Akşam</p><h3 data-en="Lights on">Işıklar yanar</h3><p data-en="The café livens up, the courtyard turns gold.">Kafe canlanır, avlu altın rengine döner.</p></article>
+      <article class="saat"><figure class="foto"><img src="img/gece-bahce-600.webp" width="600" height="600" loading="lazy" alt="Gece avluda bisiklet, muz yaprakları ve renkli ışıklar"></figure><p class="saat-zaman" data-en="22:00 · Night">22:00 · Gece</p><h3 data-en="Under the leaves">Yaprakların altında</h3><p data-en="Long conversations, soft music, warm nights.">Uzun sohbetler, hafif müzik, ılık geceler.</p></article>
+      <article class="saat"><figure class="foto"><img src="img/gece-kose-600.webp" width="600" height="750" loading="lazy" alt="Gece renkli ampuller altında minderli oturma köşesi"></figure><p class="saat-zaman" data-en="23:30 · Late">23:30 · Geç saat</p><h3 data-en="One more glass">Bir kadeh daha</h3><p data-en="The colourful bulbs are the last to go out.">Renkli ampuller en son söner.</p></article>
+    </div>
+  </section>
+
+  <section class="bolum" id="odalar" aria-labelledby="odalar-b">
+    <div class="ic">
+      <div class="bas belir">
+        <p class="ust-yazi" data-en="Rooms">Odalar</p>
+        <h2 id="odalar-b" data-en="Simple, bright, <em>calm.</em>">Sade, aydınlık, <em>sakin.</em></h2>
+        <p data-en="Wooden floors, soft linen, round mirrors. Some rooms open to the garden, some to the terrace; for families there is a suite with two separate bedrooms.">Ahşap zeminler, yumuşak keten, yuvarlak aynalar. Odalarımızın kimi bahçeye, kimi terasa açılır; aileler için iki ayrı yatak odalı bir suitimiz var.</p>
+      </div>
+      <div class="odalar">
+        <article class="oda belir"><figure class="foto"><img src="img/oda-1-600.webp" srcset="img/oda-1-600.webp 600w, img/oda-1-1100.webp 1100w" sizes="(max-width:860px) 92vw, 30vw" width="600" height="750" loading="lazy" alt="Ahşap yataklı, duvarında yuvarlak aynalar olan çift kişilik oda"></figure><h3 data-en="Double rooms">Çift kişilik odalar</h3><p data-en="Wide beds, wooden details, a calm room to start the day.">Geniş yataklar, ahşap dokular, güne sakin başlamak için.</p><span class="oda-not" data-en="Breakfast included">Kahvaltı dahil</span></article>
+        <article class="oda belir"><figure class="foto"><img src="img/oda-detay-600.webp" srcset="img/oda-detay-600.webp 600w, img/oda-detay-1100.webp 1100w" sizes="(max-width:860px) 92vw, 30vw" width="600" height="750" loading="lazy" alt="Yeşil başlıklı yatak, beyaz yastıklar ve komodinde mum"></figure><h3 data-en="Garden &amp; terrace rooms">Bahçe ve teras odaları</h3><p data-en="Step out to the courtyard or the sunny terrace upstairs.">Kapıyı açınca avlu ya da üst kattaki güneşli teras.</p><span class="oda-not" data-en="Garden / terrace">Bahçe / teras</span></article>
+        <article class="oda belir"><figure class="foto"><img src="img/oda-suit-600.webp" srcset="img/oda-suit-600.webp 600w, img/oda-suit-1100.webp 1100w" sizes="(max-width:860px) 92vw, 30vw" width="600" height="750" loading="lazy" alt="Çizgili kilimli, geniş aile suiti"></figure><h3 data-en="Family suite">Aile suiti</h3><p data-en="Two separate bedrooms, for up to four people.">İki ayrı yatak odası, dört kişiye kadar.</p><span class="oda-not" data-en="Up to 4 guests">4 kişiye kadar</span></article>
+      </div>
+      <div class="olanak belir">
+        <div><svg><use href="#i-kahve"/></svg><strong data-en="Breakfast">Kahvaltı</strong><span data-en="free">ücretsiz</span></div>
+        <div><svg><use href="#i-wifi"/></svg><strong>Wi-Fi</strong><span data-en="free">ücretsiz</span></div>
+        <div><svg><use href="#i-park"/></svg><strong data-en="Parking">Otopark</strong><span data-en="free">ücretsiz</span></div>
+        <div><svg><use href="#i-kar"/></svg><strong data-en="Air con">Klima</strong><span data-en="in rooms">odalarda</span></div>
+        <div><svg><use href="#i-pati"/></svg><strong data-en="Pets">Evcil hayvan</strong><span data-en="welcome">kabul edilir</span></div>
+        <div><svg><use href="#i-saat"/></svg><strong>14:00 / 12:00</strong><span data-en="check-in / out">giriş / çıkış</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum kafe" id="kafe" aria-labelledby="kafe-b">
+    <div class="ic">
+      <div class="bas belir">
+        <p class="ust-yazi">Beige Café</p>
+        <h2 id="kafe-b" data-en="In the heart of <em>Art Street.</em>">Sanat Sokağı'nın <em>kalbinde.</em></h2>
+        <p data-en="From breakfast to an evening drink. In our garden, carrying the spirit of Urla's colourful streets, sip your favourite drinks; our door is open even if you're not staying with us.">Kahvaltıdan akşam içkisine. Urla'nın renkli sokaklarının ruhunu taşıyan bahçemizde en sevdiğiniz içkileri yudumlayın; otelde kalmasanız da kapımız açık.</p>
+        <div class="cipler">
+          <span data-en="Breakfast spread">Serpme kahvaltı</span><span data-en="Coffee">Kahve</span><span data-en="Cocktails &amp; beer">Kokteyl &amp; bira</span><span data-en="Sunday gatherings">Pazar buluşmaları</span><span data-en="Music nights">Müzik geceleri</span>
+        </div>
+      </div>
+      <div class="kafe-izgara">
+        <figure class="foto belir"><img src="img/kahvalti-ust-1100.webp" srcset="img/kahvalti-ust-600.webp 600w, img/kahvalti-ust-1100.webp 1100w" sizes="(max-width:860px) 92vw, 38vw" width="1100" height="1100" loading="lazy" alt="Yukarıdan kahvaltı sofrası: zeytin, reçel, peynir, domates ve tabaklar"></figure>
+        <figure class="foto belir"><img src="img/kafe-duvar-600.webp" srcset="img/kafe-duvar-600.webp 600w, img/kafe-duvar-1100.webp 1100w" sizes="(max-width:860px) 46vw, 28vw" width="600" height="748" loading="lazy" alt="Taş duvarda geyik başı ve yuvarlak aynalar, önünde beyaz sandalyeli masa"></figure>
+        <figure class="foto belir"><img src="img/tabela-gece-600.webp" srcset="img/tabela-gece-600.webp 600w, img/tabela-gece-1100.webp 1100w" sizes="(max-width:860px) 46vw, 28vw" width="600" height="600" loading="lazy" alt="Gece ışıkla aydınlanan beige rooms &amp; cafe tabelası"></figure>
+      </div>
+      <p class="kafe-not belir" data-en="“A hotel, a café… and a garden that brings them together.”">“Bir otel, bir kafe… ve ikisini buluşturan bir bahçe.”</p>
+    </div>
+  </section>
+
+  <section class="bolum" id="teras" aria-labelledby="teras-b">
+    <div class="ic ikili">
+      <div class="belir">
+        <p class="ust-yazi" data-en="Upstairs">Üst katta</p>
+        <h2 id="teras-b" data-en="A terrace <em>facing the sun.</em>" style="font-size:clamp(2.2rem,1.4rem + 2.6vw,3.5rem);margin:.9rem 0 1.1rem">Güneşe açık <em>bir teras.</em></h2>
+        <p style="color:var(--soluk);font-size:1.08rem" data-en="Loungers, potted plants and the rooftops of Urla. In the morning a coffee, at sunset a quiet corner of your own.">Şezlonglar, saksılar ve Urla'nın çatıları. Sabah bir kahve, gün batımında size ait sakin bir köşe.</p>
+      </div>
+      <div class="ikili-foto belir">
+        <figure class="foto"><img src="img/teras-1-600.webp" srcset="img/teras-1-600.webp 600w, img/teras-1-1100.webp 1100w" sizes="(max-width:860px) 46vw, 23vw" width="600" height="750" loading="lazy" alt="Güneşli terasta şezlonglar, saksılar ve gölgelik"></figure>
+        <figure class="foto"><img src="img/teras-2-600.webp" srcset="img/teras-2-600.webp 600w, img/teras-2-1100.webp 1100w" sizes="(max-width:860px) 46vw, 23vw" width="600" height="750" loading="lazy" alt="Terasta ferforje sandalyeler ve eski taş duvar"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum dostlar" id="dostlar" aria-labelledby="dostlar-b">
+    <div class="ic ikili">
+      <div class="belir">
+        <p class="ust-yazi" data-en="Pet lovers">Patili dostlar</p>
+        <h2 id="dostlar-b" data-en="Your four-legged friend <em>is welcome too.</em>" style="font-size:clamp(2.2rem,1.4rem + 2.6vw,3.5rem);margin:.9rem 0 1.1rem">Patili dostunuz da <em>hoş gelir.</em></h2>
+        <p style="color:var(--soluk);font-size:1.08rem" data-en="We accept pets. The calmest residents of the courtyard are already the dogs napping in the sun; your friend will feel right at home.">Evcil hayvan kabul ediyoruz. Avlunun en sakin sakinleri zaten güneşte uyuklayan köpekler; dostunuz kendini evinde hissedecek.</p>
+        <p class="pati"><svg aria-hidden="true"><use href="#i-pati"/></svg><span data-en="Just tick the box on the booking slip.">Rezervasyon fişinde kutuyu işaretlemeniz yeterli.</span></p>
+      </div>
+      <div class="ikili-foto belir">
+        <figure class="foto"><img src="img/dost-1-600.webp" srcset="img/dost-1-600.webp 600w, img/dost-1-1100.webp 1100w" sizes="(max-width:860px) 46vw, 23vw" width="600" height="644" loading="lazy" alt="Avluda güneşte uyuyan sarı köpek"></figure>
+        <figure class="foto"><img src="img/dost-2-600.webp" srcset="img/dost-2-600.webp 600w, img/dost-2-1100.webp 1100w" sizes="(max-width:860px) 46vw, 23vw" width="600" height="750" loading="lazy" alt="Taş duvar önünde paslı saksının yanında uzanan köpek"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum fis-bolum" id="fis" aria-labelledby="fis-b">
+    <div class="ic">
+      <div class="bas orta belir">
+        <p class="ust-yazi" data-en="Booking">Rezervasyon</p>
+        <h2 id="fis-b" data-en="Fill in the slip, <em>send it on WhatsApp.</em>">Fişi doldurun, <em>WhatsApp'tan gönderin.</em></h2>
+        <p data-en="No payment here. Your message comes straight to us and we reply with availability.">Burada ödeme yok. Mesajınız doğrudan bize gelir, müsaitliği yazarız.</p>
+      </div>
+      <form class="fis belir" id="fisForm" onsubmit="return false">
+        <div class="fis-sol">
+          <div class="alan tam"><label for="oda" data-en="Request">Talep</label>
+            <select id="oda">
+              <option value="oda" data-en="Room booking">Oda rezervasyonu</option>
+              <option value="suit" data-en="Family suite (up to 4)">Aile suiti (4 kişiye kadar)</option>
+              <option value="kafe" data-en="Café table">Kafe masası</option>
+            </select></div>
+          <div class="alan"><label for="giris" data-en="Check-in">Giriş</label><input type="date" id="giris"></div>
+          <div class="alan"><label for="cikis" data-en="Check-out">Çıkış</label><input type="date" id="cikis"></div>
+          <div class="alan"><label for="kisi" data-en="Guests">Kişi</label><input type="number" id="kisi" min="1" max="10" value="2" inputmode="numeric"></div>
+          <label class="secim"><input type="checkbox" id="pati"><span data-en="I'm coming with my pet">Patili dostumla geliyorum</span></label>
+          <span class="fis-etiket" style="grid-column:1/-1;margin-top:.3rem" data-en="Your message">Gidecek mesaj</span>
+          <output class="fis-mesaj" id="mesaj" aria-live="polite">Merhaba, Beige Rooms'ta yer ayırtmak istiyorum.</output>
+        </div>
+        <div class="fis-sag">
+          <div>
+            <span class="fis-no" data-en="Slip · Beige Rooms">Fiş · Beige Rooms</span>
+            <p class="fis-ozet" id="ozet">Kaç gece?<small id="ozet-alt">Giriş ve çıkış tarihini seçin</small></p>
+          </div>
+          <div>
+            <a class="dugme" id="gonder" href="https://wa.me/905323743216" target="_blank" rel="noopener" data-en="Send on WhatsApp">WhatsApp'tan gönder</a>
+            <p class="fis-alt" style="margin-top:1rem" data-en="Prefer to call? <a href=&quot;tel:+905323743216&quot;>0532 374 32 16</a>">Aramayı mı tercih edersiniz? <a href="tel:+905323743216">0532 374 32 16</a></p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="bolum" id="konum" aria-labelledby="konum-b">
+    <div class="ic konum">
+      <div class="belir">
+        <p class="ust-yazi" data-en="Location">Konum</p>
+        <h2 id="konum-b" style="font-size:clamp(2.2rem,1.4rem + 2.6vw,3.5rem);margin:.9rem 0 .6rem" data-en="Among the attractions <em>of Urla.</em>">Urla'nın tam <em>ortasında.</em></h2>
+        <p style="color:var(--soluk)" data-en="A few steps from Art Street, galleries, cafés and the old stone houses.">Sanat Sokağı'na, galerilere, kafelere ve eski taş evlere birkaç adım.</p>
+        <address class="adres">
+          <div><span class="k" data-en="Address">Adres</span><span>Yeni Mah., Erinç Sk. No:5<br>35430 Urla / İzmir</span></div>
+          <div><span class="k" data-en="Phone">Telefon</span><a href="tel:+905323743216">0532 374 32 16</a></div>
+          <div><span class="k">Instagram</span><a href="https://www.instagram.com/beigerooms/" target="_blank" rel="noopener">@beigerooms</a></div>
+          <div><span class="k" data-en="Hours">Saatler</span><span data-en="Check-in 14:00 · Check-out 12:00">Giriş 14:00 · Çıkış 12:00</span></div>
+        </address>
+      </div>
+      <a class="harita belir" href="https://www.google.com/maps/search/?api=1&amp;query=38.321397%2C26.763925" target="_blank" rel="noopener" aria-label="Haritada aç: Beige Rooms &amp; Cafe, Urla">
+        <img src="img/harita-osm.webp" width="512" height="512" loading="lazy" alt="Beige Rooms çevresinin OpenStreetMap haritası, Urla merkez">
+        <span data-en="Open in Maps">Haritada aç</span>
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="ic">
+    <a class="tabela" href="#" aria-label="Başa dön"><b>beige</b><small>Rooms &amp; Cafe</small></a>
+    <p data-en="Hotel · Café · Garden — Erinç Sk. No:5, Urla">Otel · Kafe · Bahçe — Erinç Sk. No:5, Urla</p>
+    <p><a href="tel:+905323743216">0532 374 32 16</a> · <a href="https://www.instagram.com/beigerooms/" target="_blank" rel="noopener">@beigerooms</a></p>
+    <p style="font-size:.78rem;opacity:.7;width:100%">Harita © OpenStreetMap katkıcıları</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var dd=document.querySelectorAll('details.mmenu');
+  dd.forEach(function(d){d.addEventListener('click',function(e){if(e.target.tagName==='A'||e.target.tagName==='BUTTON')d.removeAttribute('open')})});
+  document.addEventListener('click',function(e){dd.forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')dd.forEach(function(d){d.removeAttribute('open')})});
+
+  var s=document.getElementById('saatler');
+  document.querySelectorAll('[data-ok]').forEach(function(b){b.addEventListener('click',function(){var k=s.querySelector('.saat');s.scrollBy({left:(+b.dataset.ok)*(k.offsetWidth+19),behavior:'smooth'})})});
+
+  var TEL='905323743216', DIL='tr';
+  var M={tr:{selam:"Merhaba, Beige Rooms'ta yer ayırtmak istiyorum.",kafe:"Merhaba, Beige Café'de masa ayırtmak istiyorum.",oda:'Talep: ',gir:'Giriş: ',cik:'Çıkış: ',tarih:'Tarih: ',gece:' gece',kisi:'Kişi: ',kisi2:' kişi',pati:'Patili dostumla geliyorum.',sec:'Giriş ve çıkış tarihini seçin',bos:'Kaç gece?',masa:'Masa',gun:'Tarihi seçin'},
+         en:{selam:"Hello, I'd like to book a room at Beige Rooms.",kafe:"Hello, I'd like to book a table at Beige Café.",oda:'Request: ',gir:'Check-in: ',cik:'Check-out: ',tarih:'Date: ',gece:' nights',kisi:'Guests: ',kisi2:' guests',pati:"I'm coming with my pet.",sec:'Choose check-in and check-out',bos:'How many nights?',masa:'Table',gun:'Choose a date'}};
+  var oda=document.getElementById('oda'),gir=document.getElementById('giris'),cik=document.getElementById('cikis'),kisi=document.getElementById('kisi'),pati=document.getElementById('pati');
+  var mesaj=document.getElementById('mesaj'),ozet=document.getElementById('ozet'),gonder=document.getElementById('gonder'),f=document.getElementById('fisForm');
+  function bugun(g){var d=new Date();d.setDate(d.getDate()+(g||0));return d.toISOString().slice(0,10)}
+  function tr(x){if(!x)return '…';var p=x.split('-');return p[2]+'.'+p[1]+'.'+p[0]}
+  gir.min=bugun(0);cik.min=bugun(1);
+  function guncelle(){
+    var t=M[DIL],kafe=oda.value==='kafe';
+    cik.closest('.alan').style.display=kafe?'none':'';
+    if(gir.value){var d=new Date(gir.value);d.setDate(d.getDate()+1);cik.min=d.toISOString().slice(0,10);if(cik.value&&cik.value<=gir.value)cik.value='';}
+    var gece=(!kafe&&gir.value&&cik.value)?Math.round((new Date(cik.value)-new Date(gir.value))/864e5):0;
+    var k=Math.max(1,Math.min(10,parseInt(kisi.value,10)||1));
+    var a=[kafe?t.kafe:t.selam];
+    if(!kafe)a.push(t.oda+oda.options[oda.selectedIndex].text);
+    a.push(kafe?(t.tarih+tr(gir.value)):(t.gir+tr(gir.value)+'  '+t.cik+tr(cik.value)+(gece?' ('+gece+t.gece+')':'')));
+    a.push(t.kisi+k);if(pati.checked)a.push(t.pati);
+    var m=a.join('\n');mesaj.textContent=m;
+    if(kafe){ozet.firstChild.nodeValue=t.masa;document.getElementById('ozet-alt').textContent=gir.value?(tr(gir.value)+' · '+k+t.kisi2):t.gun}
+    else{ozet.firstChild.nodeValue=gece?(gece+t.gece):t.bos;document.getElementById('ozet-alt').textContent=gece?(k+t.kisi2):t.sec}
+    gonder.href='https://wa.me/'+TEL+'?text='+encodeURIComponent(m);
+  }
+  function dilKur(d){
+    DIL=d;document.documentElement.lang=d;
+    document.querySelectorAll('[data-en]').forEach(function(e){if(e.dataset.tr===undefined)e.dataset.tr=e.innerHTML;e.innerHTML=d==='en'?e.dataset.en:e.dataset.tr});
+    document.querySelectorAll('[data-en-label]').forEach(function(e){if(e.dataset.trLabel===undefined)e.dataset.trLabel=e.getAttribute('aria-label');e.setAttribute('aria-label',d==='en'?e.dataset.enLabel:e.dataset.trLabel)});
+    document.querySelectorAll('[data-dil]').forEach(function(b){var m=!!b.closest('.mmenu');b.textContent=d==='en'?(m?'Türkçe':'TR'):(m?'English':'EN');b.lang=d==='en'?'tr':'en';b.setAttribute('aria-label',d==='en'?'Türkçeye geç':'Switch to English')});
+    document.title=d==='en'?'Beige Rooms & Cafe · Hotel, Café & Garden · Urla':'Beige Rooms & Cafe · Otel, Kafe & Bahçe · Urla';
+    try{localStorage.setItem('br-dil',d)}catch(e){}
+    guncelle();
+  }
+  document.querySelectorAll('[data-dil]').forEach(function(b){b.addEventListener('click',function(){dilKur(DIL==='en'?'tr':'en')})});
+  f.addEventListener('change',guncelle);f.addEventListener('input',guncelle);
+  guncelle();
+  try{if(localStorage.getItem('br-dil')==='en')dilKur('en')}catch(e){}
+
+  var el=document.querySelectorAll('.belir');
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){el.forEach(function(e){e.classList.add('gorundu')});return}
+  var io=new IntersectionObserver(function(g){g.forEach(function(x){if(x.isIntersecting){x.target.classList.add('gorundu');io.unobserve(x.target)}})},{rootMargin:'0px 0px -6% 0px'});
+  el.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>

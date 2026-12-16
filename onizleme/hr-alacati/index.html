@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H&amp;R Alaçatı Butik Otel · Taş otel · Doğrudan rezervasyon</title>
+<meta name="description" content="Alaçatı'nın Arnavut kaldırımlı sokaklarında taş otel: yenilenen odalar, yeldeğirmeni manzaralı cumbalı oda, avluda serpme kahvaltı. Doğrudan rezervasyon.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f5f1ea">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%231f7a7a%22/%3E%3Ctext x=%2216%22 y=%2222%22 text-anchor=%22middle%22 font-family=%22serif%22 font-size=%2214%22 fill=%22%23fff%22%3EH%26amp;R%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="vendor/fonts/source-serif-4-roman-tr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/sokak-1100.webp" imagesrcset="img/sokak-600.webp 600w, img/sokak-1100.webp 1100w" imagesizes="(max-width:800px) 100vw, 46vw">
+<style>
+@font-face{font-family:"Source Serif";font-style:normal;font-weight:400 700;font-display:swap;src:url(vendor/fonts/source-serif-4-roman-tr.woff2) format("woff2")}
+@font-face{font-family:"Source Serif";font-style:italic;font-weight:400;font-display:swap;src:url(vendor/fonts/source-serif-4-italic-tr.woff2) format("woff2")}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:200 800;font-display:swap;src:url(vendor/fonts/manrope-latin-wght.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:200 800;font-display:swap;src:url(vendor/fonts/manrope-latin-ext-wght.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+A720-A7FF}
+:root{
+  --badana:#f5f1ea; --badana-2:#ece5d9; --murekkep:#24211e; --soluk:#5f5850;
+  --turkuaz:#1f7a7a; --turkuaz-koyu:#145a5a; --kiremit:#b4532f; --kiremit-koyu:#8f3e20;
+  --serif:"Source Serif",Georgia,serif; --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --egri:cubic-bezier(.2,.7,.2,1); --r:14px; --sar:min(1180px,92vw);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--badana);color:var(--murekkep);font:400 1rem/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.05;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(2.1rem,1.4rem + 2.8vw,3.6rem)}
+h2 em,h1 em{font-style:italic;font-weight:400}
+p{margin:0}
+.sar{width:var(--sar);margin:0 auto}
+.etiket{font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--turkuaz)}
+.atla{position:absolute;left:-999px}.atla:focus{left:12px;top:12px;z-index:99;background:#fff;padding:.5rem .8rem}
+.dugme{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:48px;padding:.75rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;text-decoration:none;transition:transform .2s,background .2s}
+.dugme:hover{transform:translateY(-1px)}
+.dugme-ana{background:var(--turkuaz);color:#fff}.dugme-ana:hover{background:var(--turkuaz-koyu)}
+.dugme-cizgi{border:1.5px solid currentColor}
+/* üst */
+.ust{position:sticky;top:0;z-index:50;background:rgba(245,241,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(36,33,30,.08)}
+.ust .sar{display:flex;align-items:center;gap:1.2rem;min-height:64px}
+.marka{font-family:var(--serif);font-size:1.45rem;font-weight:600;text-decoration:none;letter-spacing:.02em}
+.marka em{font-weight:400;font-size:.9rem;color:var(--soluk);margin-left:.35rem}
+.menu{display:flex;gap:1.3rem;margin-left:auto;font-size:.9rem;font-weight:600}
+.menu a{text-decoration:none}.menu a:hover{color:var(--turkuaz)}
+.dil-dugme{font:inherit;font-size:.82rem;font-weight:700;background:none;border:1.5px solid currentColor;border-radius:999px;padding:.2rem .7rem;cursor:pointer;color:inherit;letter-spacing:.04em}
+.ara{display:inline-flex;align-items:center;gap:.35rem;font-weight:700;font-size:.9rem;text-decoration:none}
+.ust .dugme{min-height:40px;padding:.5rem 1rem;font-size:.85rem}
+.mmenu{display:none;position:relative}
+.mmenu summary{list-style:none;cursor:pointer;border:1.5px solid currentColor;border-radius:999px;padding:.45rem .95rem;font-weight:700;font-size:.85rem}
+.mmenu summary::-webkit-details-marker{display:none}
+.mmenu nav{position:absolute;right:0;top:calc(100% + 10px);background:#fff;border-radius:var(--r);box-shadow:0 20px 50px -20px rgba(0,0,0,.35);padding:.6rem;display:flex;flex-direction:column;min-width:220px}
+.mmenu nav a,.mmenu nav button{padding:.7rem .8rem;text-decoration:none;font-weight:600;border-radius:8px;text-align:left}
+.mmenu nav a:hover{background:var(--badana)}
+.mmenu nav .dil-dugme{margin:.4rem .8rem;align-self:flex-start;padding:.3rem .8rem}
+/* açılış */
+.acilis{padding:clamp(2rem,5vw,4.5rem) 0 clamp(2.5rem,5vw,4rem)}
+.acilis .sar{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,4vw,4rem);align-items:center}
+.acilis h1{font-size:clamp(4rem,2rem + 8vw,8.6rem);line-height:.9;font-weight:600}
+.acilis h1 em{display:block;font-size:.45em;color:var(--turkuaz);margin-top:.35em}
+.acilis .giris{font-size:1.15rem;color:var(--soluk);max-width:32rem;margin:1.6rem 0 1.8rem}
+.eylem{display:flex;flex-wrap:wrap;gap:.75rem}
+.puan-cip{display:inline-flex;align-items:center;gap:.6rem;margin-top:1.6rem;font-size:.88rem;color:var(--soluk);text-decoration:none}
+.puan-cip strong{font-family:var(--serif);font-size:1.6rem;color:var(--murekkep)}
+.puan-cip span.y{color:#d59b2b;letter-spacing:.1em}
+.acilis-foto{position:relative}
+.acilis-foto .foto{aspect-ratio:4/5}
+.acilis-foto .kucuk{position:absolute;left:-12%;bottom:-8%;width:42%;aspect-ratio:1;border:6px solid var(--badana)}
+/* şerit */
+.serit{background:var(--turkuaz);color:#fff;padding:1.4rem 0}
+.serit .sar{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.serit p{display:flex;gap:.8rem;align-items:center;font-weight:600;font-size:.98rem}
+.serit svg{flex:none;width:28px;height:28px}
+/* bölümler */
+.bolum{padding:clamp(4rem,8vw,7rem) 0}
+.bolum-bas{max-width:44rem;margin-bottom:clamp(2rem,4vw,3.2rem)}
+.bolum-bas h2{margin:.6rem 0 1rem}
+.bolum-bas .lead{font-size:1.12rem;color:var(--soluk)}
+/* fotoğraf sistemi: tek ölçü, tek köşe */
+.foto{margin:0;position:relative;overflow:hidden;border-radius:var(--r);aspect-ratio:4/5;background:var(--badana-2)}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s var(--egri)}
+.foto:hover img{transform:scale(1.04)}
+.foto figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.4rem 1rem .85rem;color:#fff;font-size:.85rem;line-height:1.35;background:linear-gradient(180deg,transparent,rgba(20,18,16,.7))}
+.foto.yatay{aspect-ratio:4/3}
+.izgara{display:grid;gap:14px;grid-template-columns:repeat(4,1fr)}
+.izgara-3{grid-template-columns:repeat(3,1fr)}
+/* cumbalı oda vurgusu */
+.vurgu-oda{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;margin-top:clamp(3rem,6vw,5rem)}
+.vurgu-oda .ciftfoto{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vurgu-oda h3{font-size:clamp(1.8rem,1.3rem + 1.6vw,2.6rem);margin:.6rem 0 1rem}
+.vurgu-oda p{color:var(--soluk);font-size:1.08rem}
+.vurgu-oda .dugme{margin-top:1.4rem}
+/* kahvaltı: kiremit */
+.kahvalti{background:var(--kiremit);color:#fbefe8}
+.kahvalti .etiket{color:#ffd8c6}
+.kahvalti .bolum-bas .lead{color:#f6ddd1}
+.kahvalti .foto figcaption{background:linear-gradient(180deg,transparent,rgba(60,20,8,.65))}
+/* akşam */
+.aksam{background:var(--murekkep);color:#f1ece4}
+.aksam .etiket{color:#7fcaca}
+.aksam .bolum-bas .lead{color:#c9c1b6}
+/* fiş */
+.fis-bolum{background:var(--badana-2)}
+.fis{display:grid;grid-template-columns:1.4fr 1fr;background:#fff;border-radius:calc(var(--r) + 6px);overflow:hidden;box-shadow:0 30px 60px -40px rgba(0,0,0,.35)}
+.fis-sol{padding:clamp(1.4rem,3vw,2.4rem);display:grid;gap:1.3rem}
+.alanlar{display:grid;grid-template-columns:1.4fr 1fr 1fr .7fr;gap:.9rem}
+.alanlar label{display:grid;gap:.35rem;font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--soluk)}
+.alanlar input,.alanlar select{font:500 1rem var(--sans);color:var(--murekkep);border:1.5px solid #d9d1c4;border-radius:10px;padding:.7rem .75rem;background:#fff;width:100%;min-height:48px}
+.alanlar input:focus,.alanlar select:focus{outline:2px solid var(--turkuaz);outline-offset:1px}
+.fis-etiket{font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--soluk)}
+.fis-mesaj{display:block;white-space:pre-line;margin-top:.45rem;background:var(--badana);border-radius:10px;padding:.9rem 1rem;font-family:var(--serif);font-size:1.02rem}
+.fis-sag{background:var(--turkuaz);color:#fff;padding:clamp(1.4rem,3vw,2.4rem);display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem}
+.fis-no{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.fis-ozet{font-family:var(--serif);font-size:clamp(2.4rem,1.6rem + 2.6vw,3.6rem);line-height:1;margin-top:.6rem}
+.fis-ozet small{display:block;font-family:var(--sans);font-size:.9rem;opacity:.85;margin-top:.6rem}
+.fis-sag .dugme-ana{background:#fff;color:var(--turkuaz-koyu);width:100%}
+.fis-sag .dugme-ana svg{width:20px;height:20px}
+.fis-kime{font-size:.85rem;opacity:.9;margin-top:.8rem}
+.fis-alt{font-size:.85rem;color:var(--soluk);margin-top:1rem}
+/* hakkımızda */
+.hakkimizda .sar{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.hakkimizda h2{margin:.6rem 0 1rem}
+.hakkimizda p{color:var(--soluk);font-size:1.08rem;max-width:36rem}
+.not-onizleme{display:inline-flex;gap:.5rem;align-items:baseline;font-size:.82rem;padding:.55rem .8rem;border:1px dashed currentColor;border-radius:8px;margin-top:1.3rem;opacity:.85}
+.not-onizleme b{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+/* konum */
+.konum .sar{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.konum h2{margin:.6rem 0 1.2rem}
+.adres{font-style:normal;font-family:var(--serif);font-size:1.25rem;line-height:1.45}
+.liste{list-style:none;padding:0;margin:1.4rem 0 0}
+.liste li{border-top:1px solid rgba(36,33,30,.12)}
+.liste a{display:flex;justify-content:space-between;padding:.85rem 0;text-decoration:none;font-weight:600}
+.liste a::after{content:"→"}
+.harita{margin:0}
+.harita-daire{display:block;position:relative;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 10px #fff,0 24px 50px -28px rgba(0,0,0,.5);transition:transform .3s;max-width:460px;margin:0 auto;text-decoration:none}
+.harita-daire:hover{transform:scale(1.02)}
+.harita-daire img{width:100%;height:100%;object-fit:cover;filter:saturate(.85)}
+.harita-daire .pin{position:absolute;left:50%;top:50%;width:44px;transform:translate(-50%,-100%)}
+.harita-ad{position:absolute;left:50%;top:calc(50% + 10px);transform:translateX(-50%);background:var(--murekkep);color:#fff;font-size:.8rem;font-weight:700;padding:.4rem .8rem;border-radius:999px;white-space:nowrap}
+.harita figcaption{font-size:.8rem;color:var(--soluk);margin-top:1.4rem;text-align:center}
+/* alt */
+.alt{background:var(--murekkep);color:#cfc7bc;padding:2.6rem 0;font-size:.85rem}
+.alt .sar{display:grid;grid-template-columns:auto 1fr;gap:2rem}
+.alt .marka{color:#fff}
+.alt p+p{margin-top:.6rem;opacity:.75}
+.onizleme-rozet{position:fixed;left:12px;bottom:12px;z-index:60;font:600 .68rem/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:rgba(20,18,16,.72);padding:.5rem .7rem;border-radius:999px;pointer-events:none}
+/* belirme */
+.belir{opacity:0;transform:translateY(18px);transition:opacity .8s var(--egri),transform .8s var(--egri)}
+.belir.gorundu{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.belir{opacity:1;transform:none;transition:none}.foto img{transition:none}html{scroll-behavior:auto}}
+@media (max-width:960px){
+  .menu,.ust .ara span{display:none}
+  .mmenu{display:block}
+  .ust .dugme-ana{margin-left:auto}
+  .acilis .sar,.vurgu-oda,.hakkimizda .sar,.konum .sar,.fis{grid-template-columns:1fr}
+  .acilis-foto{order:-1}
+  .acilis-foto .foto:not(.kucuk){aspect-ratio:4/3}
+  .acilis-foto .kucuk{left:auto;right:-4%;bottom:-6%;width:38%}
+  .alanlar{grid-template-columns:1fr 1fr}
+  .serit .sar{grid-template-columns:1fr;gap:.8rem}
+  .izgara,.izgara-3{grid-template-columns:repeat(2,1fr);gap:10px}
+  .foto figcaption{font-size:.78rem;padding:2rem .7rem .6rem}
+  .alt .sar{grid-template-columns:1fr}
+}
+@media (max-width:420px){.ust .dugme-ana{display:none}.ust .ara{margin-left:auto}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Hotel","name":"H&R Alaçatı Butik Otel","telephone":"+90 530 904 74 06","image":"img/sokak-1100.webp",
+ "address":{"@type":"PostalAddress","streetAddress":"Alaçatı, 11047 Sokak No:11","postalCode":"35450","addressLocality":"Çeşme","addressRegion":"İzmir","addressCountry":"TR"},
+ "geo":{"@type":"GeoCoordinates","latitude":38.2861806,"longitude":26.376019},"checkinTime":"14:00","checkoutTime":"12:00",
+ "sameAs":["https://www.instagram.com/hralacati/"]}
+</script>
+</head>
+<body>
+<a class="atla" href="#icerik" data-en="Skip to content">İçeriğe geç</a>
+<div class="onizleme-rozet" aria-hidden="true" lang="en">MainStreet Revamp · önizleme</div>
+
+<header class="ust">
+  <div class="sar">
+    <a class="marka" href="#">H&amp;R<em>Alaçatı</em></a>
+    <nav class="menu" aria-label="Sayfa içi">
+      <a href="#odalar" data-en="Rooms">Odalar</a>
+      <a href="#kahvalti" data-en="Breakfast">Kahvaltı</a>
+      <a href="#aksam" data-en="Evenings">Akşam</a>
+      <a href="#fis" data-en="Booking">Rezervasyon</a>
+      <a href="#konum" data-en="Location">Konum</a>
+      <button type="button" class="dil-dugme" data-dil lang="en" aria-label="Switch to English">EN</button>
+    </nav>
+    <a class="ara" href="tel:+905309047406" aria-label="Ara: 0530 904 74 06"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor" width="18" height="18"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></svg><span data-en="Call">Ara</span></a>
+    <a class="dugme dugme-ana" href="#fis" data-en="Book now">Yer ayırt</a>
+    <details class="mmenu">
+      <summary data-en="Menu">Menü</summary>
+      <nav aria-label="Telefon menüsü">
+        <a href="#odalar" data-en="Rooms">Odalar</a>
+        <a href="#kahvalti" data-en="Breakfast">Kahvaltı</a>
+        <a href="#aksam" data-en="Evenings">Akşam</a>
+        <a href="#fis" data-en="Booking slip">Rezervasyon fişi</a>
+        <a href="#hakkimizda" data-en="About us">Hakkımızda</a>
+        <a href="#konum" data-en="Location &amp; contact">Konum ve iletişim</a>
+        <button type="button" class="dil-dugme" data-dil lang="en">English</button>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<main id="icerik">
+  <section class="acilis" aria-labelledby="baslik">
+    <div class="sar">
+      <div>
+        <p class="etiket" data-en="Alaçatı · stone hotel">Alaçatı · taş otel</p>
+        <h1 id="baslik" style="margin-top:1rem">H&amp;R <em data-en="Boutique Hotel">Butik Otel</em></h1>
+        <p class="giris" data-en="A stone hotel where Alaçatı's mystical winds carry you away. Wander the cobbled streets, then unwind in our renewed rooms and feel at home.">Alaçatı'nın mistik rüzgârlarına ruhunuzu kaptıracağınız taş otelimizde, Arnavut kaldırımlı sokaklarda gezdikten sonra yenilenen odalarımızda kendi evinizdeymiş gibi dinlenin.</p>
+        <div class="eylem">
+          <a class="dugme dugme-ana" href="#fis" data-en="Booking slip">Rezervasyon fişi</a>
+          <a class="dugme dugme-cizgi" href="tel:+905309047406" data-en="Call: +90 530 904 74 06">Ara: 0530 904 74 06</a>
+        </div>
+        <a class="puan-cip" href="https://www.google.com/maps/search/?api=1&amp;query=H%26R%20Ala%C3%A7at%C4%B1%20Butik%20Otel" rel="noopener"><strong>4,9</strong><span><span class="y" aria-hidden="true">★★★★★</span><br><span data-en="79 reviews on Google">Google'da 79 yorum</span></span></a>
+      </div>
+      <div class="acilis-foto">
+        <figure class="foto"><img src="img/sokak-1100.webp" srcset="img/sokak-600.webp 600w, img/sokak-1100.webp 1100w" sizes="(max-width:960px) 92vw, 46vw" width="1100" height="1375" alt="H&amp;R Alaçatı: Arnavut kaldırımlı sokakta taş otel binası, akşamüstü" fetchpriority="high"></figure>
+        <figure class="foto kucuk"><img src="img/nazar-600.webp" width="600" height="600" alt="Taş duvarda hasırdan nazar motifi" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="serit">
+    <div class="sar">
+      <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg><span data-en="On a cobbled street in Alaçatı">Alaçatı'nın Arnavut kaldırımlı sokağında</span></p>
+      <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 12v9M12 12 6 4M12 12l8-3M12 12l-7 5M12 12l3 8"/><circle cx="12" cy="12" r="1.6"/></svg><span data-en="Bay-window room with windmill views">Yeldeğirmeni manzaralı cumbalı oda</span></p>
+      <p><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0ZM8 7c0-1.5 1-2 1-3M12 7c0-1.5 1-2 1-3M16 7c0-1.5 1-2 1-3"/></svg><span data-en="Village breakfast in the courtyard">Avluda serpme kahvaltı</span></p>
+    </div>
+  </div>
+
+  <section class="bolum" id="odalar" aria-labelledby="odalar-b">
+    <div class="sar">
+      <div class="bolum-bas belir">
+        <p class="etiket" data-en="Rooms">Odalarımız</p>
+        <h2 id="odalar-b" data-en="Stone walls, <em>white linen.</em>">Taş duvar, <em>beyaz keten.</em></h2>
+        <p class="lead" data-en="Renewed rooms with whitewashed stone, wooden floors and soft light. Every room is simple, calm and a few steps from the streets of Alaçatı.">Badanalı taş duvarlar, ahşap zeminler ve yumuşak ışıkla yenilenen odalarımız. Her biri sade, huzurlu ve Alaçatı sokaklarına birkaç adım uzaklıkta.</p>
+      </div>
+      <div class="izgara belir">
+        <figure class="foto"><img src="img/oda-beyaz-1100.webp" srcset="img/oda-beyaz-600.webp 600w, img/oda-beyaz-1100.webp 1100w" sizes="(max-width:960px) 46vw, 24vw" alt="Beyaz çarşaflı çift kişilik yatak ve hasır avize" loading="lazy" decoding="async"><figcaption data-en="Bright and calm">Aydınlık ve sakin</figcaption></figure>
+        <figure class="foto"><img src="img/oda-hasir-1100.webp" srcset="img/oda-hasir-600.webp 600w, img/oda-hasir-1100.webp 1100w" sizes="(max-width:960px) 46vw, 24vw" alt="Taş duvarda hasır tabaklar ve iki yataklı oda" loading="lazy" decoding="async"><figcaption data-en="Stone wall, wicker details">Taş duvar, hasır detaylar</figcaption></figure>
+        <figure class="foto"><img src="img/oda-gelincik-1100.webp" srcset="img/oda-gelincik-600.webp 600w, img/oda-gelincik-1100.webp 1100w" sizes="(max-width:960px) 46vw, 24vw" alt="Gelincik tablolu taş duvar ve ferforje yatak" loading="lazy" decoding="async"><figcaption data-en="The poppy room">Gelincikli oda</figcaption></figure>
+        <figure class="foto"><img src="img/oda-turkuaz-1100.webp" srcset="img/oda-turkuaz-600.webp 600w, img/oda-turkuaz-1100.webp 1100w" sizes="(max-width:960px) 46vw, 24vw" alt="Turkuaz kapıdan görünen beyaz ferforje yataklı oda" loading="lazy" decoding="async"><figcaption data-en="Behind the turquoise door">Turkuaz kapının ardında</figcaption></figure>
+      </div>
+
+      <div class="vurgu-oda belir">
+        <div class="ciftfoto">
+          <figure class="foto"><img src="img/oda-cumba-1100.webp" srcset="img/oda-cumba-600.webp 600w, img/oda-cumba-1100.webp 1100w" sizes="(max-width:960px) 46vw, 28vw" alt="Cumbalı odada boydan pencereler ve ahşap tavan" loading="lazy" decoding="async"></figure>
+          <figure class="foto"><img src="img/yeldegirmeni-600.webp" width="600" height="585" alt="Gün batımında Alaçatı yel değirmenleri" loading="lazy" decoding="async"></figure>
+        </div>
+        <div>
+          <p class="etiket" data-en="Bay-window room">Cumbalı oda</p>
+          <h3 data-en="Your window <em>onto Alaçatı.</em>">Alaçatı'ya açılan <em>pencereniz.</em></h3>
+          <p data-en="From our bay-window room with windmill views, Alaçatı is right outside your window. Morning light on the stone walls, the windmills at sunset.">Yeldeğirmeni manzaralı cumbalı odamızdan Alaçatı tam pencerenizin önünde. Sabah taş duvarlara düşen ışık, akşam gün batımında yel değirmenleri.</p>
+          <a class="dugme dugme-ana fise" href="#fis" data-oda="Cumbalı oda (yeldeğirmeni manzaralı)" data-oda-en="Bay-window room (windmill view)" data-en="Ask for this room">Bu odayı sor</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="avlu" aria-labelledby="avlu-b" style="padding-top:0">
+    <div class="sar">
+      <div class="bolum-bas belir">
+        <p class="etiket" data-en="Courtyard">Avlu</p>
+        <h2 id="avlu-b" data-en="Whitewash, turquoise, <em>terracotta.</em>">Badana, turkuaz, <em>kiremit.</em></h2>
+        <p class="lead" data-en="A courtyard of white stone, turquoise doors and flowers. Enjoy the cool Alaçatı breeze and the view after a walk through the streets.">Beyaz taşlar, turkuaz kapılar ve çiçeklerle dolu avlumuz. Sokaklarda gezdikten sonra Alaçatı'nın serin rüzgârında rahatlayıp manzaranın tadını çıkarın.</p>
+      </div>
+      <div class="izgara izgara-3 belir">
+        <figure class="foto"><img src="img/avlu-1100.webp" srcset="img/avlu-600.webp 600w, img/avlu-1100.webp 1100w" sizes="(max-width:960px) 46vw, 31vw" alt="Beyaz avluda mozaik masalar ve minderli oturma köşesi" loading="lazy" decoding="async"><figcaption data-en="The courtyard">Avlu</figcaption></figure>
+        <figure class="foto"><img src="img/kapi-1100.webp" srcset="img/kapi-600.webp 600w, img/kapi-1100.webp 1100w" sizes="(max-width:960px) 46vw, 31vw" alt="Turkuaz kemerli kapı, kiremit saçak ve sukulentler" loading="lazy" decoding="async"><figcaption data-en="Turquoise door">Turkuaz kapı</figcaption></figure>
+        <figure class="foto"><img src="img/cumba-cicek-1100.webp" srcset="img/cumba-cicek-600.webp 600w, img/cumba-cicek-1100.webp 1100w" sizes="(max-width:960px) 46vw, 31vw" alt="Beyaz cumba ve pembe çiçekli ağaç" loading="lazy" decoding="async"><figcaption data-en="Bay window in bloom">Çiçekler içinde cumba</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum kahvalti" id="kahvalti" aria-labelledby="kahvalti-b">
+    <div class="sar">
+      <div class="bolum-bas belir">
+        <p class="etiket" data-en="Morning">Sabah</p>
+        <h2 id="kahvalti-b" data-en="Village breakfast <em>in the courtyard.</em>">Avluda <em>serpme kahvaltı.</em></h2>
+        <p class="lead" data-en="As the first light of morning falls on the stone walls, Alaçatı wakes up at its own pace. We welcome the day with a breakfast table: cheeses, olives, eggs, fresh bread and tea.">Sabahın ilk ışıkları taş duvarlara yansırken Alaçatı kendi ritminde uyanır. Biz de güne sofrayla merhaba deriz: peynirler, zeytinler, yumurta, taze ekmek ve demli çay.</p>
+      </div>
+      <div class="izgara izgara-3 belir">
+        <figure class="foto"><img src="img/kahvalti-1-1100.webp" srcset="img/kahvalti-1-600.webp 600w, img/kahvalti-1-1100.webp 1100w" sizes="(max-width:960px) 46vw, 31vw" alt="Ahşap masada serpme kahvaltı: yumurta, menemen, zeytin, peynir" loading="lazy" decoding="async"><figcaption data-en="Village breakfast">Serpme kahvaltı</figcaption></figure>
+        <figure class="foto"><img src="img/kahvalti-2-1100.webp" srcset="img/kahvalti-2-600.webp 600w, img/kahvalti-2-1100.webp 1100w" sizes="(max-width:960px) 46vw, 31vw" alt="Sokağa bakan masada kahvaltı, portakal suyu ve sıcak poğaçalar" loading="lazy" decoding="async"><figcaption data-en="By the cobbled street">Taş sokağa karşı</figcaption></figure>
+        <figure class="foto"><img src="img/kahvalti-3-600.webp" width="600" height="610" alt="Turkuaz kapının önünde kurulmuş kahvaltı masası" loading="lazy" decoding="async"><figcaption data-en="In the courtyard">Avluda</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum aksam" id="aksam" aria-labelledby="aksam-b">
+    <div class="sar">
+      <div class="bolum-bas belir">
+        <p class="etiket" data-en="Evenings">Akşam</p>
+        <h2 id="aksam-b" data-en="When the lights <em>come on.</em>">Işıklar <em>yanınca.</em></h2>
+        <p class="lead" data-en="In the evening the courtyard lights up. Booze Cafe Bistro, on the same corner, is right there for a drink. We are also happy to help turn your special days into an unforgettable evening.">Akşam olunca avlu ışıklarla dolar. Aynı köşedeki Booze Cafe Bistro bir kadeh için hemen yanı başınızda. En özel günlerinizi unutulmaz bir akşama çevirmek için de bizimle iletişime geçebilirsiniz.</p>
+      </div>
+      <div class="izgara izgara-3 belir">
+        <figure class="foto"><img src="img/gece-1100.webp" srcset="img/gece-600.webp 600w, img/gece-1100.webp 1100w" sizes="(max-width:960px) 46vw, 31vw" alt="Gece ışıklarıyla aydınlanan çiçekli giriş ve Booze tabelası" loading="lazy" decoding="async"><figcaption data-en="The entrance at night">Gece girişimiz</figcaption></figure>
+        <figure class="foto"><img src="img/kokteyl-1100.webp" srcset="img/kokteyl-600.webp 600w, img/kokteyl-1100.webp 1100w" sizes="(max-width:960px) 46vw, 31vw" alt="Çiçekli duvar önünde sarı kokteyl" loading="lazy" decoding="async"><figcaption data-en="A drink in the courtyard">Avluda bir kadeh</figcaption></figure>
+        <figure class="foto"><img src="img/gece-cicek-1100.webp" srcset="img/gece-cicek-600.webp 600w, img/gece-cicek-1100.webp 1100w" sizes="(max-width:960px) 46vw, 31vw" alt="Gece ışığında çiçekli taş bina" loading="lazy" decoding="async"><figcaption data-en="Stone and blossom">Taş ve çiçek</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum fis-bolum" id="fis" aria-labelledby="fis-b">
+    <div class="sar">
+      <div class="bolum-bas belir">
+        <p class="etiket" data-en="Booking">Rezervasyon</p>
+        <h2 id="fis-b" data-en="Book directly, <em>no commission.</em>">Doğrudan bize, <em>komisyonsuz.</em></h2>
+        <p class="lead" data-en="Choose your dates and room; your WhatsApp message is ready. We reply to you directly.">Tarihlerinizi ve odanızı seçin, WhatsApp mesajınız hazır gelsin. Size doğrudan biz yanıt veriyoruz.</p>
+      </div>
+      <form class="fis belir" id="fisForm" onsubmit="return false">
+        <div class="fis-sol">
+          <div class="alanlar">
+            <label><span data-en="Room">Oda</span>
+              <select id="oda">
+                <option value="" data-en="Any room">Fark etmez</option>
+                <option data-en="Bay-window room (windmill view)">Cumbalı oda (yeldeğirmeni manzaralı)</option>
+              </select>
+            </label>
+            <label><span data-en="Check-in">Giriş</span><input type="date" id="giris"></label>
+            <label><span data-en="Check-out">Çıkış</span><input type="date" id="cikis"></label>
+            <label><span data-en="Guests">Kişi</span><input type="number" id="kisi" min="1" max="6" value="2" inputmode="numeric"></label>
+          </div>
+          <div>
+            <span class="fis-etiket" data-en="Your message">Gidecek mesaj</span>
+            <output class="fis-mesaj" id="mesaj" aria-live="polite">Merhaba, H&amp;R Alaçatı'da yer ayırtmak istiyorum.</output>
+          </div>
+        </div>
+        <div class="fis-sag">
+          <div>
+            <span class="fis-no" data-en="Slip · H&amp;R Alaçatı">Fiş · H&amp;R Alaçatı</span>
+            <p class="fis-ozet" id="ozet">Kaç gece?<small id="ozet-alt">Giriş ve çıkış tarihini seçin</small></p>
+          </div>
+          <div>
+            <a class="dugme dugme-ana" id="gonder" href="https://wa.me/905309047406?text=Merhaba%2C%20H%26R%20Ala%C3%A7at%C4%B1%27da%20yer%20ay%C4%B1rtmak%20istiyorum." rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3Z"/></svg><span data-en="Send on WhatsApp">WhatsApp'ta gönder</span></a>
+            <p class="fis-kime" data-en="Or call: <a href=&quot;tel:+905309047406&quot;>+90 530 904 74 06</a>">Ya da arayın: <a href="tel:+905309047406">0530 904 74 06</a></p>
+          </div>
+        </div>
+      </form>
+      <p class="fis-alt" data-en="We share prices and availability in our reply. Nothing is sent until you press &quot;Send&quot;. Check-in 14:00 · check-out 12:00.">Fiyat ve müsaitliği yanıtımızda bildiriyoruz. Mesajınız siz "Gönder"e basana kadar hiçbir yere gitmez. Giriş 14:00 · çıkış 12:00.</p>
+    </div>
+  </section>
+
+  <section class="bolum hakkimizda" id="hakkimizda" aria-labelledby="hak-b">
+    <div class="sar">
+      <figure class="foto belir"><img src="img/detay-hr-600.webp" width="600" height="600" alt="Taş duvar önünde H&amp;R yastıklı minder ve ahşap masa" loading="lazy" decoding="async"></figure>
+      <div class="belir">
+        <p class="etiket" data-en="About us">Hakkımızda</p>
+        <h2 id="hak-b" data-en="Feel <em>at home.</em>">Kendi eviniz <em>gibi.</em></h2>
+        <p data-en="H&amp;R is a small stone hotel in Alaçatı. Our aim is simple: to host you in the best way every day of the year, in a town that is beautiful in a different way each day.">H&amp;R, Alaçatı'da küçük bir taş otel. Amacımız basit: yılın her günü farklı güzellikte olan Alaçatı'da sizleri en iyi şekilde misafir etmek.</p>
+        <p class="not-onizleme" data-en="<b>Preview note</b>This section will be updated in your own words."><b>Önizleme notu</b>Bu bölüm sizin anlatımınızla güncellenecek.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum konum" id="konum" aria-labelledby="konum-b" style="background:#fff">
+    <div class="sar">
+      <div class="belir">
+        <p class="etiket" data-en="Location &amp; contact">Konum ve iletişim</p>
+        <h2 id="konum-b" data-en="How to <em>find us</em>">Nasıl <em>bulunur?</em></h2>
+        <address class="adres">H&amp;R Alaçatı Butik Otel<br>Alaçatı, 11047 Sokak No:11<br>35450 Çeşme / İzmir</address>
+        <ul class="liste">
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=H%26R%20Ala%C3%A7at%C4%B1%20Butik%20Otel" rel="noopener" data-en="Open in Maps">Haritada aç</a></li>
+          <li><a href="tel:+905309047406" data-en="Phone: +90 530 904 74 06">Telefon: 0530 904 74 06</a></li>
+          <li><a href="https://www.instagram.com/hralacati/" rel="noopener">Instagram: @hralacati</a></li>
+        </ul>
+      </div>
+      <figure class="harita belir">
+        <a class="harita-daire" href="https://www.google.com/maps/search/?api=1&amp;query=H%26R%20Ala%C3%A7at%C4%B1%20Butik%20Otel" rel="noopener" aria-label="H&amp;R Alaçatı'yı Haritalar uygulamasında aç">
+          <img src="img/harita-osm.webp" width="512" height="512" alt="H&amp;R Alaçatı çevresinin haritası" loading="lazy" decoding="async">
+          <svg class="pin" viewBox="0 0 56 70" aria-hidden="true"><path d="M28 2C14 2 4 12.5 4 25.5 4 43 28 68 28 68s24-25 24-42.5C52 12.5 42 2 28 2Z" fill="#1f7a7a" stroke="#fff" stroke-width="3"/><circle cx="28" cy="25" r="9" fill="#f5f1ea"/></svg>
+          <span class="harita-ad" data-en="H&amp;R · Open in Maps ↗">H&amp;R · Haritada aç ↗</span>
+        </a>
+        <figcaption data-en="Alaçatı · Map data: © <a href=&quot;https://www.openstreetmap.org/copyright&quot; rel=&quot;noopener&quot;>OpenStreetMap contributors</a>">Alaçatı · Harita verisi: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap katkıcıları</a></figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="alt">
+  <div class="sar">
+    <span class="marka">H&amp;R<em>Alaçatı</em></span>
+    <div>
+      <p>H&amp;R Alaçatı Butik Otel · Alaçatı, 11047 Sokak No:11, 35450 Çeşme / İzmir · <a href="tel:+905309047406">0530 904 74 06</a></p>
+      <p data-en="This page is a preview prepared by MainStreet Revamp and is not live. Photos are from the @hralacati Instagram account; originals will be requested from the hotel. Map © OpenStreetMap contributors.">Bu sayfa MainStreet Revamp'ın hazırladığı bir önizlemedir, yayında değildir. Fotoğraflar @hralacati Instagram hesabından alınmıştır; satın alınırsa orijinalleri otelden istenecektir. Harita © OpenStreetMap katkıcıları.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var dd=document.querySelectorAll('details.mmenu');
+  dd.forEach(function(d){d.addEventListener('click',function(e){if(e.target.tagName==='A')d.removeAttribute('open')})});
+  document.addEventListener('click',function(e){dd.forEach(function(d){if(!d.contains(e.target))d.removeAttribute('open')})});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')dd.forEach(function(d){d.removeAttribute('open')})});
+
+  var TEL='905309047406', DIL='tr';
+  var M={tr:{selam:"Merhaba, H&R Alaçatı'da yer ayırtmak istiyorum.",oda:'Oda: ',gir:'Giriş: ',cik:'Çıkış: ',gece:' gece',kisi:'Kişi: ',kisi2:' kişi',sec:'Giriş ve çıkış tarihini seçin',bos:'Kaç gece?'},
+         en:{selam:"Hello, I'd like to book a room at H&R Alaçatı.",oda:'Room: ',gir:'Check-in: ',cik:'Check-out: ',gece:' nights',kisi:'Guests: ',kisi2:' guests',sec:'Choose check-in and check-out',bos:'How many nights?'}};
+  var oda=document.getElementById('oda'),gir=document.getElementById('giris'),cik=document.getElementById('cikis'),kisi=document.getElementById('kisi');
+  var mesaj=document.getElementById('mesaj'),ozet=document.getElementById('ozet'),gonder=document.getElementById('gonder'),f=document.getElementById('fisForm');
+  function bugun(g){var d=new Date();d.setDate(d.getDate()+(g||0));return d.toISOString().slice(0,10)}
+  function tr(s){if(!s)return '…';var p=s.split('-');return p[2]+'.'+p[1]+'.'+p[0]}
+  gir.min=bugun(0);cik.min=bugun(1);
+  function guncelle(){
+    if(gir.value){var d=new Date(gir.value);d.setDate(d.getDate()+1);cik.min=d.toISOString().slice(0,10);if(cik.value&&cik.value<=gir.value)cik.value='';}
+    var gece=(gir.value&&cik.value)?Math.round((new Date(cik.value)-new Date(gir.value))/864e5):0;
+    var k=Math.max(1,Math.min(6,parseInt(kisi.value,10)||1)),t=M[DIL];
+    var s=[t.selam];if(oda.value)s.push(t.oda+oda.value);
+    s.push(t.gir+tr(gir.value)+'  '+t.cik+tr(cik.value)+(gece?' ('+gece+t.gece+')':''));s.push(t.kisi+k);
+    var m=s.join('\n');mesaj.textContent=m;
+    ozet.firstChild.nodeValue=gece?(gece+t.gece):t.bos;
+    document.getElementById('ozet-alt').textContent=gece?(k+t.kisi2):t.sec;
+    gonder.href='https://wa.me/'+TEL+'?text='+encodeURIComponent(m);
+  }
+  function dilKur(d){
+    DIL=d;document.documentElement.lang=d;
+    document.querySelectorAll('[data-en]').forEach(function(e){if(e.dataset.tr===undefined)e.dataset.tr=e.innerHTML;e.innerHTML=d==='en'?e.dataset.en:e.dataset.tr});
+    document.querySelectorAll('[data-dil]').forEach(function(b){var m=!!b.closest('.mmenu');b.textContent=d==='en'?(m?'Türkçe':'TR'):(m?'English':'EN');b.lang=d==='en'?'tr':'en';b.setAttribute('aria-label',d==='en'?'Türkçeye geç':'Switch to English')});
+    document.title=d==='en'?'H&R Alaçatı Boutique Hotel · Stone hotel · Book direct':'H&R Alaçatı Butik Otel · Taş otel · Doğrudan rezervasyon';
+    try{localStorage.setItem('hr-dil',d)}catch(e){}
+    guncelle();
+  }
+  document.querySelectorAll('[data-dil]').forEach(function(b){b.addEventListener('click',function(){dilKur(DIL==='en'?'tr':'en')})});
+  f.addEventListener('change',guncelle);f.addEventListener('input',guncelle);
+  document.querySelectorAll('.fise').forEach(function(a){a.addEventListener('click',function(){oda.value=DIL==='en'?a.dataset.odaEn:a.dataset.oda;guncelle();setTimeout(function(){gir.focus({preventScroll:true})},450)})});
+  guncelle();
+  try{if(localStorage.getItem('hr-dil')==='en')dilKur('en')}catch(e){}
+
+  var el=document.querySelectorAll('.belir');
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){el.forEach(function(e){e.classList.add('gorundu')});return}
+  var io=new IntersectionObserver(function(g){g.forEach(function(x){if(x.isIntersecting){x.target.classList.add('gorundu');io.unobserve(x.target)}})},{rootMargin:'0px 0px -6% 0px'});
+  el.forEach(function(e){io.observe(e)});
+})();
+</script>
+<noscript><style>.belir{opacity:1;transform:none}</style></noscript>
+</body>
+</html>
